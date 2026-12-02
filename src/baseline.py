@@ -3,7 +3,8 @@ BASELINE SEMANA 1 · Proyecto 5 · ¿Cuánto vale este piso? (Airbnb Barcelona)
 
 Uso (desde la raíz del repo, con el entorno activo):
     python src/baseline.py
-    python src/baseline.py --data data/listings.csv.gz
+    python src/baseline.py --data data/2025-11-17/listings.csv.gz             (2025: criterio minimum_nights)
+    python src/baseline.py --criterio minimum_nights                          (2026 con el criterio común)
 
 Índice (cada bloque va marcado con un banner en comillas triples y una cabecera al ejecutar):
     1  CARGA
@@ -74,6 +75,8 @@ REDUNDANT_COLS = ["minimum_minimum_nights", "maximum_minimum_nights", "minimum_m
 
 FIG_DIR, RES_DIR = Path("figures"), Path("results")
 SUMMARY = {}
+CRITERIO = "cotizacion"       # se fija en main() según el snapshot y --criterio
+TAG = ""                      # sufijo de los ficheros de salida (se fija en main())
 
 
 def banner(txt):
@@ -122,15 +125,22 @@ def limpiar(df):
 
     # 2.1 Target: '$274.00' -> 274.0 (euros). Lo que no se pueda convertir queda NaN.
     df["price_eur"] = pd.to_numeric(df["price"].astype(str).str.replace(r"[$,€]", "", regex=True), errors="coerce")
-    both = df["price_eur"].notna() & df["price_quote_price_per_night"].notna()
-    same = (df.loc[both, "price_eur"] == df.loc[both, "price_quote_price_per_night"]).mean()
-    print(f"price == price_quote_price_per_night donde ambos existen: {same * 100:.1f}%  "
-          f"(=> el precio es la cotización de UNA estancia concreta)")
+    # Las columnas price_quote_* solo existen en 2026. En 2025 'price' es el precio anunciado.
+    if "price_quote_price_per_night" in df.columns:
+        both = df["price_eur"].notna() & df["price_quote_price_per_night"].notna()
+        same = (df.loc[both, "price_eur"] == df.loc[both, "price_quote_price_per_night"]).mean()
+        print(f"price == price_quote_price_per_night donde ambos existen: {same * 100:.1f}%  "
+              f"(=> el precio es la cotización de UNA estancia concreta)")
+    else:
+        print("Sin columnas price_quote_* (snapshot 2025): 'price' es el precio anunciado por noche")
 
     # 2.2 Duración de la estancia cotizada (diagnóstico y definición de mercado; NO es variable del modelo)
-    ci = pd.to_datetime(df["price_quote_checkin_date"], errors="coerce")
-    co = pd.to_datetime(df["price_quote_checkout_date"], errors="coerce")
-    df["quote_nights"] = (co - ci).dt.days
+    if "price_quote_checkin_date" in df.columns:
+        ci = pd.to_datetime(df["price_quote_checkin_date"], errors="coerce")
+        co = pd.to_datetime(df["price_quote_checkout_date"], errors="coerce")
+        df["quote_nights"] = (co - ci).dt.days
+    else:
+        df["quote_nights"] = np.nan
 
     # 2.3 Variables derivadas de columnas sucias
     df["n_baths"] = df["bathrooms_text"].apply(_parse_baths)                       # 'bathrooms' está 100% vacía
@@ -140,8 +150,10 @@ def limpiar(df):
     df["log_host_listings"] = np.log1p(df["calculated_host_listings_count"])      # tamaño del host (cola larga)
 
     # 2.4 Columnas a descartar, por grupos
-    all_null = [c for c in df.columns if df[c].isna().all()]
-    constant = [c for c in df.columns if c not in all_null and df[c].nunique(dropna=True) <= 1]
+    # 'quote_nights' se conserva aunque esté vacía (2025): la usa la sección 4
+    candidatas = [c for c in df.columns if c != "quote_nights"]
+    all_null = [c for c in candidatas if df[c].isna().all()]
+    constant = [c for c in candidatas if c not in all_null and df[c].nunique(dropna=True) <= 1]
     grupos = {"100% vacías": all_null, "constantes": constant, "ids/URLs/fechas de scrape": URL_ID_COLS,
               "FUGA (derivan del precio)": LEAK_COLS, "redundantes / poca información": REDUNDANT_COLS}
     to_drop = set()
@@ -168,8 +180,11 @@ def diagnostico_ausentes(df):
     SUMMARY["pct_sin_precio"] = round(float(miss.mean() * 100), 1)
     host_bucket = pd.cut(df["calculated_host_listings_count"], [0, 1, 4, 19, np.inf],
                          labels=["1", "2-4", "5-19", "20+"])
-    for nombre, col in [("tipo de alojamiento", df["room_type"]), ("distrito", df["neighbourhood_group_cleansed"]),
-                        ("has_availability", df["has_availability"].fillna("NA")), ("tamaño del host", host_bucket)]:
+    grupos = [("tipo de alojamiento", df["room_type"]), ("distrito", df["neighbourhood_group_cleansed"]),
+              ("tamaño del host", host_bucket)]
+    if "has_availability" in df.columns:          # en 2025 es constante y se descarta en la limpieza
+        grupos.insert(2, ("has_availability", df["has_availability"].fillna("NA")))
+    for nombre, col in grupos:
         t = miss.groupby(col, observed=True).agg(["mean", "size"])
         t["mean"] = (t["mean"] * 100).round(1)
         print(f"\n% sin precio por {nombre}:\n{t.rename(columns={'mean': '%_sin_precio', 'size': 'n'}).to_string()}")
@@ -183,41 +198,44 @@ def diagnostico_ausentes(df):
 ================================================================================
 """
 def definir_mercado(df):
-    banner("4 · MERCADO · turístico vs temporada")
-    qn = df["quote_nights"]
+    banner(f"4 · MERCADO · turístico vs temporada (criterio: {CRITERIO})")
+    # El criterio decide qué columna define el mercado:
+    #   'cotizacion'     -> noches de la estancia cotizada (solo existe en 2026)
+    #   'minimum_nights' -> estancia mínima del anuncio (existe en los dos años)
+    qn = df["quote_nights"] if CRITERIO == "cotizacion" else df["minimum_nights"]
+    etiqueta = "noches de la cotización" if CRITERIO == "cotizacion" else "minimum_nights"
 
-    # 4.1 Comparamos definiciones posibles de 'temporada'
+    # 4.1 Comparamos definiciones posibles de 'temporada' (solo tiene sentido si hay cotización)
     por_min = df["minimum_nights"] >= 31                       # los NaN cuentan como False (!)
-    por_avg = df["minimum_nights_avg_ntm"] >= 31
-    por_quote = qn >= 31
-    print("Filas con precio:", len(df))
-    print(f"  temporada por minimum_nights>=31 (NaN=False): {por_min.mean() * 100:.1f}%  "
-          f"| minimum_nights nulos: {df['minimum_nights'].isna().sum():,}")
-    print(f"  temporada por minimum_nights_avg_ntm>=31     : {por_avg.mean() * 100:.1f}%")
-    print(f"  temporada por noches de la cotización >=31   : {por_quote.mean() * 100:.1f}%")
-    mal = (por_quote & ~por_min).sum()
-    print(f"  => {mal:,} pisos son de temporada por cotización pero minimum_nights los deja como turísticos")
+    print("Filas con precio:", len(df), f"| minimum_nights nulos: {df['minimum_nights'].isna().sum():,}")
+    print(f"  temporada por minimum_nights>=31 (NaN=False): {por_min.mean() * 100:.1f}%")
+    if df["quote_nights"].notna().any():
+        por_quote = df["quote_nights"] >= 31
+        print(f"  temporada por noches de la cotización >=31   : {por_quote.mean() * 100:.1f}%")
+        print(f"  => {(por_quote & ~por_min).sum():,} pisos son de temporada por cotización "
+              f"pero minimum_nights los deja como turísticos")
 
-    # 4.2 Precio según duración de la cotización: ¿dónde cambia el régimen de precios?
-    bins = [0, 1, 2, 3, 7, 30, 31, 32, 400]
+    # 4.2 Precio según la columna del criterio: ¿dónde cambia el régimen de precios?
+    bins = [0, 1, 2, 3, 7, 30, 31, 32, 1500]
     bucket = pd.cut(qn, bins)
     t = df.groupby(bucket, observed=True)["price_eur"].describe(percentiles=[.25, .5, .75])[["count", "25%", "50%", "75%"]]
-    print("\nPrecio (€/noche) según noches de la cotización:\n", t.round(1).to_string())
+    print(f"\nPrecio (€/noche) según {etiqueta}:\n", t.round(1).to_string())
     fig, ax = plt.subplots(figsize=(8, 4))
     data = [df.loc[bucket == b, "price_eur"].dropna() for b in t.index]
     ax.boxplot(data, showfliers=False)
     ax.set_xticklabels([f"{int(b.left) + 1}-{int(b.right)}" for b in t.index])
-    ax.set(yscale="log", xlabel="noches cotizadas", ylabel="€/noche (log)", title="Precio según duración de la cotización")
+    ax.set(yscale="log", xlabel=etiqueta, ylabel="€/noche (log)", title=f"Precio según {etiqueta}")
     FIG_DIR.mkdir(exist_ok=True)
-    fig.tight_layout(); fig.savefig(FIG_DIR / "w1_price_by_quote_nights.png", dpi=150); plt.close(fig)
+    fig.tight_layout(); fig.savefig(FIG_DIR / f"w1_price_by_quote_nights{TAG}.png", dpi=150); plt.close(fig)
 
     # 4.3 Segmento (explícito, sin que los nulos se cuelen en ninguna categoría)
     df["segmento"] = np.select(
         [qn <= SHORT_MAX_NIGHTS, qn >= MIDTERM_MIN_NIGHTS, qn.notna()],
-        ["turistico", "temporada", "ambiguo"], default="sin_cotizacion")
+        ["turistico", "temporada", "ambiguo"], default="sin_dato")
     seg = df["segmento"].value_counts()
     print(f"\nSegmentos (turístico <= {SHORT_MAX_NIGHTS} noches, temporada >= {MIDTERM_MIN_NIGHTS}):\n{seg.to_string()}")
-    SUMMARY["pct_temporada_cotizacion"] = round(float(por_quote.mean() * 100), 1)
+    SUMMARY["criterio_mercado"] = CRITERIO
+    SUMMARY["pct_temporada"] = round(float((qn >= MIDTERM_MIN_NIGHTS).mean() * 100), 1)
     SUMMARY["segmentos"] = {k: int(v) for k, v in seg.items()}
 
     # 4.4 Alcance del modelo
@@ -240,7 +258,7 @@ def extremos(df):
     top = df.nlargest(20, "price_eur")[["id", "name", "room_type", "property_type", "accommodates",
                                         "bedrooms", "neighbourhood_cleansed", "price_eur"]]
     RES_DIR.mkdir(exist_ok=True)
-    top.to_csv(RES_DIR / "w1_top_precios.csv", index=False)
+    top.to_csv(RES_DIR / f"w1_top_precios{TAG}.csv", index=False)
     print("\n10 precios más altos (¿hoteles, grupos grandes, errores? revisadlos a mano):")
     print(top.head(10).to_string(index=False))
     print("\nTipos de alojamiento entre el 1% más caro:")
@@ -249,7 +267,7 @@ def extremos(df):
     fig, ax = plt.subplots(1, 2, figsize=(10, 3.5))
     ax[0].hist(p.clip(upper=p.quantile(.99)), bins=60); ax[0].set(title="Precio (cortado en p99)", xlabel="€/noche")
     ax[1].hist(np.log(p), bins=60); ax[1].set(title="log(precio)", xlabel="log(€/noche)")
-    fig.tight_layout(); fig.savefig(FIG_DIR / "w1_price_distribution.png", dpi=150); plt.close(fig)
+    fig.tight_layout(); fig.savefig(FIG_DIR / f"w1_price_distribution{TAG}.png", dpi=150); plt.close(fig)
 
     if DROP_TOP_QUANTILE:
         corte = p.quantile(DROP_TOP_QUANTILE)
@@ -351,7 +369,7 @@ def comparar_splits(df):
                              "%test_con_host_en_train": frac, **metricas(test["price_eur"].to_numpy(), pred)})
     res = pd.DataFrame(rows)
     RES_DIR.mkdir(exist_ok=True)
-    res.to_csv(RES_DIR / "w1_split_comparison.csv", index=False)
+    res.to_csv(RES_DIR / f"w1_split_comparison{TAG}.csv", index=False)
     cols = ["hosts_compartidos", "%test_con_host_en_train", "RMSE_log", "MAE_log", "MAE_eur", "MedAE_eur"]
     g = res.groupby(["split", "modelo"])[cols]
     out = g.mean().round(3).join(g.std().round(3).add_suffix("_std")[["RMSE_log_std", "MAE_eur_std"]])
@@ -372,7 +390,7 @@ def split_definitivo(df):
     assert not set(train[GROUP_COL]) & set(test[GROUP_COL]), "¡Hay hosts compartidos entre train y test!"
     print(f"\nSPLIT DEFINITIVO (seed={SEED}): train={len(train):,}  test={len(test):,}  hosts compartidos=0")
     ids = pd.concat([train[["id"]].assign(set="train"), test[["id"]].assign(set="test")])
-    ids.to_csv(RES_DIR / "w1_split_ids.csv", index=False)
+    ids.to_csv(RES_DIR / f"w1_split_ids{TAG}.csv", index=False)
     SUMMARY["train"], SUMMARY["test"] = int(len(train)), int(len(test))
     return train, test
 
@@ -392,7 +410,7 @@ def evaluar(train, test):
         filas.append({"modelo": m, **metricas(y, pred)})
     t = pd.DataFrame(filas).set_index("modelo").round(3)
     print(t.to_string())
-    t.to_csv(RES_DIR / "w1_metrics_final.csv")
+    t.to_csv(RES_DIR / f"w1_metrics_final{TAG}.csv")
     SUMMARY["metricas_final"] = t.to_dict("index")
 
     # ¿Qué hace caro un piso? coeficientes del Ridge de referencia (variables estandarizadas)
@@ -418,7 +436,7 @@ def analizar_errores(test, preds, modelo="ridge_log_barrio"):
     t["err_eur"] = (t["pred"] - t["price_eur"]).round(1)
     t["err_pct"] = (100 * t["err_eur"] / t["price_eur"]).round(0)
     t["err_log"] = np.log(t["pred"]) - np.log(t["price_eur"])
-    t.drop(columns="err_log").to_csv(RES_DIR / "w1_errors.csv", index=False)
+    t.drop(columns="err_log").to_csv(RES_DIR / f"w1_errors{TAG}.csv", index=False)
 
     show = ["id", "name", "neighbourhood_cleansed", "room_type", "accommodates", "bedrooms", "price_eur", "pred", "err_pct"]
     print("5 mayores SOBREpredicciones (predice mucho más de lo real):")
@@ -443,7 +461,7 @@ def analizar_errores(test, preds, modelo="ridge_log_barrio"):
     lim = [np.log(t["price_eur"]).min(), np.log(t["price_eur"]).max()]
     ax.plot(lim, lim, "r--", lw=1)
     ax.set(xlabel="log(precio real)", ylabel="log(precio predicho)", title=f"{modelo} · test")
-    fig.tight_layout(); fig.savefig(FIG_DIR / "w1_pred_vs_real.png", dpi=150); plt.close(fig)
+    fig.tight_layout(); fig.savefig(FIG_DIR / f"w1_pred_vs_real{TAG}.png", dpi=150); plt.close(fig)
 
 
 """
@@ -456,7 +474,7 @@ def resumen():
     for k, v in SUMMARY.items():
         if k != "metricas_final":
             print(f"  {k}: {v}")
-    (RES_DIR / "w1_summary.json").write_text(json.dumps(SUMMARY, indent=2, ensure_ascii=False))
+    (RES_DIR / f"w1_summary{TAG}.json").write_text(json.dumps(SUMMARY, indent=2, ensure_ascii=False))
     print(f"\nGuardado: {RES_DIR}/ (métricas, errores, ids del split, resumen) y {FIG_DIR}/ (gráficos)")
 
 
@@ -468,10 +486,22 @@ def resumen():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data/2026-09-17/listings.csv.gz")
+    ap.add_argument("--criterio", choices=["cotizacion", "minimum_nights"], default=None,
+                    help="Cómo definir el mercado. Por defecto: cotización si existe (2026), si no minimum_nights (2025)")
     args = ap.parse_args()
 
+    global CRITERIO, TAG
     df = cargar(args.data)                  # 1
     df = limpiar(df)                        # 2
+    tiene_cotizacion = df["quote_nights"].notna().any()
+    CRITERIO = args.criterio or ("cotizacion" if tiene_cotizacion else "minimum_nights")
+    if CRITERIO == "cotizacion" and not tiene_cotizacion:
+        raise SystemExit("Este snapshot no tiene columnas price_quote_*: usad --criterio minimum_nights")
+    # Sufijo de los ficheros de salida. Sin sufijo = ejecución de referencia de la semana 1 (2026 + cotización)
+    anyo = "2025" if "2025" in str(args.data) else "2026"
+    TAG = "" if (anyo == "2026" and CRITERIO == "cotizacion") else f"_{anyo}_{CRITERIO}"
+    print(f"Snapshot {anyo} · criterio de mercado: {CRITERIO} · sufijo de salidas: '{TAG}'")
+
     df = diagnostico_ausentes(df)           # 3  (devuelve solo filas con precio)
     df = definir_mercado(df)                # 4  (devuelve solo el mercado turístico)
     df = extremos(df)                       # 5
