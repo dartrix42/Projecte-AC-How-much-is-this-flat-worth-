@@ -73,7 +73,7 @@ def crear_models():
         "random_forest": Pipeline([
             ("prep", ColumnTransformer([("num", _numeriques(False), ESTRUCTURALS + COORDS),
                                         ("cat", _onehot(dens=True), ["room_type"])])),
-            ("model", RandomForestRegressor(n_estimators=300, min_samples_leaf=5, n_jobs=-1, random_state=SEED))]),
+            ("model", RandomForestRegressor(n_estimators=300, min_samples_leaf=5, n_jobs=1, random_state=SEED))]),
         # Boosting: arbres seqüencials, cada un corregeix l'error dels anteriors. Accepta NaN directament.
         "hist_gb": Pipeline([
             ("prep", ColumnTransformer([("num", "passthrough", ESTRUCTURALS + COORDS),
