@@ -1,0 +1,1521 @@
+id,name,neighbourhood_cleansed,neighbourhood_group_cleansed,room_type,accommodates,bedrooms,calculated_host_listings_count,price_eur,pred,err_eur,err_pct
+89776,Modernist aparment in the heart of the city,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,85,122.0,158.1,36.1,30.0
+198958,STUNNING sea view + pool Barcelona!,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,8,4.0,10,395.0,258.6,-136.4,-35.0
+234375,ATTIC VIEWS (Sagrada Familia),el Fort Pienc,Eixample,Entire home/apt,3,1.0,1,139.0,118.4,-20.6,-15.0
+315769,Sagrada Familia exclusive on a private street,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,5,2.0,3,106.0,139.8,33.8,32.0
+330766,Urquinaona tranquilo y céntrico,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,2,117.0,145.5,28.5,24.0
+330957,Central 3 bedroom beautiful APT,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,12,120.0,192.6,72.6,60.0
+365911,3BR Apartment in Central Barcelona,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,4,171.0,156.7,-14.3,-8.0
+393717,Cosy apartment near Las Ramblas,el Raval,Ciutat Vella,Entire home/apt,4,2.0,1,146.0,126.8,-19.2,-13.0
+443222,2-bedroom Bright and Classic Sagrada Familia Flat,la Sagrada Família,Eixample,Entire home/apt,5,2.0,22,124.0,147.7,23.7,19.0
+615381,"Pelai Street, between Universitat i Catalunya",el Raval,Ciutat Vella,Entire home/apt,6,3.0,2,124.0,166.4,42.4,34.0
+667177,Big house (+ 100 m2)+Terrace+Wifi+Parking,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,3,3.0,1,314.0,122.1,-191.9,-61.0
+670782,Borrell · Near ramblas,Sant Antoni,Eixample,Entire home/apt,3,1.0,7,100.0,130.3,30.3,30.0
+742156,Apartment with Balcony and WIFI,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,6,2.0,13,142.0,159.0,17.0,12.0
+742241,Apartment with Great Courtyard,Vallcarca i els Penitents,Gràcia,Entire home/apt,5,2.0,13,167.0,123.9,-43.1,-26.0
+743612,BCN Chic Apartments - Free private parking,Navas,Sant Andreu,Entire home/apt,7,2.0,1,181.0,197.2,16.2,9.0
+744153,Barcelona close to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,1,68.0,131.1,63.1,93.0
+745275,BIG SUNNY apartment with FREE WIFI,Vallcarca i els Penitents,Gràcia,Entire home/apt,10,4.0,13,346.0,229.3,-116.7,-34.0
+753322,Big beautiful apartment in Gracia 4 rooms,la Vila de Gràcia,Gràcia,Entire home/apt,8,4.0,2,261.0,249.5,-11.5,-4.0
+757149,"Fantastic apartment ideal family, city center",l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,1,160.0,157.5,-2.5,-2.0
+770175,FABULOUS APARTMENT SAGRADA FAMILIA,la Sagrada Família,Eixample,Entire home/apt,4,2.0,1,140.0,126.6,-13.4,-10.0
+773886,Discover the Real Barcelona from an Apartment in Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,6,3.0,12,106.0,174.5,68.5,65.0
+776038,El Corazón de Gràcia - 6 personas  con Wifi,la Vila de Gràcia,Gràcia,Entire home/apt,6,3.0,1,130.0,166.6,36.6,28.0
+801237,3br apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,11,153.0,179.5,26.5,17.0
+823272,Rambla Catalunya Sun Gaudi,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,1,160.0,158.5,-1.5,-1.0
+846423,Quiet & spacious 3B/room apartment HUTB000110-69,la Vila de Gràcia,Gràcia,Entire home/apt,6,3.0,2,207.0,183.9,-23.1,-11.0
+889575,Architect House Mandarine Tree+WiFi,el Guinardó,Horta-Guinardó,Entire home/apt,4,2.0,1,100.0,168.6,68.6,69.0
+903135,Spacious Diagonal Avenue 3 bedrooms.6 pax,les Corts,Les Corts,Entire home/apt,6,3.0,16,139.0,197.1,58.1,42.0
+916232,Beautiful flat in center Barcelona,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,1,167.0,177.9,10.9,7.0
+931756,central budget apt for a couple in Sant Antoni,Sant Antoni,Eixample,Entire home/apt,2,0.0,2,133.0,112.6,-20.4,-15.0
+942410,Diagonal Apartment with Parking,Provençals del Poblenou,Sant Martí,Entire home/apt,4,2.0,1,111.0,157.2,46.2,42.0
+956256,"Amazing terrace, clean, aircon and wi-fi",Sant Antoni,Eixample,Entire home/apt,5,3.0,2,134.0,162.4,28.4,21.0
+957657,CENTRAL & BRIGHT with Pack Family!!,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,2.0,1,108.0,154.9,46.9,43.0
+984985,Loft in Barrio de Gracia - WIFI!!,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,3,86.0,109.8,23.8,28.0
+986015,FANTASTIC apartment in Barcelona,la Vila de Gràcia,Gràcia,Entire home/apt,6,2.0,2,192.0,178.8,-13.2,-7.0
+986639,CHARMING DUPLEX IN BARCELONA'S HEART,el Barri Gòtic,Ciutat Vella,Entire home/apt,5,2.0,1,220.0,158.3,-61.7,-28.0
+1002372,"Confort apartamentos en playa, 3 DRM",el Poblenou,Sant Martí,Entire home/apt,4,3.0,2,118.0,138.8,20.8,18.0
+1011083,LOVELY APT. WITH TERRACE NEAR LAS RAMBLAS,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,1.0,1,99.0,108.5,9.5,10.0
+1029587,"Nice, family friendly apartment...",Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,6,2.0,1,135.0,194.3,59.3,44.0
+1039162,Quiet & spacious 3BR apartment II HUTB005477-91,la Vila de Gràcia,Gràcia,Entire home/apt,6,0.0,2,207.0,169.6,-37.4,-18.0
+1067338,Beautiful and spacious attic,Sant Antoni,Eixample,Entire home/apt,6,3.0,1,190.0,193.2,3.2,2.0
+1077851,Entire Park Güell area apt. Great for families.,la Teixonera,Horta-Guinardó,Entire home/apt,5,3.0,1,144.0,126.6,-17.4,-12.0
+1078049,"Eixample, Valeri Standard",l'Antiga Esquerra de l'Eixample,Eixample,Hotel room,4,2.0,6,127.0,195.9,68.9,54.0
+1079887,Trendy apartment in BCN centre,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,3,2.0,2,110.0,119.1,9.1,8.0
+1085376,LOVELY APARTMENT IN TRIUMPH ARCH,el Fort Pienc,Eixample,Entire home/apt,2,1.0,1,85.0,107.7,22.7,27.0
+1100121,BERGA,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,2,128.0,109.0,-19.0,-15.0
+1129827,My Address in Barcelona 11,la Dreta de l'Eixample,Eixample,Entire home/apt,15,6.0,16,271.0,619.0,348.0,128.0
+1139849,1215 Two Bedrooms Ciutadella Apartment,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,6,2.0,15,263.0,216.4,-46.6,-18.0
+1154761,"Eixample, Valeri Superior",l'Antiga Esquerra de l'Eixample,Eixample,Hotel room,4,1.0,6,141.0,190.6,49.6,35.0
+1161417,Amazing apartment in Gracia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,6,2.0,1,86.0,151.1,65.1,76.0
+1169191,Sagrada Familia Apartment,la Sagrada Família,Eixample,Entire home/apt,6,3.0,2,542.0,173.8,-368.2,-68.0
+1211499,"Cheerful, Modern Apartment in Sant Antoni",Sant Antoni,Eixample,Entire home/apt,4,2.0,3,166.0,144.8,-21.2,-13.0
+1213201,My Address in Barcelona 12,la Dreta de l'Eixample,Eixample,Entire home/apt,15,6.0,16,271.0,619.0,348.0,128.0
+1216365,Bruc Urquinaona Quiet and Central,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,2,149.0,145.5,-3.5,-2.0
+1241225,My Address in Barcelona P2,la Dreta de l'Eixample,Eixample,Entire home/apt,14,4.0,16,282.0,556.9,274.9,97.0
+1258555,Ático centrico con vistas a Barcelona,el Fort Pienc,Eixample,Entire home/apt,2,1.0,1,109.0,107.7,-1.3,-1.0
+1290278,Romantic attic terrace netflix.wifi,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,1,117.0,104.4,-12.6,-11.0
+1295958,3 BR + 2 baths near the beach!!,el Fort Pienc,Eixample,Entire home/apt,5,3.0,1,310.0,165.2,-144.8,-47.0
+1314672,Lightflooded 2 bedroom flat with a view,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,1,126.0,140.2,14.2,11.0
+1344702,Cool & Quaint Loft in Barcelona!,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,1,100.0,135.6,35.6,36.0
+1395001,Rustic central 3 bedroom & balcony,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,3.0,12,123.0,159.5,36.5,30.0
+1397560,Charming apartment in popular 22@ close to beach,el Poblenou,Sant Martí,Entire home/apt,5,2.0,1,110.0,147.0,37.0,34.0
+1411945,Exclusive apartment in Gràcia.  HUTB-007006,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,4,1.0,1,103.0,121.7,18.7,18.0
+1454173,super central and affordable apt,Sant Antoni,Eixample,Entire home/apt,4,3.0,2,151.0,147.7,-3.3,-2.0
+1529855,Cozy apt next to Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,3,1.0,1,93.0,112.0,19.0,20.0
+1530586,Modern & Cozy Apartment in Gràcia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,4,80.0,137.1,57.1,71.0
+1531051,Spacious and remodeled apartment next to the Metro,la Verneda i la Pau,Sant Martí,Entire home/apt,5,4.0,2,92.0,131.4,39.4,43.0
+1579898,Luxury apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,11,160.0,179.5,19.5,12.0
+1580396,Stylish 3 br apartment in Barcelona,la Sagrada Família,Eixample,Entire home/apt,6,3.0,11,160.0,179.5,19.5,12.0
+1580437,Spacious apartment in the Eixample,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,6,3.0,11,136.0,199.4,63.4,47.0
+1580504,Apartment in Sagrada Familia 3 br,la Sagrada Família,Eixample,Entire home/apt,6,3.0,11,195.0,179.5,-15.5,-8.0
+1580522,Apartment in Barcelona with terrace,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,4,2.0,11,141.0,147.0,6.0,4.0
+1580586,Pleasant studio with a private terrace of 20m2,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,2,0.0,11,99.0,115.1,16.1,16.0
+1580624,Cosy apartment near Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,11,120.0,132.2,12.2,10.0
+1612980,Top flat. City Centre. Casa Batlló & Paseo Gracia,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,1,192.0,177.9,-14.1,-7.0
+1620515,Central superb 3 bedroom apartment,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,12,126.0,210.6,84.6,67.0
+1624014,Beautiful apartment to Enjoy the real Barcelona,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,4,135.0,163.7,28.7,21.0
+1648547,"Local life, beach and relax in a top neighborhood",el Poblenou,Sant Martí,Entire home/apt,4,2.0,85,101.0,160.3,59.3,59.0
+1672204,"Sunny 1-bedroom in Eixample, Barcelona!",l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,1,126.0,135.7,9.7,8.0
+1702721,Nice Apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,2,1.0,1,124.0,101.9,-22.1,-18.0
+1739507,Spacious and light Parc Güell & Parking,la Salut,Gràcia,Entire home/apt,6,2.0,1,111.0,124.1,13.1,12.0
+1756975,CHIC & CHEAP ;),Vilapicina i la Torre Llobeta,Nou Barris,Entire home/apt,4,2.0,1,102.0,112.0,10.0,10.0
+1825397,#ApartsNouBcn Les Corts Apartment,les Corts,Les Corts,Entire home/apt,4,2.0,24,225.0,160.3,-64.7,-29.0
+1853214,Apartment 200 m from beach and close to the metro,el Poblenou,Sant Martí,Entire home/apt,5,2.0,1,112.0,160.7,48.7,43.0
+1868652,Barcelona Sants free Wifi,la Bordeta,Sants-Montjuïc,Entire home/apt,5,3.0,1,138.0,118.8,-19.2,-14.0
+1882669,CITY BEACH  cerca Centro y playas,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,4,1.0,3,109.0,168.2,59.2,54.0
+1882719,Dream sunsets and pure design in the center,la Dreta de l'Eixample,Eixample,Entire home/apt,6,4.0,85,209.0,249.2,40.2,19.0
+1899692,Barcelona +35 | Private Balcony | Family | TV,la Vila de Gràcia,Gràcia,Entire home/apt,6,3.0,130,122.0,201.6,79.6,65.0
+1904671,Studio for couples in Les Corts,les Corts,Les Corts,Entire home/apt,2,1.0,1,171.0,111.0,-60.0,-35.0
+1915617,LetsGoBarcelona Sagrada Famila Penthouse + Terrace,la Sagrada Família,Eixample,Entire home/apt,4,2.0,16,150.0,133.4,-16.6,-11.0
+1915882,LetsgoBarcelona Paseo de Gracia Duplex,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,16,205.0,226.8,21.8,11.0
+1933923,"Apartment Sagrada Familia, shared rooftop w/ views",la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,3,266.0,200.1,-65.9,-25.0
+1957157,SibsBcn- Balmes,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,6,150.0,115.7,-34.3,-23.0
+1987048,Center apartment with SUPER king size bed,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,3,1.0,1,150.0,126.1,-23.9,-16.0
+2005972,Apartment Sants Les Corts,Sants,Sants-Montjuïc,Entire home/apt,5,3.0,1,119.0,145.3,26.3,22.0
+2058080,Exquisite Large Unique Home in Gràcia with Lush Patios,la Vila de Gràcia,Gràcia,Entire home/apt,7,3.0,12,133.0,229.2,96.2,72.0
+2068875,Ndlr 2-4 · Authentic flat in Poble Sec - Paralel,el Poble Sec,Sants-Montjuïc,Entire home/apt,2,1.0,7,94.0,102.1,8.1,9.0
+2087178,Cozy Barcelona studio w/ Sunny Patio–Center 10min!,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,2,1.0,2,99.0,91.5,-7.5,-8.0
+2152440,Living in the heart of Gràcia !!,la Vila de Gràcia,Gràcia,Entire home/apt,2,2.0,5,157.0,114.0,-43.0,-27.0
+2177176,Studio & terrace / magical views,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,1,170.0,131.1,-38.9,-23.0
+2184062,Elegant Apartment in City Center,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,3,127.0,155.0,28.0,22.0
+2187751,"Penthouse with sunny terrace, 2p +1",el Fort Pienc,Eixample,Entire home/apt,2,2.0,2,256.0,111.7,-144.3,-56.0
+2207843,Quirky 2 Bed Penthouse + Terraces,Sant Antoni,Eixample,Entire home/apt,4,2.0,1,359.0,155.6,-203.4,-57.0
+2220119,Modernism and comfort in a strategic location,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,85,102.0,142.3,40.3,40.0
+2224719,Letsgo Barcelona Las Ramblas with Terrace 4pax.,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,16,132.0,167.1,35.1,27.0
+2237750,"Close to Sagrada Familia, Park Güell",el Baix Guinardó,Horta-Guinardó,Entire home/apt,2,1.0,3,112.0,97.2,-14.8,-13.0
+2245593,"The other flat ""Sagrada Familia""",la Sagrada Família,Eixample,Entire home/apt,6,3.0,1,200.0,157.3,-42.7,-21.0
+2282469,Tranquilo apartamento familiar en el centro,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,5,99.0,126.0,27.0,27.0
+2324304,Comfortable duplex + patio in Gràcia!,la Vila de Gràcia,Gràcia,Entire home/apt,5,3.0,5,233.0,170.1,-62.9,-27.0
+2327444,GREAT LOCATION IN GRACIA,la Vila de Gràcia,Gràcia,Entire home/apt,7,2.0,7,230.0,201.5,-28.5,-12.0
+2329405,Barcelona center·sea view·port vell.Free Wifi.,el Raval,Ciutat Vella,Entire home/apt,8,3.0,1,200.0,208.4,8.4,4.0
+2369067,Quiet&terrace&wi-fi&doubleaircon,Hostafrancs,Sants-Montjuïc,Entire home/apt,5,3.0,2,103.0,151.5,48.5,47.0
+2373057,Elegant and central apartment,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,3,1.0,1,101.0,114.8,13.8,14.0
+2439919,Penthouse Barcelona center-WIFI,Sant Antoni,Eixample,Entire home/apt,4,2.0,1,105.0,142.2,37.2,35.0
+2453031,Centric Apartment with WIFI,Vallcarca i els Penitents,Gràcia,Entire home/apt,10,4.0,13,352.0,229.3,-122.7,-35.0
+2464761,Vintage Inspired,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,2,275.0,153.8,-121.2,-44.0
+2469678,Cozy Apartment Diagonal-Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,4,92.0,166.6,74.6,81.0
+2494484,LOFT-STYLE BEACH FLAT,el Poblenou,Sant Martí,Entire home/apt,4,2.0,1,130.0,146.1,16.1,12.0
+2538360,Cozy 2 bedroom apartment in Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,1,138.0,128.6,-9.4,-7.0
+2576955,"Charming, central, new. Best value",el Poble Sec,Sants-Montjuïc,Entire home/apt,3,1.0,2,87.0,109.6,22.6,26.0
+2599849,Nice Apartment - Fira de Barcelona,la Bordeta,Sants-Montjuïc,Entire home/apt,4,2.0,2,207.0,106.1,-100.9,-49.0
+2634227,Piso acogedor en barrio de Sant Andreu,Sant Andreu,Sant Andreu,Entire home/apt,5,3.0,1,133.0,145.1,12.1,9.0
+2669219,"L. HUTB008464 Apartment ""Evangelina""",l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,1,105.0,139.4,34.4,33.0
+2689106,Lovely house in Barcelona,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,4,2.0,1,198.0,140.5,-57.5,-29.0
+2698602,"yök Casa A, eco-minded and local vibes!",la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,3,243.0,165.6,-77.4,-32.0
+2741544,"yök Casa C, your own little Hotel",la Dreta de l'Eixample,Eixample,Entire home/apt,8,4.0,3,447.0,333.9,-113.1,-25.0
+2742376,"yök Casa B, luxury local eco design",la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,3,220.0,165.7,-54.3,-25.0
+2786688,"Modernist apartment, chic and calm",Sant Antoni,Eixample,Entire home/apt,4,2.0,1,102.0,155.4,53.4,52.0
+2807247,VIVIENDA AJARDINADA EN BCN-HUTB005942,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,8,4.0,3,238.0,210.9,-27.1,-11.0
+2843976,Napoles · Modernist flat close to Sagrada Famili,la Dreta de l'Eixample,Eixample,Entire home/apt,3,3.0,7,153.0,157.4,4.4,3.0
+2896610,Vintage Concept Flat in Chic Neighbourhood,la Dreta de l'Eixample,Eixample,Entire home/apt,5,1.0,5,163.0,179.0,16.0,10.0
+3000888,"Bright flat in Poblenou Terrace, pool and beach",el Poblenou,Sant Martí,Entire home/apt,4,1.0,8,120.0,135.1,15.1,13.0
+3045137,ESSÈNCIA DE BCN CASC ANTIC,el Barri Gòtic,Ciutat Vella,Entire home/apt,6,2.0,2,159.0,168.3,9.3,6.0
+3046491,Villaroel · Modern flat in San Antoni,Sant Antoni,Eixample,Entire home/apt,4,2.0,7,139.0,147.1,8.1,6.0
+3077643,Room with balcony in center,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,1,71.0,106.7,35.7,50.0
+3089510,"Sun, good views and terrace!!!!",la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,5,207.0,110.9,-96.1,-46.0
+3118841,"3 bed, sunny terrace, WiFi",el Poble Sec,Sants-Montjuïc,Entire home/apt,4,3.0,1,76.0,125.9,49.9,66.0
+3167271,Sagrada Familia Views: Premier Tourist Apartment,la Sagrada Família,Eixample,Entire home/apt,5,2.0,1,221.0,139.2,-81.8,-37.0
+3172803,Amazing apartment nr Plz Catalunya,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,1.0,1,155.0,138.7,-16.3,-11.0
+3188342,"BORNE SANTA Mª DEL MAR, SUSTAINABLE WITH BALCONY","Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,3,1.0,2,183.0,127.4,-55.6,-30.0
+3189367,Nice apartment just by Las Ramblas,el Raval,Ciutat Vella,Entire home/apt,7,3.0,10,243.0,197.8,-45.2,-19.0
+3212167,Perfect spot for your hollidays!!!,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,4.0,1,170.0,141.4,-28.6,-17.0
+3221997,Light and cozy apartment in Poble-sec,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,3.0,1,100.0,152.2,52.2,52.0
+3290143,Modern and bright apartment in Gràcia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,8,127.0,139.1,12.1,10.0
+3367356,+35Y Barcelona| Sunny Apt With Terrace Near Beach,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,4,3.0,130,111.0,148.7,37.7,34.0
+3376510,Barcelona | 1 bedroom | Private patio | Wi-Fi,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,4,1.0,130,105.0,125.2,20.2,19.0
+3404528,Modernism&Luxury&Design in City Center,Sant Antoni,Eixample,Entire home/apt,6,3.0,2,237.0,195.1,-41.9,-18.0
+3454239,Barcelona | Balcony | Private patio | 2 bedrooms,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,6,2.0,130,102.0,170.0,68.0,67.0
+3474270,Barcelona | 1 Bedroom Apt with balcony,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,4,1.0,130,105.0,125.2,20.2,19.0
+3475121,Sants-Montjuïc | Rooftop Terrace | Solarium | WiFi,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,4,1.0,130,105.0,125.2,20.2,19.0
+3505203,Penthouse in Barcelona,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,2,1.0,1,167.0,105.2,-61.8,-37.0
+3528944,Large Apartment in La Rambla,el Raval,Ciutat Vella,Entire home/apt,8,4.0,10,328.0,266.9,-61.1,-19.0
+3559666,Porta Santa Madrona,el Raval,Ciutat Vella,Entire home/apt,6,3.0,1,125.0,157.6,32.6,26.0
+3561658,Apartamento familiar en la Sagrada Familia.,la Sagrada Família,Eixample,Entire home/apt,4,2.0,5,108.0,130.1,22.1,20.0
+3886855,Heart of the city: Sunny with Iconic Terrace Views,la Dreta de l'Eixample,Eixample,Entire home/apt,4,3.0,39,163.0,180.1,17.1,10.0
+4028518,HUTB-010857 Renovated & Vintage en Barcelona,la Sagrada Família,Eixample,Entire home/apt,4,2.0,2,139.0,127.6,-11.4,-8.0
+4047378,Sant Antoni centric flat with terrace,Sant Antoni,Eixample,Entire home/apt,2,2.0,3,114.0,119.7,5.7,5.0
+4114081,Barcelona | Apt near Sagrada Familia for 6¤,la Sagrada Família,Eixample,Entire home/apt,6,3.0,130,115.0,190.5,75.5,66.0
+4116665,Designer LOFT in the heart of BCN.,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,2,229.0,115.2,-113.8,-50.0
+4117009,Designer LOFT in the very center,Sant Antoni,Eixample,Entire home/apt,4,1.0,2,128.0,139.8,11.8,9.0
+4141367,Art House Toni 'Consell de Cent & Rocafort',la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,18,250.0,149.8,-100.2,-40.0
+4228483,Large Luxurious Central Apartment,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,12,239.0,231.5,-7.5,-3.0
+4238825,Enjoy and Work  in a Design Quiet and Bright apt.,el Poblenou,Sant Martí,Entire home/apt,4,2.0,1,168.0,146.2,-21.8,-13.0
+4301676,Charming apartment in a real Barcelona surrounding,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,4,152.0,163.7,11.7,8.0
+4310497,Beautiful flat in Eixample 5,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,2,400.0,143.2,-256.8,-64.0
+4310503,Beautiful Flat in Eixample 4,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,2,400.0,143.2,-256.8,-64.0
+4409059,Three-Bedroom Penthouse with 2 Terraces,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,5,299.0,206.5,-92.5,-31.0
+4416006,Three-Bedroom Apartment with Balcony,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,5,261.0,206.5,-54.5,-21.0
+4422386,Mediterranean-Chic Apartment Steps from the Beach,el Poblenou,Sant Martí,Entire home/apt,4,2.0,85,104.0,146.7,42.7,41.0
+4529852,Sagrada Familia: Avenida Gaudi Views & Cozy Lounge,la Sagrada Família,Eixample,Entire home/apt,5,3.0,39,150.0,154.0,4.0,3.0
+4529983,Comfortable apartment. Very central and quiet.,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,1,178.0,122.5,-55.5,-31.0
+4539828,Rambla Cat · Penthouse with terrace,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,7,179.0,168.5,-10.5,-6.0
+4610380,My Address in Barcelona 31,la Dreta de l'Eixample,Eixample,Entire home/apt,14,6.0,16,293.0,589.6,296.6,101.0
+4687928,Grand Twin Room | Center | AC | Balcony,la Dreta de l'Eixample,Eixample,Private room,2,1.0,13,39.0,87.7,48.7,125.0
+4691397,Sunny Private Central room AC | Balcony | View,la Dreta de l'Eixample,Eixample,Private room,2,1.0,13,39.0,87.8,48.8,125.0
+4728758,Quiet Central Room with AC & Balcony,la Dreta de l'Eixample,Eixample,Private room,3,1.0,13,44.0,96.5,52.5,119.0
+4879700,Seven balconies in Barcelona 3/6 h.,Sants,Sants-Montjuïc,Entire home/apt,6,3.0,2,210.0,176.3,-33.7,-16.0
+4886587,"Grand Central Apartment (150m2, 5 bedrooms)",la Dreta de l'Eixample,Eixample,Entire home/apt,13,5.0,13,270.0,475.6,205.6,76.0
+4922877,Nice Apartment Plaza Espanya  -  HUT0163415-0,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,1,705.0,129.7,-575.3,-82.0
+4930235,"City Center, quiet, free Wifi",el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,2,181.0,123.8,-57.2,-32.0
+4973692,Amazing loft in Grácia close to Sagrada Familia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,8,4.0,24,244.0,245.1,1.1,0.0
+5008858,High-ceiling apartment in good location! Poble Sec,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,2.0,1,101.0,116.6,15.6,15.0
+5015728,"Gràcia, Cocoon Apartment",la Vila de Gràcia,Gràcia,Hotel room,4,1.0,6,140.0,183.4,43.4,31.0
+5037632,Orange tree View flat with patio,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,1,118.0,134.1,16.1,14.0
+5053322,My Address in Barcelona 3 2,la Dreta de l'Eixample,Eixample,Entire home/apt,15,6.0,16,271.0,676.9,405.9,150.0
+5097014,Sagrada Familia I,la Sagrada Família,Eixample,Entire home/apt,4,2.0,2,270.0,127.8,-142.2,-53.0
+5101904,Sagrada Familia II,la Sagrada Família,Eixample,Entire home/apt,4,2.0,2,222.0,127.8,-94.2,-42.0
+5143895,Nice & Cozy Apartment in Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,1.0,4,80.0,133.5,53.5,67.0
+5180175,Spacious & Bright 4-Room Apartment in BCN Center,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,10,4.0,1,272.0,264.4,-7.6,-3.0
+5188366,Authentic flat2 in Poble sec - Paralelo,el Poble Sec,Sants-Montjuïc,Entire home/apt,2,2.0,7,100.0,104.8,4.8,5.0
+5228021,Eixample City Center,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,2,183.0,113.4,-69.6,-38.0
+5249693,Retro Chic - Experience the charm of Poble Sec,Sant Antoni,Eixample,Entire home/apt,2,2.0,39,94.0,126.7,32.7,35.0
+5313939,Eixample | Wi-Fi | TV | Washer | Kitchen | AC,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,130,124.0,238.6,114.6,92.0
+5357532,Eixample | Kitchen | TV | Wi-Fi | Washer | AC,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,130,117.0,175.6,58.6,50.0
+5357577,Eixample | Kitchen | Wi-Fi | TV | Washer | AC,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,130,117.0,175.6,58.6,50.0
+5399718,Apt maravilloso y acogedor Barcelona Centro,Hostafrancs,Sants-Montjuïc,Entire home/apt,4,1.0,1,110.0,129.1,19.1,17.0
+5454335,PISO CON PISCINA EN VILLA OLIMPICA,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,4,2.0,3,154.0,172.9,18.9,12.0
+5463970,SibsBcn- Rambla- Family Friends Business Central,la Dreta de l'Eixample,Eixample,Entire home/apt,16,9.0,6,518.0,826.6,308.6,60.0
+5566954,1410 - Mediterranean Forum Apartment,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,10,4.0,15,562.0,329.9,-232.1,-41.0
+5723926,1217 - Forum Diagonal Apartment,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,6,2.0,15,256.0,187.1,-68.9,-27.0
+5772154,APARTMENT FOR PERFECT HOLIDAYS,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,1,290.0,220.8,-69.2,-24.0
+5818871,Centric Duplex w/ Private Terrace 3BD/AC/1Go WiFi,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,7,279.0,228.8,-50.2,-18.0
+5867271,"Brand New, Barcelona HUTB-010855",la Sagrada Família,Eixample,Entire home/apt,4,2.0,2,176.0,127.8,-48.2,-27.0
+5911844,Beautiful apartment in Plaza Real in the Gothic,el Barri Gòtic,Ciutat Vella,Entire home/apt,3,1.0,10,137.0,121.7,-15.3,-11.0
+6190328,The heart of Barcelona (Gracia),la Vila de Gràcia,Gràcia,Entire home/apt,6,3.0,1,250.0,182.0,-68.0,-27.0
+6487044,Perfect Located  apartment with WIFI,Vallcarca i els Penitents,Gràcia,Entire home/apt,5,2.0,13,150.0,123.8,-26.2,-17.0
+6507867,Whisper-Quiet Near Sagrada's Heart,el Baix Guinardó,Horta-Guinardó,Entire home/apt,3,2.0,39,126.0,116.1,-9.9,-8.0
+6514745,"Plaza Catalunya, Apartamento Ballroom",la Dreta de l'Eixample,Eixample,Hotel room,6,2.0,6,164.0,276.7,112.7,69.0
+6585803,Apto. para familias en el Park Güell con parking,Can Baró,Horta-Guinardó,Entire home/apt,8,3.0,5,180.0,179.7,-0.3,-0.0
+6666031,3 beach olimpic apartments,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,16,6.0,15,900.0,571.7,-328.3,-36.0
+6669821,3 apartments in Diagonal Mar,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,16,8.0,15,1500.0,809.6,-690.4,-46.0
+6806270,Chill Elkano,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,42,137.0,132.1,-4.9,-4.0
+6842865,1229 - AWESOME CITY CENTER APARTMENT WITH TERRACE,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,15,321.0,195.8,-125.2,-39.0
+7045285,"Charming & central 1-bedroom, rooftop terrace, AC",Sant Antoni,Eixample,Entire home/apt,2,1.0,6,158.0,118.2,-39.8,-25.0
+7045286,"Sunny, central, AC, charming flat with balcony 1",Sant Antoni,Eixample,Entire home/apt,4,2.0,6,198.0,160.4,-37.6,-19.0
+7187653,Bright & Modern Apartament in the Center- 4 BR,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,8,4.0,2,270.0,259.5,-10.5,-4.0
+7230117,"2 1 NICE! AC, WIFI, SUNNY",el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,3,1.0,2,123.0,111.7,-11.3,-9.0
+7352954,Bright & Modern Apartment in the Center- 3 BR,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,2,270.0,208.9,-61.1,-23.0
+7431940,"Flat, Metro, parking, WIFI. 10 min centre",la Vall d'Hebron,Horta-Guinardó,Entire home/apt,4,2.0,1,143.0,128.8,-14.2,-10.0
+7516073,Escorial Apartment,la Vila de Gràcia,Gràcia,Entire home/apt,8,4.0,1,408.0,225.9,-182.1,-45.0
+7521369,Penthouse in Sagrada Familia,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,2,2.0,1,97.0,116.3,19.3,20.0
+7589134,Excellent apartment near the beach,el Poblenou,Sant Martí,Entire home/apt,4,2.0,1,114.0,133.7,19.7,17.0
+7625392,1216 - Forum Gardens Apartment,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,6,2.0,15,256.0,187.1,-68.9,-27.0
+7729232,"Eclectic 2bed,Passeig Sant Joan area",la Sagrada Família,Eixample,Entire home/apt,3,2.0,3,399.0,117.1,-281.9,-71.0
+7739287,Beautiful 3bd apartment near Borne,el Fort Pienc,Eixample,Entire home/apt,6,3.0,23,196.0,193.0,-3.0,-2.0
+7742710,Central 2 Bedroom by Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,1,117.0,126.5,9.5,8.0
+7793542,Big and nice in Pl Catalunya for 12,la Dreta de l'Eixample,Eixample,Entire home/apt,12,4.0,23,199.0,426.2,227.2,114.0
+7817372,Spacious & sunny Apt w/terrace in the city center,Sant Antoni,Eixample,Entire home/apt,8,3.0,85,125.0,234.4,109.4,88.0
+7849007,Spacious and comfortable Apt. in the city center,Sant Antoni,Eixample,Entire home/apt,8,3.0,85,146.0,234.2,88.2,60.0
+7852092,Cozy sunny apartament w/ terrace,Sant Antoni,Eixample,Entire home/apt,4,2.0,1,95.0,148.9,53.9,57.0
+7917857,1324 - OLYMPIC DELUXE,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,8,3.0,15,340.0,293.8,-46.2,-14.0
+7944610,Be Barcelona - Urban Love 2,la Dreta de l'Eixample,Eixample,Entire home/apt,12,4.0,23,199.0,426.0,227.0,114.0
+7977915,Catalan golden dreams,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,23,144.0,182.9,38.9,27.0
+8020706,Incredible Lounge terrace best area,Sant Antoni,Eixample,Entire home/apt,4,2.0,23,174.0,151.3,-22.7,-13.0
+8021692,Plaza Catalunya Nice and Comfy 1.2,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,23,151.0,151.4,0.4,0.0
+8058065,Be Barcelona - Plaza Catalunya Nice and Comfy 2.2,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,23,194.0,151.4,-42.6,-22.0
+8096273,"Chic terrace, sunny, central, AC, charming flat",Sant Antoni,Eixample,Entire home/apt,4,2.0,6,208.0,160.4,-47.6,-23.0
+8181912,Cozy Apt. w/sunny terrace in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,120.0,147.1,27.1,23.0
+8769293,Comfortable 3-bed Apt. next to the Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,85,129.0,172.4,43.4,34.0
+8855219,Gracia lovely flat with terrace,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,3,2.0,3,108.0,115.6,7.6,7.0
+8895163,Cozy and quiet apartment near the Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,1,162.0,171.8,9.8,6.0
+9152793,Nice Apartment Miró near Pl España and Fira BCN,Sant Antoni,Eixample,Entire home/apt,5,2.0,1,177.0,156.5,-20.5,-12.0
+9521249,"Penthouse Barcelona, very central",el Fort Pienc,Eixample,Entire home/apt,6,2.0,1,151.0,176.7,25.7,17.0
+9602167,Sunny central apartment with a 100m2 city oasis,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,3.0,85,166.0,208.7,42.7,26.0
+9602216,"Light, cozy terrace and local life in Gracia",la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,122.0,147.0,25.0,20.0
+9602351,Oasis with a sunny terrace in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,118.0,147.0,29.0,25.0
+9602587,Dreamy sunsets in a central penthouse w/terrace,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,85,133.0,142.3,9.3,7.0
+9702473,Sagrada Familia Apartment,la Sagrada Família,Eixample,Entire home/apt,3,1.0,13,146.0,117.5,-28.5,-20.0
+9741613,Charming Central Apt. Big Sunny Terrace!,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,22,179.0,224.5,45.5,25.0
+9897617,Gràcia | Study | Wi-Fi | Workspace | TV,la Vila de Gràcia,Gràcia,Entire home/apt,4,0.0,130,128.0,140.7,12.7,10.0
+9898380,Poblenou Penthouse Pool & Terrace,Provençals del Poblenou,Sant Martí,Entire home/apt,6,2.0,1,162.0,190.2,28.2,17.0
+9911528,Two-Bedroom Penthouse with Terrace,la Dreta de l'Eixample,Eixample,Entire home/apt,3,2.0,5,209.0,152.1,-56.9,-27.0
+10101846,4 Bedroom High-Rise Apartment Amazing views!,Sants,Sants-Montjuïc,Entire home/apt,5,4.0,22,139.0,165.7,26.7,19.0
+10114547,cosy terraced house near Stadium,la Maternitat i Sant Ramon,Les Corts,Entire home/apt,9,5.0,1,206.0,246.0,40.0,19.0
+10170589,Best location in BCN/ Plaza Catalunya,la Dreta de l'Eixample,Eixample,Entire home/apt,8,3.0,1,261.0,267.4,6.4,2.0
+10205793,Nice Apartment near Paseo de Gracia,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,1,111.0,173.2,62.2,56.0
+10276293,Apartment with terrace in Barcelona,la Sagrada Família,Eixample,Entire home/apt,4,2.0,11,142.0,132.3,-9.7,-7.0
+10642160,Trendy & Luminous Apartment in the City Center,el Fort Pienc,Eixample,Entire home/apt,4,2.0,7,195.0,151.2,-43.8,-22.0
+10663752,Past meets Present in stunning flat near Beach,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,6,2.0,5,134.0,162.4,28.4,21.0
+11110830,+30Y ONLY| STYLISH 2 BEDROOM | FAMILY APT  ¦,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,130,115.0,228.0,113.0,98.0
+11630284,Mediterranean breeze one step away from the beach,el Poblenou,Sant Martí,Entire home/apt,6,3.0,85,117.0,182.1,65.1,56.0
+12378302,+30Y ONLY| BARCELONA| SPACIOUS APT FOR 6,Sant Antoni,Eixample,Entire home/apt,6,2.0,130,109.0,208.5,99.5,91.0
+12506292,Trendy 3 Bed Apartment in Central BCN,Sant Antoni,Eixample,Entire home/apt,6,3.0,1,130.0,193.2,63.2,49.0
+12567485,UNIQUE PASEO DE GRACIA CASA BATLLÓ,la Dreta de l'Eixample,Eixample,Entire home/apt,8,4.0,1,736.0,299.9,-436.1,-59.0
+12622252,central 2 bed 5* APT with balcony,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,12,166.0,186.5,20.5,12.0
+12882521,"Terrace, sun and local lifestyle in Gracia",la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,128.0,147.0,19.0,15.0
+12894713,Cozy apartment in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,118.0,147.0,29.0,25.0
+12894714,Comfortable apartment next to S. Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,85,138.0,172.5,34.5,25.0
+12913113,"Centric and spacious,  excellent for families",l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,4.0,1,318.0,213.9,-104.1,-33.0
+13260441,Tranquilo apartamento zona de moda y cerca centro,el Poble Sec,Sants-Montjuïc,Entire home/apt,2,1.0,1,85.0,98.7,13.7,16.0
+13382536,Seaelegance Beachfront Center Best Reviews In The World,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,4,2.0,1,140.0,147.1,7.1,5.0
+13425112,"Sunny, central, AC, charming flat with balcony 2",Sant Antoni,Eixample,Entire home/apt,4,2.0,6,198.0,160.4,-37.6,-19.0
+13425371,"Sunny, central, AC, charming flat with balcony 2",Sant Antoni,Eixample,Entire home/apt,4,2.0,6,198.0,160.4,-37.6,-19.0
+13425534,"Sunny, central, AC, charming flat with balcony 4",Sant Antoni,Eixample,Entire home/apt,4,2.0,6,198.0,160.4,-37.6,-19.0
+13743908,FANTASTIC Flat with Terrace Close to Camp Nou,la Maternitat i Sant Ramon,Les Corts,Entire home/apt,8,4.0,3,122.0,194.1,72.1,59.0
+14464474,My Address in Barcelona Attic,la Dreta de l'Eixample,Eixample,Entire home/apt,3,2.0,16,129.0,156.1,27.1,21.0
+14482262,Beautiful and Charming.,la Dreta de l'Eixample,Eixample,Entire home/apt,5,2.0,1,137.0,179.0,42.0,31.0
+14498705,Ultra modern 2bed ap.@Arco de Triunfo-C/ALI BEI,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,3,504.0,173.2,-330.8,-66.0
+14667676,Art House Sepúlveda,Sant Antoni,Eixample,Entire home/apt,6,3.0,18,162.0,204.1,42.1,26.0
+14719647,Design apartment in Paralel,Sant Antoni,Eixample,Entire home/apt,4,2.0,1,184.0,155.4,-28.6,-16.0
+14852858,"Habitación tranquila con vistas/Quite room, views!",Horta,Horta-Guinardó,Private room,1,1.0,1,42.0,47.9,5.9,14.0
+15557828,BARCELONA|VINTAGE FLAT IN TRENDY BORN GOTHIC AREA¦,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,1.0,130,131.0,153.7,22.7,17.0
+15608461,Vintage style apartment in Gothic Quarter,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,130,91.0,146.1,55.1,61.0
+15762813,3-3 · Beautiful Apartment Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,29,94.0,135.3,41.3,44.0
+15815550,Art House Sagrada Familia with Nice Terrace,la Sagrada Família,Eixample,Entire home/apt,4,2.0,18,175.0,133.7,-41.3,-24.0
+16121764,4-2 Centrally-located Apartment,la Sagrada Família,Eixample,Entire home/apt,6,2.0,29,104.0,163.5,59.5,57.0
+16126731,3-1 · Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,29,109.0,168.2,59.2,54.0
+16223518,SPACIOUS CLASSIC APARTMENT NEXT TO PLAZA CATALUNYA,la Dreta de l'Eixample,Eixample,Entire home/apt,8,4.0,10,395.0,312.9,-82.1,-21.0
+16403800,Art House Mercat de Sant Antoni,Sant Antoni,Eixample,Entire home/apt,8,4.0,18,241.0,253.5,12.5,5.0
+16607851,Modern flat in Poblesec,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,2.0,42,114.0,120.1,6.1,5.0
+16704193,Art House Viladomat,Sant Antoni,Eixample,Entire home/apt,6,3.0,18,237.0,204.2,-32.8,-14.0
+16893987,Ático acogedor con gran terraza en centro ciudad,Sant Antoni,Eixample,Entire home/apt,5,3.0,1,110.0,160.7,50.7,46.0
+16935893,My Address in Barcelona 21,la Dreta de l'Eixample,Eixample,Entire home/apt,14,6.0,16,336.0,588.5,252.5,75.0
+16950208,My Address in Barcelona 22,la Dreta de l'Eixample,Eixample,Entire home/apt,14,6.0,16,303.0,588.5,285.5,94.0
+17034595,Central Double room close to the beach,el Parc i la Llacuna del Poblenou,Sant Martí,Private room,2,1.0,13,47.0,64.4,17.4,37.0
+17070772,Art House Floridablanca,Sant Antoni,Eixample,Entire home/apt,8,4.0,18,193.0,253.5,60.5,31.0
+17231660,Bright Penthouse Apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,2,0.0,2,85.0,100.1,15.1,18.0
+17307598,Ático exterior en Paseo de Gracia,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,3,109.0,161.2,52.2,48.0
+17343899,Nice views & silence in center BCN,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,1,221.0,152.4,-68.6,-31.0
+17375977,Art House City Centre Universitat,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,9,3.0,18,202.0,265.2,63.2,31.0
+17399082,Double room · Centrical Loft,el Raval,Ciutat Vella,Private room,1,1.0,1,42.0,54.3,12.3,29.0
+17426972,Apartment Suite Classic en La Rambla-Boqueria,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,6,252.0,132.3,-119.7,-48.0
+18280255,Gracia Terrace 2rooms,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,1,210.0,134.0,-76.0,-36.0
+18322249,★ELEGANT 3 BD Sagrada Familia/AC/1Go Wifi/SmartTV,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,7,180.0,239.0,59.0,33.0
+18338221,★SUNNY 3 BD PENTHOUSE MONTJUIC VIEWS/FIRA/CONGRESS,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,6,3.0,7,187.0,163.0,-24.0,-13.0
+18418085,Sobreático en Sepúlveda,Sant Antoni,Eixample,Entire home/apt,3,2.0,3,119.0,131.6,12.6,11.0
+18439011,Atico en Paseo de Gracia,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,3,99.0,161.0,62.0,63.0
+18559064,"Central & lovely studio near Rambla, AC, Wi-Fi",el Raval,Ciutat Vella,Entire home/apt,2,1.0,2,147.0,103.2,-43.8,-30.0
+18572961,"Bright, central & spacious studio, Rambla, AC",el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,2,173.0,129.5,-43.5,-25.0
+18580775,Les Corts | 3-Bedroom Apartment with Terrace,les Corts,Les Corts,Entire home/apt,7,3.0,15,182.0,216.5,34.5,19.0
+18580791,Les Corts | 1-Bedroom Apartment with Balcony,les Corts,Les Corts,Entire home/apt,4,1.0,15,144.0,141.2,-2.8,-2.0
+18666614,111TT31NOF22 · Barcelona Plaza Catalonia Apartment,el Barri Gòtic,Ciutat Vella,Entire home/apt,5,3.0,42,277.0,175.4,-101.6,-37.0
+18765714,Coqueto piso recién reformado,Sant Martí de Provençals,Sant Martí,Entire home/apt,6,3.0,1,82.0,130.4,48.4,59.0
+19011241,Les Corts | 2-Bedroom Apartment,les Corts,Les Corts,Entire home/apt,6,2.0,15,150.0,175.3,25.3,17.0
+19239896,L’Eixample | Private balcony | Home office | WiFi,la Sagrada Família,Eixample,Entire home/apt,5,4.0,130,163.0,162.9,-0.1,-0.0
+19280134,Barcelona | Terraza Privada | AC | TV | Atico,la Sagrada Família,Eixample,Entire home/apt,6,3.0,130,141.0,174.4,33.4,24.0
+19280939,4-bedroom apartment with views of Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,4.0,130,144.0,179.1,35.1,24.0
+19559005,★BRIGHT 3 BD APT Nr Sagrada Familia/AC/1Go Wifi,la Sagrada Família,Eixample,Entire home/apt,6,3.0,7,176.0,177.7,1.7,1.0
+19694387,★LUMINOUS 3 BD APT Nr Sagrada Familia/AC/1Go Wifi,la Sagrada Família,Eixample,Entire home/apt,6,3.0,7,183.0,177.8,-5.2,-3.0
+19694964,"Lovely apartment, BALCONY, AC, WIFI",la Vila de Gràcia,Gràcia,Entire home/apt,5,2.0,2,142.0,148.9,6.9,5.0
+19765455,Bright 2-bedroom apartment near St. Antoni Market,Sant Antoni,Eixample,Entire home/apt,4,2.0,1,92.0,142.4,50.4,55.0
+19839429,Diagonal | Apartment,les Corts,Les Corts,Entire home/apt,5,2.0,15,147.0,159.5,12.5,9.0
+19995748,"Lovely Ap in Plaça Catalunya, Unbeatable location!",la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,2,200.0,164.5,-35.5,-18.0
+20291512,1-4 · Sagrada Familia Views,la Sagrada Família,Eixample,Entire home/apt,5,2.0,29,106.0,148.8,42.8,40.0
+20309328,Homey apartment in the center with WIFI and A.A.,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,1,148.0,202.0,54.0,36.0
+20579430,Bright & quiet in Eixample close P. de Gracia av.,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,3,187.0,195.6,8.6,5.0
+20692509,Design apartment in the city center,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,3,163.0,155.0,-8.0,-5.0
+20966731,❤️️COMFY & CENTRIC❤️️ 8 min from LAS RAMBLAS !!,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,3.0,1,127.0,152.2,25.2,20.0
+21002036,Soak up the Sun with Unbeatable Views of the Sagrada Familia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,6,3.0,22,162.0,172.4,10.4,6.0
+21064083,"Chic apartment, 3 bedrooms near beach&city center!",la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,10,250.0,209.7,-40.3,-16.0
+21275294,Calle Hospital,el Raval,Ciutat Vella,Entire home/apt,6,2.0,16,115.0,161.7,46.7,41.0
+21527474,Plaza Catalunya Nice and Comfy 3.2,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,6,3.0,23,196.0,205.6,9.6,5.0
+21559043,"Super, Spacious in Sants with Terrace!",Sants,Sants-Montjuïc,Entire home/apt,4,3.0,12,88.0,138.4,50.4,57.0
+21654365,Apartment Suite Luxury en La Rambla - Boqueria,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,6,273.0,132.3,-140.7,-52.0
+21658683,Apartment Loft  en La Rambla - Boquería,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,6,246.0,132.3,-113.7,-46.0
+22330913,Cozy apartment 4bed close to Sagrada Familia,el Fort Pienc,Eixample,Entire home/apt,4,2.0,1,130.0,133.7,3.7,3.0
+22353005,Quiet & bright in Eixample close P. de Gracia av.,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,3,201.0,195.6,-5.4,-3.0
+22367248,"Spacious room with private bathroom, Pl Catalunya",la Dreta de l'Eixample,Eixample,Hotel room,2,1.0,7,151.0,184.7,33.7,22.0
+22374774,"Compact single room, shared bathroom, PL Catalunya",la Dreta de l'Eixample,Eixample,Hotel room,1,1.0,7,99.0,100.9,1.9,2.0
+22375401,"Single room with private bathroom, Placa Catalunya",la Dreta de l'Eixample,Eixample,Hotel room,1,1.0,7,140.0,168.0,28.0,20.0
+22375775,"Compact single room, shared bathroom, Pl Catalunya",la Dreta de l'Eixample,Eixample,Hotel room,1,1.0,7,90.0,100.9,10.9,12.0
+22453174,Vive como un barcelonés,el Poble Sec,Sants-Montjuïc,Entire home/apt,5,2.0,1,85.0,134.7,49.7,58.0
+22537657,BEST LOCATION IN GRACIA,la Vila de Gràcia,Gràcia,Entire home/apt,7,2.0,7,230.0,201.6,-28.4,-12.0
+22949272,Be Barcelona - Plaza Catalunya Nice and Comfy 2.3 (MP4),la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,23,156.0,173.0,17.0,11.0
+22991301,Confy One bedroom flat in the centre with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,29,275.0,139.0,-136.0,-49.0
+22991302,Cosy One bedroom in the centre with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,29,405.0,139.0,-266.0,-66.0
+23012707,7 Bedroom apartment in city centre- Classic Style,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,10,7.0,29,1072.0,367.7,-704.3,-66.0
+23031619,"Spacious 2 BR apartment, quick access to Downtown",la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,29,265.0,167.4,-97.6,-37.0
+23269806,Dreamy Duplex - Stylish Beach Loft,el Poblenou,Sant Martí,Entire home/apt,5,1.0,39,93.0,154.0,61.0,66.0
+23284398,Fully equipped studio with kitchenette & bathroom,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,1.0,29,405.0,113.4,-291.6,-72.0
+23284399,Studio located in the best part of the city,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,0.0,29,340.0,110.3,-229.7,-68.0
+23511046,Piso Sagrada Familia,el Baix Guinardó,Horta-Guinardó,Entire home/apt,4,3.0,1,89.0,121.9,32.9,37.0
+23621398,Art House Maiol with Terrace,la Sagrada Família,Eixample,Entire home/apt,3,2.0,18,179.0,121.6,-57.4,-32.0
+23664180,Unique & Spacious Flat 4BR Terrace 20M Ramblas,Sant Antoni,Eixample,Entire home/apt,10,4.0,3,198.0,295.2,97.2,49.0
+23690277,Superior Apartment with views to La Pedrera,la Dreta de l'Eixample,Eixample,Entire home/apt,7,2.0,5,286.0,265.6,-20.4,-7.0
+23694336,Superior Deluxe Six-bedroom Apartment,la Dreta de l'Eixample,Eixample,Entire home/apt,13,6.0,5,696.0,683.2,-12.8,-2.0
+23992269,Lovely apartment near the center,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,2.0,1,97.0,148.2,51.2,53.0
+24077783,Timeless style in this Family room with balcony,la Dreta de l'Eixample,Eixample,Hotel room,4,1.0,3,139.0,219.3,80.3,58.0
+24109664,Trendy 21st Century Duplex next to Paseo de Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,3,1.0,22,119.0,137.6,18.6,16.0
+24196638,Gràcia | 2 bedrooms | Private balcony with views,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,3,2.0,130,89.0,126.1,37.1,42.0
+24343358,Timeless style in a Double/Twin with balcony,la Dreta de l'Eixample,Eixample,Hotel room,2,1.0,3,106.0,181.7,75.7,71.0
+24343601,Timeless style in this Triple room,la Dreta de l'Eixample,Eixample,Hotel room,3,1.0,3,124.0,199.6,75.6,61.0
+24344024,The Gran Via Penthouse Apartime,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,12,168.0,137.2,-30.8,-18.0
+24448278,Eixample Dret Valencia / Cartagena by Interhome,la Sagrada Família,Eixample,Entire home/apt,3,1.0,19,134.0,118.6,-15.4,-11.0
+24448279,Eixample Dret Sagrada Familia by Interhome,la Sagrada Família,Eixample,Entire home/apt,2,1.0,19,126.0,107.8,-18.2,-14.0
+24448286,Eix.Dret:Roger de LLuria/Valencia by Interhome,la Dreta de l'Eixample,Eixample,Entire home/apt,8,5.0,19,285.0,298.6,13.6,5.0
+24448287,Eixample Dret Corsega Roger Lluria by Interhome,la Vila de Gràcia,Gràcia,Entire home/apt,4,3.0,19,154.0,159.3,5.3,3.0
+24448291,Eixample Esq Rocafort Diputacio by Interhome,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,3.0,19,162.0,154.2,-7.8,-5.0
+24448292,Eixample Esquerre Gran Via Balmes by Interhome,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,19,215.0,194.6,-20.4,-9.0
+24448297,Eixample Esquerre Arago Rocafort by Interhome,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,3,2.0,19,116.0,124.8,8.8,8.0
+24448299,Sants-Les Corts Galileu by Interhome,les Corts,Les Corts,Entire home/apt,4,2.0,19,290.0,159.4,-130.6,-45.0
+24448871,Plaza de Catalunya - Pso. de Gracia by Interhome,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,19,241.0,138.6,-102.4,-42.0
+24448873,Vila Olímpica: Sant Martí - Sardenya by Interhome,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,4,2.0,19,158.0,180.0,22.0,14.0
+24448877,Diagonal Mar by Interhome,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,4,2.0,19,236.0,155.6,-80.4,-34.0
+24448886,Sagrada Familia Grassot - Industria by Interhome,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,2,1.0,19,124.0,106.5,-17.5,-14.0
+24448889,Plaza Catalunya/Rda.Universidad by Interhome,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,19,242.0,214.0,-28.0,-12.0
+25025836,Besos · Bright apartment close to congress & por,el Besòs i el Maresme,Sant Martí,Entire home/apt,3,2.0,7,112.0,115.2,3.2,3.0
+25118567,Modernist style apartment in the most central location,la Dreta de l'Eixample,Eixample,Entire home/apt,10,5.0,1,450.0,408.8,-41.2,-9.0
+25204415,MODERN APARTMENT PLAZA CATALUNYA,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,10,375.0,230.4,-144.6,-39.0
+25233509,"Terrace, sea view at Diagonal Mar!",Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,8,4.0,10,395.0,258.5,-136.5,-35.0
+25262258,Chic Private Room w/ Bathroom – Walk Everywhere,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,1,86.0,53.4,-32.6,-38.0
+25363675,Nice and cosy studio in City Centre with Wi-Fi,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,29,379.0,119.2,-259.8,-69.0
+25364321,"Cosy studio right in Born, top location & balcony","Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,29,332.0,119.2,-212.8,-64.0
+25543821,Heart Of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,1,71.0,107.9,36.9,52.0
+25562552,Cosy two bedroom flat min Las  Ramblas- parking,el Raval,Ciutat Vella,Entire home/apt,6,2.0,29,338.0,163.9,-174.1,-52.0
+25759221,3 Bed Apartament   to Sagrada Familia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,4,3.0,1,125.0,128.5,3.5,3.0
+25856449,Great 2 bedroom apartment with parking close Born,el Fort Pienc,Eixample,Entire home/apt,6,2.0,29,304.0,188.7,-115.3,-38.0
+26024567,Double Room near Sagrada Familia,la Sagrada Família,Eixample,Private room,2,1.0,3,83.0,96.4,13.4,16.0
+26025102,Single room near the Sagrada Familia,el Fort Pienc,Eixample,Private room,1,1.0,3,67.0,55.6,-11.4,-17.0
+26025302,"Triple room, private bathroom near Sagrada Familia",la Sagrada Família,Eixample,Private room,3,1.0,3,98.0,105.9,7.9,8.0
+26105054,DB Nice apartment Sagrada Familia,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,4,3.0,2,105.0,159.5,54.5,52.0
+26426826,Lovely and Convenient Sagrada Familia Apartment,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,4,2.0,22,138.0,149.2,11.2,8.0
+26862103,Plaza España Apartime,el Poble Sec,Sants-Montjuïc,Entire home/apt,5,2.0,12,150.0,141.0,-9.0,-6.0
+27021820,Plaza Catalunya Nice and Comfy 2.1,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,23,119.0,121.9,2.9,2.0
+27761751,Renovated & Classic 3-Bedroom Sagrada Familia Apt.,la Sagrada Família,Eixample,Entire home/apt,6,3.0,22,139.0,166.9,27.9,20.0
+27797995,"Stylish apartment, near La Pedrera",l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,8,145.0,140.7,-4.3,-3.0
+28276809,4 Bedroom Apartment near Plaza Espanya & Camp Nou,Sants - Badal,Sants-Montjuïc,Entire home/apt,5,4.0,22,151.0,230.4,79.4,53.0
+28630105,Art House Cathedral Sagrada Familia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,6,3.0,18,186.0,179.3,-6.7,-4.0
+28830732,Flat with a balcony in Barcelona,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,1,106.0,104.4,-1.6,-2.0
+29053195,Kronos on the beach Attic Suite,la Barceloneta,Ciutat Vella,Entire home/apt,3,1.0,5,295.0,110.1,-184.9,-63.0
+29077423,Charming & Convenient Apartment Near Plaza Espanya,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,22,114.0,136.6,22.6,20.0
+29149684,Plaza Catalunya Nice and Comfy 3.1,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,23,172.0,151.4,-20.6,-12.0
+29154977,SibsBcn-Coliseum-Pl.Catalunya-Cozy&Central-style,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,6,175.0,163.5,-11.5,-7.0
+29309442,Bonito apto. en Poble Sec cerca Puerto Barcelona,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,2,153.0,123.5,-29.5,-19.0
+29480096,Apt in 22@ close to the beach,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,4,2.0,4,89.0,133.6,44.6,50.0
+29488646,Apto en Poble Sec cerca Puerto Barcelona,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,2,157.0,123.7,-33.3,-21.0
+29790364,"Great apt 7 beds, exterior, near Sagrada Familia",el Fort Pienc,Eixample,Entire home/apt,7,4.0,8,207.0,212.7,5.7,3.0
+29954662,Modern chic apartment near city center!,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,10,205.0,135.3,-69.7,-34.0
+30150814,PASSEIG GRACIA SUN BALCONY 2 BEDROOMS we care about your safety,la Dreta de l'Eixample,Eixample,Entire home/apt,5,2.0,1,178.0,195.6,17.6,10.0
+30497831,Enjoyable Apartement II,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,4,1.0,2,84.0,114.1,30.1,36.0
+30782224,Be Barcelona - Plaza Catalunya Nice and Comfy 1.1 (MP7),"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,23,116.0,118.6,2.6,2.0
+30840983,My Address in Barcelona 38,la Dreta de l'Eixample,Eixample,Entire home/apt,10,4.0,16,268.0,381.9,113.9,42.0
+31302139,Big apartment close to Camp Nou-well located wifi,Sants,Sants-Montjuïc,Entire home/apt,7,3.0,29,377.0,205.0,-172.0,-46.0
+31482550,"Renovated apartment with sea view, 5-1 (VJ)",la Barceloneta,Ciutat Vella,Entire home/apt,3,1.0,2,115.0,108.2,-6.8,-6.0
+31482730,Flat with balcony next to the beach (SV),la Barceloneta,Ciutat Vella,Entire home/apt,3,1.0,2,115.0,108.2,-6.8,-6.0
+31938846,Seafront suite with terrace,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,6,2.0,21,187.0,206.1,19.1,10.0
+32161334,SAGRADA FAMILIA SUNNY & COOL,la Sagrada Família,Eixample,Entire home/apt,7,3.0,1,600.0,188.7,-411.3,-69.0
+32200318,Be Barcelona - Plaza Catalunya Nice and Comfy 4.1 (MP8),"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,23,169.0,151.4,-17.6,-10.0
+32393656,"Close to Sants Station, ideal for couples!",Sants,Sants-Montjuïc,Entire home/apt,4,2.0,2,111.0,130.0,19.0,17.0
+32454174,Destination Downtown - Ultra Central,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,39,152.0,155.1,3.1,2.0
+32485771,Habitación Doble con balcón exterior-baño privado,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,3,89.0,108.5,19.5,22.0
+32910755,Sunny Apartment 3bed with terraze,la Dreta de l'Eixample,Eixample,Entire home/apt,3,3.0,4,196.0,170.0,-26.0,-13.0
+33147215,Fantástico apartamento a 5 minutos de playa,el Poblenou,Sant Martí,Entire home/apt,4,1.0,1,105.0,136.1,31.1,30.0
+33192456,Apartment only 150m from Sagrada Familia III,la Sagrada Família,Eixample,Entire home/apt,4,3.0,3,92.0,132.3,40.3,44.0
+33216922,Modernism and Style in the center of Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,80.0,146.9,66.9,84.0
+33393606,"Cozy room with balcony, 5min to Sagrada Familia",el Fort Pienc,Eixample,Private room,1,1.0,1,79.0,54.7,-24.3,-31.0
+33411076,Sants apartment,Sants - Badal,Sants-Montjuïc,Entire home/apt,6,3.0,2,138.0,245.2,107.2,78.0
+33411983,"Margarit, Ático en Poble Sec by Brummell",el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,6,159.0,132.1,-26.9,-17.0
+33697199,An oasis of peace in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,85,113.0,118.4,5.4,5.0
+33738040,Modernism and style in quiet and central area,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,85.0,146.9,61.9,73.0
+33771133,Penthouse in downtown Barcelona with lots of light,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,6,159.0,115.7,-43.3,-27.0
+33826880,Modernism and style in the heart of the city,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,80.0,146.9,66.9,84.0
+33898095,Modernist and stylish flat in idyllic location,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,80.0,146.9,66.9,84.0
+33899460,Modernist and stylish flat in the Eixample,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,90.0,146.9,56.9,63.0
+33932131,Modernist and stylish apartment in Eixample,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,90.0,146.9,56.9,63.0
+34111070,Eixample City Center 2br Flat | 3 min. Urgell,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,15,325.0,146.8,-178.2,-55.0
+34170515,Bright & Breezy,la Vila de Gràcia,Gràcia,Entire home/apt,5,3.0,39,162.0,178.3,16.3,10.0
+34298199,Apt Superior by Coliseum EnjoyBCN Apartments,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,3,136.0,218.8,82.8,61.0
+34298556,Grandeluxe Apartment  by Coliseum EnjoyBCN Apts,la Dreta de l'Eixample,Eixample,Entire home/apt,12,6.0,3,791.0,588.2,-202.8,-26.0
+34298679,Apartment Deluxe by Coliseum EnjoyBCN Apts,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,3,146.0,218.8,72.8,50.0
+34304675,Apartamento  Superior by Colon EnjoyBCN Apts,el Barri Gòtic,Ciutat Vella,Entire home/apt,8,3.0,4,276.0,221.0,-55.0,-20.0
+34304976,Apt Superior with breakfast by Colon EnjoyBCN Apts,el Barri Gòtic,Ciutat Vella,Entire home/apt,8,3.0,4,358.0,221.0,-137.0,-38.0
+34305195,Apartment Deluxe by Colon EnjoyBCN Apartments,el Barri Gòtic,Ciutat Vella,Entire home/apt,8,3.0,4,214.0,241.7,27.7,13.0
+34305408,Apt Deluxe with breakfast  by Colon EnjoyBCN Apts,el Barri Gòtic,Ciutat Vella,Entire home/apt,8,3.0,4,294.0,241.7,-52.3,-18.0
+34362628,Piso soleado con terraza en centro de Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,4.0,6,98.0,210.9,112.9,115.0
+34670261,Three bedroom duplex Poblenou apartment YouStylish,el Poblenou,Sant Martí,Entire home/apt,6,3.0,13,289.0,190.3,-98.7,-34.0
+34694701,ALGUERA Apartments - Apartamento 7 personas,Sant Andreu,Sant Andreu,Entire home/apt,6,3.0,3,148.0,177.4,29.4,20.0
+34729414,ALGUERA Apartments-  3 Bedroom apartment for 6 pax,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,8,146.0,219.4,73.4,50.0
+34729581,ALGUERA Apartments - 3 Bedroom apartment for 8 pax,la Dreta de l'Eixample,Eixample,Entire home/apt,8,3.0,8,186.0,277.1,91.1,49.0
+34730133,ALGUERA APARTMENTS -  3 Bedroom penthouse  6 pax,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,8,159.0,209.7,50.7,32.0
+34730498,ALGUERA Apartments -  2 Bedroom apartment 6 pax,el Fort Pienc,Eixample,Entire home/apt,6,2.0,8,141.0,175.3,34.3,24.0
+34730621,ALGUERA Apartments- 3Bedroom Apart terrace 4pax LT,la Dreta de l'Eixample,Eixample,Entire home/apt,4,3.0,8,85.0,181.5,96.5,114.0
+34797717,BARCELONA| FUNKY LIGHTS | PRIVATE BALCONY ¤,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,130,76.0,135.8,59.8,79.0
+34855635,Be Barcelona - Plaza Catalunya Nice and Comfy 4.2 (MP9),"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,6,3.0,23,254.0,205.6,-48.4,-19.0
+35143035,Durlet Beach two bedrooms apartment,el Poblenou,Sant Martí,Entire home/apt,5,2.0,3,130.0,149.6,19.6,15.0
+35144410,Durlet Beach superior two bedrooms apartment,el Poblenou,Sant Martí,Entire home/apt,5,2.0,3,148.0,163.5,15.5,10.0
+35145106,Durlet Beach familiar apartment with 3 bedrooms,el Poblenou,Sant Martí,Entire home/apt,7,3.0,3,162.0,203.1,41.1,25.0
+35378233,Large cosy room with best location,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,2,78.0,64.7,-13.3,-17.0
+35488866,Little & Cozy Apartment in Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,1.0,4,81.0,133.5,52.5,65.0
+35597125,Apartamento Bedmates -  Vilà i vila (5pax),el Poble Sec,Sants-Montjuïc,Entire home/apt,5,3.0,3,186.0,153.9,-32.1,-17.0
+35605066,Apartment in Gràcia. The authentic Barcelona!,la Vila de Gràcia,Gràcia,Entire home/apt,3,1.0,1,132.0,118.7,-13.3,-10.0
+35925229,Fantastic apartment in Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,1,200.0,146.5,-53.5,-27.0
+36501458,Beautiful Apartment on Las Ramblas | Sea Views,el Barri Gòtic,Ciutat Vella,Entire home/apt,8,3.0,1,485.0,216.3,-268.7,-55.0
+36563289,"Salles Pere IV, Double Deluxe Room",el Parc i la Llacuna del Poblenou,Sant Martí,Hotel room,2,1.0,4,159.0,146.6,-12.4,-8.0
+36563466,"Salles Pere IV, Triple Deluxe Room",el Parc i la Llacuna del Poblenou,Sant Martí,Hotel room,3,1.0,4,194.0,161.2,-32.8,-17.0
+36563695,"Salles Pere IV, Family Deluxe Room",el Parc i la Llacuna del Poblenou,Sant Martí,Hotel room,4,1.0,4,209.0,177.3,-31.7,-15.0
+36573621,Double room (Flat with terrace downtown),el Raval,Ciutat Vella,Private room,2,1.0,1,54.0,57.1,3.1,6.0
+36622270,Apto cerca Sagrada Familia con terraza comunitaria,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,6,2.0,3,266.0,153.7,-112.3,-42.0
+36793797,Poble Sec | TV | Cocina | Lavadora | Wifi | + 35,el Poble Sec,Sants-Montjuïc,Entire home/apt,5,4.0,130,172.0,172.2,0.2,0.0
+36823966,Modern 1 Bedroom Apartment in the Gothic,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,1.0,163,180.0,129.2,-50.8,-28.0
+36962698,Bogatell Beach - Sunny & Serene,el Poblenou,Sant Martí,Entire home/apt,2,0.0,39,74.0,112.7,38.7,52.0
+37140474,Eixample Luxury | 2BR Apartment with Private Terra,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,15,101.0,160.3,59.3,59.0
+37201753,Barcelona | Stylish apt | Near metro,Porta,Nou Barris,Entire home/apt,4,2.0,130,78.0,124.2,46.2,59.0
+37420408,Piso con Terraza Privada en Sant Antoni Barcelona,Sant Antoni,Eixample,Entire home/apt,5,4.0,2,182.0,174.6,-7.4,-4.0
+38309081,"PASSEIG DE GRÀCIA Apartment, BEST location in town",la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,4,180.0,162.1,-17.9,-10.0
+38446404,1213 - Ciutadella Nice Apartment,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,6,2.0,15,263.0,166.3,-96.7,-37.0
+38446418,1214 - Two Bedrooms Ciutadella Apartment,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,6,2.0,15,264.0,216.4,-47.6,-18.0
+38687208,Rosselló apto - Great Central Location,la Dreta de l'Eixample,Eixample,Entire home/apt,3,2.0,4,151.0,151.5,0.5,0.0
+38744917,Barcelona Beach | Bright Apt | Rooftop Terrace,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,8,3.0,130,141.0,267.5,126.5,90.0
+38768158,Barcelona | Stunning Beach Apt. | Rooftop Terrace,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,6,2.0,130,102.0,215.4,113.4,111.0
+38770272,Barcelona Beach | Sunny Apt | Rooftop Terrace,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,2,1.0,130,115.0,131.2,16.2,14.0
+39094761,Grace | Private Terrace | TV | Wi-Fi,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,130,96.0,148.7,52.7,55.0
+39213932,Amazing Views to Sagrada Familia and the sea !!!,el Fort Pienc,Eixample,Entire home/apt,7,3.0,4,112.0,186.8,74.8,67.0
+39219334,Casa PAULA - Eixample Barcelona,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,2,120.0,143.2,23.2,19.0
+39221445,Casa EMMA - Eixample Barcelona,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,2,120.0,143.1,23.1,19.0
+39555679,Art House Paral·lel 'Mercat Sant Antoni',el Poble Sec,Sants-Montjuïc,Entire home/apt,5,3.0,18,172.0,159.9,-12.1,-7.0
+39691518,Cozy Central Serviced Apartment with Balcony,Sant Antoni,Eixample,Entire home/apt,3,1.0,5,950.0,129.4,-820.6,-86.0
+39691563,Centrally Located Nordic-Design Apartment,Sant Antoni,Eixample,Entire home/apt,3,1.0,5,220.0,129.3,-90.7,-41.0
+39692277,Spacious Serviced Apartment in City Center,Sant Antoni,Eixample,Entire home/apt,6,2.0,5,207.0,176.7,-30.3,-15.0
+39709504,ALGUERA Apartments - 3 Bedroom LT Apartment 7 pax,Sant Andreu,Sant Andreu,Entire home/apt,7,3.0,3,69.0,195.0,126.0,183.0
+39709814,ALGUERA Apartments - Ático estudio 3 personas LE,Sant Andreu,Sant Andreu,Entire home/apt,3,2.0,3,52.0,118.8,66.8,128.0
+39737048,2 bedroom apartment Sata Park Guell Area,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,4,2.0,3,122.0,127.6,5.6,5.0
+39749632,Consell de Cent / Rambla Catalunya / Best Location,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,4,202.0,182.0,-20.0,-10.0
+39753264,Best apartment in Plaza España with free parquing.,Hostafrancs,Sants-Montjuïc,Entire home/apt,5,2.0,1,112.0,145.9,33.9,30.0
+39852429,Spacious & Centric 3BR Arc de Triomf/AC/Wifi,el Fort Pienc,Eixample,Entire home/apt,7,3.0,1,231.0,199.7,-31.3,-14.0
+40218634,Charm & Trendy,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,1,168.0,122.6,-45.4,-27.0
+40280569,Roomy Nordic-Designed Apartment in the City Center,Sant Antoni,Eixample,Entire home/apt,7,4.0,5,394.0,224.1,-169.9,-43.0
+40280595,"Luminous, Spacious Penthouse with Stunning Views",Sant Antoni,Eixample,Entire home/apt,6,3.0,5,311.0,198.5,-112.5,-36.0
+40439649,"1-2 · Acogedor apartmento en Eixample, Sagrada Familila",la Sagrada Família,Eixample,Entire home/apt,6,2.0,29,96.0,163.6,67.6,70.0
+40574903,Durlet Rambla 1BR apartment near the beach,el Poblenou,Sant Martí,Entire home/apt,2,1.0,2,81.0,108.7,27.7,34.0
+40575199,Durlet Rambla 2 bedrooms apartment,el Poblenou,Sant Martí,Entire home/apt,3,2.0,2,98.0,122.7,24.7,25.0
+40578133,"Tranquility, warm light and local life",Sant Martí de Provençals,Sant Martí,Entire home/apt,4,2.0,85,99.0,105.3,6.3,6.0
+40688533,ESSÈNCIA DE BARCELONA -POBLE SEC,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,2,135.0,129.4,-5.6,-4.0
+40907657,One bedroom apartment Ronda Sant Pere,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,13,198.0,166.2,-31.8,-16.0
+41025443,The charm of Barcelona's modernist architecture,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,3,167.0,174.3,7.3,4.0
+41039477,Loft de lujo en Barcelona centro,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,1,170.0,131.1,-38.9,-23.0
+41151318,Poblenou Beach Amazing Charm,el Poblenou,Sant Martí,Entire home/apt,3,1.0,1,82.0,118.3,36.3,44.0
+41734647,Raval 26,el Raval,Ciutat Vella,Entire home/apt,6,3.0,16,130.0,181.5,51.5,40.0
+41895465,Lucasland BCN 2-1 Casa Milà,la Sagrada Família,Eixample,Entire home/apt,4,3.0,7,174.0,146.9,-27.1,-16.0
+41895796,Lucasland BCN 2-2 Casa Sayrach,la Sagrada Família,Eixample,Entire home/apt,4,2.0,7,169.0,143.2,-25.8,-15.0
+41895963,Lucasland BCN 3-2 Casa Bellesguard,la Sagrada Família,Eixample,Entire home/apt,4,3.0,7,176.0,146.9,-29.1,-17.0
+41896056,Lucasland BCN 4-2- Casa de la Guarda,la Sagrada Família,Eixample,Entire home/apt,4,3.0,7,160.0,146.9,-13.1,-8.0
+41896154,Lucasland BCN - 5-0 - El Capricho de Gaudí,la Sagrada Família,Eixample,Entire home/apt,2,2.0,7,147.0,108.3,-38.7,-26.0
+41902123,Double Simple Room + Perfect Central Location,la Vila Olímpica del Poblenou,Sant Martí,Private room,2,1.0,13,47.0,83.9,36.9,79.0
+41902759,Twin Room Central + Close to the beach,el Parc i la Llacuna del Poblenou,Sant Martí,Private room,2,1.0,13,47.0,107.2,60.2,128.0
+41942714,Double Room with AC (Central + Beach),el Parc i la Llacuna del Poblenou,Sant Martí,Private room,2,1.0,13,47.0,107.2,60.2,128.0
+41976895,Salles Pere IV Double Deluxe with Terrace,el Parc i la Llacuna del Poblenou,Sant Martí,Private room,2,1.0,4,199.0,100.1,-98.9,-50.0
+42030176,Kronos on the beach suite 3,la Barceloneta,Ciutat Vella,Entire home/apt,4,2.0,5,295.0,136.0,-159.0,-54.0
+42057280,Kronos on the beach suite 1,la Barceloneta,Ciutat Vella,Entire home/apt,4,2.0,5,253.0,136.0,-117.0,-46.0
+42226195,Habitacion acogedora y muy bien comunicada.,Sants - Badal,Sants-Montjuïc,Private room,2,1.0,1,43.0,80.4,37.4,87.0
+42393313,Be Barcelona Nice and Comfy 1.3,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,23,161.0,151.4,-9.6,-6.0
+42399052,BARCELONA | BEAUTIFUL & CONTEMPORARY APARTMENT |¤,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,5,3.0,130,109.0,211.7,102.7,94.0
+42576874,MA12 - Piso terraza comunitaria en Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,21,83.0,136.4,53.4,64.0
+42577135,MA11 - Piso en Sants gran terraza comunitaria,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,21,83.0,136.4,53.4,64.0
+42577230,MAB2 - Piso a pie de calle con terraza privada,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,21,87.0,136.4,49.4,57.0
+42577795,RIU42 - Modern apartment in Montjuic,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,4.0,21,105.0,181.3,76.3,73.0
+42595301,MUN41 - Sagrada Família private terrace apartment,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,3,1.0,21,109.0,132.0,23.0,21.0
+42595805,MUN31 · MUN31 - Apt with private balcony Sagrada,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,3,2.0,21,91.0,135.6,44.6,49.0
+42596063,Barcelona | Cosy Apt | City Centre,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,130,89.0,154.5,65.5,74.0
+42596281,MUN21 - Apartment with balcony Sagrada Familia,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,3,2.0,21,91.0,135.6,44.6,49.0
+42597597,COR31 - Piso en el centro de Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,21,132.0,183.5,51.5,39.0
+42598391,MU21 - Large apartment FC Barcelona,Sants - Badal,Sants-Montjuïc,Entire home/apt,5,3.0,21,113.0,214.2,101.2,90.0
+42598611,FEL11 - Piso con terraza 15minutos Sagrada Familia,la Sagrera,Sant Andreu,Entire home/apt,6,3.0,21,83.0,161.3,78.3,94.0
+42600316,FEL42 -Piso amplio y tranquilo,la Sagrera,Sant Andreu,Entire home/apt,5,3.0,21,83.0,134.2,51.2,62.0
+42632088,Sunny apartment with private roof terrace,Sants - Badal,Sants-Montjuïc,Entire home/apt,4,2.0,130,75.0,198.2,123.2,164.0
+42696365,Style Studio IV | Quiet Modern | Center | AC |WiFi,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,1.0,2,127.0,107.2,-19.8,-16.0
+42821098,Apartamento 1 habitación en Park Güell,Vallcarca i els Penitents,Gràcia,Entire home/apt,4,1.0,2,84.0,105.6,21.6,26.0
+42848943,"Great 3 BR flat near Sants, all included",Sants,Sants-Montjuïc,Entire home/apt,7,3.0,163,222.0,213.8,-8.2,-4.0
+42875077,spacious 3 bedroom apartment in Sants all included,Sants,Sants-Montjuïc,Entire home/apt,5,3.0,163,98.0,176.8,78.8,80.0
+42876023,Superb apartament 2 chambres au coeur Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,163,165.0,174.7,9.7,6.0
+42921860,"Hotel Acta Laumon, Apartamento 3 dormitorios",la Sagrera,Sant Andreu,Entire home/apt,6,3.0,5,202.0,156.3,-45.7,-23.0
+43029037,Great 2 bedroom&2bathroom flat in Eixample parking,el Fort Pienc,Eixample,Entire home/apt,6,2.0,163,200.0,196.8,-3.2,-2.0
+43029643,Great 2 bedroom flat min Plaza Cataluña-parking,el Raval,Ciutat Vella,Entire home/apt,6,2.0,163,187.0,171.0,-16.0,-9.0
+43235590,Modern apartment in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,2,111.0,109.0,-2.0,-2.0
+43360752,Art House Renoir Plaza Universitat Sant Antoni,Sant Antoni,Eixample,Entire home/apt,5,3.0,18,186.0,185.7,-0.3,-0.0
+43395334,Confy 1 bedroom apartment in centre-with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,163,79.0,145.0,66.0,84.0
+43625607,Apartamento Bedmates -  Calabria,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,3,209.0,144.1,-64.9,-31.0
+43914177,Oasis Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,1.0,4,147.0,126.0,-21.0,-14.0
+43933683,Eixample | Game Room | Wi-Fi | TV | Sports Center,Sant Antoni,Eixample,Entire home/apt,8,4.0,130,170.0,266.0,96.0,56.0
+43934700,Donwtown & Spacious FamilyFriendly Flat 15m Rambla,el Poble Sec,Sants-Montjuïc,Entire home/apt,10,3.0,3,200.0,247.7,47.7,24.0
+44003746,Renovated & Contemporary Apt. Near Paseo de Gracia,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,5,2.0,22,119.0,188.6,69.6,58.0
+44015385,Ola Living Music 2,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,6,3.0,75,207.0,211.5,4.5,2.0
+44015386,Ola Living Music 1,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,6,2.0,75,203.0,205.8,2.8,1.0
+44030369,Ola Living Born 1,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,75,131.0,122.0,-9.0,-7.0
+44030374,Ola Living Petritxol Santa María Del Mar,el Barri Gòtic,Ciutat Vella,Entire home/apt,6,2.0,75,224.0,174.2,-49.8,-22.0
+44030376,Ola Living Petritxol La Boqueria,el Raval,Ciutat Vella,Entire home/apt,5,2.0,75,209.0,152.6,-56.4,-27.0
+44030378,Ola Living Petritxol Sagrada Familia,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,75,199.0,140.3,-58.7,-29.0
+44030379,Ola Living Petritxol La Pedrera,el Raval,Ciutat Vella,Entire home/apt,4,1.0,75,155.0,135.1,-19.9,-13.0
+44030381,Ola Living Petritxol Casa Batlló,el Barri Gòtic,Ciutat Vella,Entire home/apt,3,0.0,75,161.0,124.1,-36.9,-23.0
+44030678,"Small double room, private bathroom, Pl Cataluña",la Dreta de l'Eixample,Eixample,Private room,2,1.0,7,151.0,126.1,-24.9,-16.0
+44033762,Ola Living Calabria 0 Duplex,Sant Antoni,Eixample,Entire home/apt,6,2.0,75,162.0,205.7,43.7,27.0
+44033763,Ola Living Calabria 1 Duplex,Sant Antoni,Eixample,Entire home/apt,4,1.0,75,144.0,151.4,7.4,5.0
+44033766,Ola Living Calabria 2,Sant Antoni,Eixample,Entire home/apt,5,2.0,75,156.0,187.0,31.0,20.0
+44033767,Ola Living Calabria 7 Attic,Sant Antoni,Eixample,Entire home/apt,3,2.0,75,176.0,141.5,-34.5,-20.0
+44056386,Eixample's Hidden Gem and discover all of Barcelon,les Tres Torres,Sarrià-Sant Gervasi,Entire home/apt,3,1.0,1,208.0,105.1,-102.9,-49.0
+44095654,Ola Living Santa Anna 2,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,75,179.0,144.1,-34.9,-19.0
+44095656,Ola Living Santa Anna 4,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,75,187.0,144.1,-42.9,-23.0
+44096958,Apartamento 2 Habitaciones en Park Güell,Vallcarca i els Penitents,Gràcia,Entire home/apt,4,2.0,2,80.0,108.5,28.5,36.0
+44146386,Ola Living Gaudi,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,3,1.0,75,159.0,137.9,-21.1,-13.0
+44159663,Great location with a nice balcony,Sant Antoni,Eixample,Entire home/apt,5,3.0,1,122.0,168.0,46.0,38.0
+44330481,Four bedroom apartment in Aribau - You Stylish,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,7,4.0,13,234.0,284.3,50.3,21.0
+44330484,Two bedroom apartment Sagrada Familia-You Stylish,la Sagrada Família,Eixample,Entire home/apt,4,2.0,13,136.0,145.1,9.1,7.0
+44424568,111TT31TAM43 · Beautiful apartment in Montjuic,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,2.0,42,131.0,125.7,-5.3,-4.0
+44438820,Modernist apartment in Eixample,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,16,90.0,118.3,28.3,31.0
+44439686,Estudio con dos habitaciones exterior baño privado,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,4,2.0,3,150.0,134.9,-15.1,-10.0
+44469306,Modernist apartment in Barcelona centre,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,100.0,146.9,46.9,47.0
+44482987,Vale Suite 101: 2-Bed Flat with Balcony & Terrace,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,219.0,176.5,-42.5,-19.0
+44482988,Vale Suite 102: 2-Bed Flat with Balcony & Terrace,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,226.0,176.5,-49.5,-22.0
+44483001,Vale Suite 201 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,208.0,176.5,-31.5,-15.0
+44483010,Vale Suite 202 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,208.0,176.5,-31.5,-15.0
+44483026,Vale Suite 301 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,197.0,176.5,-20.5,-10.0
+44483036,Vale Suite 302 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,197.0,176.5,-20.5,-10.0
+44483046,Vale Suite 401 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,197.0,176.5,-20.5,-10.0
+44483063,Vale Suite 402 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,197.0,176.5,-20.5,-10.0
+44483077,Vale Suite 501 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,175.0,176.5,1.5,1.0
+44483088,Vale Suite 502 - 2 Bedroom Flat with Balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,12,197.0,176.5,-20.5,-10.0
+44483104,Vale Suite 601: 1-Bed Penthouse with 2 Terraces,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,3,1.0,12,204.0,129.2,-74.8,-37.0
+44485262,Art House  Rocafort Station `Sant Antoni´,Sant Antoni,Eixample,Entire home/apt,6,3.0,18,193.0,204.1,11.1,6.0
+44657096,Cosy room with best location,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,2,56.0,64.7,8.7,16.0
+44697705,Ola Living Hostal Diagonal 10 Individual,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Private room,1,1.0,75,84.0,120.3,36.3,43.0
+44697708,Ola Living Hostal Diagonal 12,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Private room,2,1.0,75,100.0,144.6,44.6,45.0
+44697709,Ola Living Diagonal A P1,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,7,4.0,75,174.0,271.1,97.1,56.0
+44697710,Ola Living Diagonal B P2,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,8,5.0,75,188.0,306.3,118.3,63.0
+45111588,L’Eixample | Fast Wi-Fi | Balcony | TV | Kitchen,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,130,165.0,245.0,80.0,48.0
+45128265,Barcelona| Big Spacious Apartment for 7,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,3.0,130,130.0,230.5,100.5,77.0
+45128612,Sant Martí | Fast Wi-Fi | Home Office | TV | AC,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,3,2.0,130,82.0,141.8,59.8,73.0
+45128842,+30Y ONLY | 3-bed apartment with view on Sagrada,la Sagrada Família,Eixample,Entire home/apt,4,3.0,130,95.0,144.2,49.2,52.0
+45128924,BARCELONA| APARTMENT FOR 6 NEAR PLAÇA ESPANYA,Sant Antoni,Eixample,Entire home/apt,6,3.0,130,106.0,214.1,108.1,102.0
+45129046,Lovely 2 bedroom apt in Sant Antoni - Barcelona,Sant Antoni,Eixample,Entire home/apt,4,2.0,130,106.0,157.6,51.6,49.0
+45129179,Cozy Apart in city Center Barcelona,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,6,2.0,130,83.0,188.4,105.4,127.0
+45129269,BARCELONA| NICE ATTIC STUDIO IN CITY CENTER,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,2,0.0,130,105.0,140.3,35.3,34.0
+45149374,Nice and cosy studio right in the city centre,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,0.0,163,155.0,115.0,-40.0,-26.0
+45171858,Great studio right in centre-top location,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,0.0,163,155.0,115.0,-40.0,-26.0
+45265445,Big 2 bedroom+2bathroom flat in Eixample parking,el Fort Pienc,Eixample,Entire home/apt,6,2.0,163,200.0,197.1,-2.9,-1.0
+45265578,Great studio in centre-top location,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,0.0,163,148.0,115.0,-33.0,-22.0
+45266586,Spacious bedroom with breakfast in Eixample,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,1.0,163,119.0,116.3,-2.7,-2.0
+45281672,Nice bedroom in Eixample with breakfast,Sant Antoni,Eixample,Private room,2,1.0,163,119.0,118.7,-0.3,-0.0
+45282768,Eixample | Wi-Fi | TV | Kitchen | Washer,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,130,99.0,192.0,93.0,94.0
+45282903,"Modern penthouse with sunny, private terrace",el Poblenou,Sant Martí,Entire home/apt,4,2.0,130,165.0,148.2,-16.8,-10.0
+45282942,Enjoy Barcelona in our flat with balcony,el Poblenou,Sant Martí,Entire home/apt,5,2.0,130,104.0,162.9,58.9,57.0
+45339212,+35Y ONLY| BIG APT WITH TERRACE IN POBLENOU,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,5,3.0,130,93.0,178.9,85.9,92.0
+45342192,Modern 2bed apartment close to Arco de Triunfo,el Fort Pienc,Eixample,Entire home/apt,4,2.0,3,216.0,136.0,-80.0,-37.0
+45356213,Charming 1 bedroom flat in Eixample with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,163,166.0,144.9,-21.1,-13.0
+45356687,Great studio right in centre,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,148.0,124.3,-23.7,-16.0
+45357613,Great 2 bedroom apartment right in Eixample-,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,163,165.0,174.7,9.7,6.0
+45588931,Great studio in the heart of the city,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,128.0,124.3,-3.7,-3.0
+45646688,Superb studio ideally located right in Born,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,128.0,124.3,-3.7,-3.0
+45652524,Central Borne close to the beach and las Ramblas,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,3,157.0,144.8,-12.2,-8.0
+45696029,Great bedroom with breakfast in Eixample,Sant Antoni,Eixample,Private room,2,1.0,163,119.0,118.7,-0.3,-0.0
+45766140,Female Only Room In La Barceloneta,la Barceloneta,Ciutat Vella,Private room,1,1.0,1,36.0,49.5,13.5,38.0
+45794650,BE BARCELONA ARCO DEL TRIUNFO SUNNY COLORS 3,la Dreta de l'Eixample,Eixample,Entire home/apt,8,3.0,23,912.0,271.5,-640.5,-70.0
+45856140,BE BARCELONA ARCO DEL TRIUNFO SUNNY COLORS 2,el Fort Pienc,Eixample,Entire home/apt,6,3.0,23,175.0,184.5,9.5,5.0
+45872838,BE BARCELONA ARCO DEL TRIUNFO SUNNY COLORS,el Fort Pienc,Eixample,Entire home/apt,6,3.0,23,148.0,184.6,36.6,25.0
+45904731,One bedroom flat mins Plaza Cataluña with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,163,148.0,145.0,-3.0,-2.0
+45955324,Bonito estudio recién reformado!,la Vila de Gràcia,Gràcia,Entire home/apt,3,1.0,4,85.0,121.4,36.4,43.0
+45967918,Lujo y amplitud Espectacular Terraza Centro ciudad,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,10,5.0,5,990.0,328.2,-661.8,-67.0
+46004789,Grey Vintage Paral.lel Barcelona Centro,Sant Antoni,Eixample,Entire home/apt,6,2.0,5,153.0,193.2,40.2,26.0
+46051597,a 2 double rooms Apartment in the city center,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,5,141.0,167.2,26.2,19.0
+46079657,Modern Spacious 3BR flat&2 bathroom in Eixample,Sants,Sants-Montjuïc,Entire home/apt,7,3.0,163,208.0,213.8,5.8,3.0
+46131550,Cosy studio  located in heart of Born,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,128.0,124.4,-3.6,-3.0
+46173680,Art House Micca 'Recinto Modernista Sant Pau',el Baix Guinardó,Horta-Guinardó,Entire home/apt,4,2.0,18,134.0,125.4,-8.6,-6.0
+46365453,Cute 1 bedroom apt in Eixample with balcony,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,130,112.0,124.4,12.4,11.0
+46386226,Amazing Sagrada Familia view - 2-bedroom apartment,la Sagrada Família,Eixample,Entire home/apt,4,2.0,16,278.0,122.1,-155.9,-56.0
+46386229,2-bedroom apartment- Amazing Sagrada Familia views,la Sagrada Família,Eixample,Entire home/apt,4,0.0,16,266.0,115.5,-150.5,-57.0
+46386232,Sensational 1-bedroom apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,2,1.0,16,241.0,107.4,-133.6,-55.0
+46389329,Amazing 1-bedroom apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,2,1.0,16,244.0,107.4,-136.6,-56.0
+46405880,Comfortable 2-bedroom apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,16,268.0,133.4,-134.6,-50.0
+46409602,Amazing  2-bedroom apartment Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,16,268.0,133.4,-134.6,-50.0
+46409985,Amazing 4-bedroom apart with Sagrada Familia views,la Sagrada Família,Eixample,Entire home/apt,8,4.0,16,509.0,224.9,-284.1,-56.0
+46410873,Large 3 bedroom Duplex with Sagrada Familia view,la Sagrada Família,Eixample,Entire home/apt,6,3.0,16,458.0,189.3,-268.7,-59.0
+46520716,"Great studio right in Born, all included","Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,131.0,124.3,-6.7,-5.0
+46613921,Cosy studio fully equipped right in city centre,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,128.0,124.3,-3.7,-3.0
+46652897,Nice Room with breakfast in Eixample,Sant Antoni,Eixample,Private room,2,1.0,163,119.0,118.7,-0.3,-0.0
+46673542,Modern 2-bedroom apartment in Gracia neighborhood,el Baix Guinardó,Horta-Guinardó,Entire home/apt,4,2.0,16,221.0,125.1,-95.9,-43.0
+46718816,Quiet 2-bedroom apartment in Gracia neighbourhood,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,4,2.0,16,221.0,131.9,-89.1,-40.0
+46719435,Superb studio right in Born fully equipped,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,128.0,124.3,-3.7,-3.0
+46786221,Amazing 3 bedroom+2bathroom minutes from Pl España,Sants,Sants-Montjuïc,Entire home/apt,7,3.0,163,208.0,213.8,5.8,3.0
+46806809,Great 2 bedroom apartment right in centre-parking,el Raval,Ciutat Vella,Entire home/apt,6,2.0,163,187.0,170.9,-16.1,-9.0
+46909501,Comfy 1 bedroom flat in Eixample with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,163,79.0,144.9,65.9,83.0
+46910060,My Address on the Beach and Sun,el Poblenou,Sant Martí,Entire home/apt,5,3.0,16,161.0,159.2,-1.8,-1.0
+47043666,Exterior double room in Hotel Praktik Bakery,la Dreta de l'Eixample,Eixample,Private room,2,1.0,3,170.0,124.0,-46.0,-27.0
+47109913,Ideal 2bedroom city centre-Plaza Cataluña -parking,el Raval,Ciutat Vella,Entire home/apt,6,2.0,163,187.0,170.9,-16.1,-9.0
+47111057,Fully equipped studio in city centre-right in Born,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,163,128.0,124.3,-3.7,-3.0
+47209976,Modernist and stylish flat in the heart of BCN,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,16,80.0,171.7,91.7,115.0
+47210869,Modernist and stylish flat in city center,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,80.0,146.9,66.9,84.0
+47461003,Warmth and comfort in the sought-after Eixample,el Fort Pienc,Eixample,Entire home/apt,6,4.0,85,208.0,204.7,-3.3,-2.0
+47461848,Spacious and elegant oasis in the best location,el Fort Pienc,Eixample,Entire home/apt,6,4.0,85,174.0,204.7,30.7,18.0
+47483536,"Great views, sunny, AirCon, close Sagrada Familia",el Baix Guinardó,Horta-Guinardó,Entire home/apt,4,3.0,1,111.0,121.9,10.9,10.0
+47709894,My Address in Plaza Real views,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,16,118.0,138.8,20.8,18.0
+47878338,Spacious Apartment with Terrace in St Antoni,Sant Antoni,Eixample,Entire home/apt,4,2.0,4,181.0,159.1,-21.9,-12.0
+47932207,Holiday with Terrace in Sant Antoni,Sant Antoni,Eixample,Entire home/apt,4,2.0,4,174.0,159.1,-14.9,-9.0
+47935259,Ola Living Petritxol Barri Gòtic,el Raval,Ciutat Vella,Entire home/apt,4,1.0,75,197.0,135.1,-61.9,-31.0
+47949102,Comfy 1 bedroom flat in Eixample with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,163,69.0,144.9,75.9,110.0
+48035923,Twin room Hotel Arenas Atiram,Pedralbes,Les Corts,Private room,2,1.0,4,172.0,85.7,-86.3,-50.0
+48178644,4 Mercat Sant Antoni,Sant Antoni,Eixample,Entire home/apt,8,3.0,2,177.0,236.0,59.0,33.0
+48179153,1- Mercat Sant Antoni,Sant Antoni,Eixample,Entire home/apt,8,4.0,2,129.0,264.9,135.9,105.0
+48275363,Habitacion Matrimonial Hotel Arenas Atiram,Pedralbes,Les Corts,Private room,2,1.0,4,182.0,51.5,-130.5,-72.0
+48585016,"Casa Cipriani Eixample, managed by Super-Host",la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,1,214.0,144.1,-69.9,-33.0
+48838055,Amazing 3-bedroom apartment in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,16,411.0,181.1,-229.9,-56.0
+48848060,Fantastic two-storey loft in Poblenou (160m²),el Poblenou,Sant Martí,Entire home/apt,5,3.0,1,109.0,165.2,56.2,52.0
+49091876,Huge & Spacious 3B Apartment Montjuic Fountains,el Poble Sec,Sants-Montjuïc,Entire home/apt,7,3.0,21,115.0,194.0,79.0,69.0
+49183111,Luxurious apartment in Sant Antoni,Sant Antoni,Eixample,Entire home/apt,6,3.0,1,192.0,193.2,1.2,1.0
+49206922,Apartamento acogedor en Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,5,113.0,142.1,29.1,26.0
+49309629,Centro: Passeig de Gracia - Casa Batllo,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,19,221.0,172.3,-48.7,-22.0
+49310121,My Address in Plaza Real with terrace,el Barri Gòtic,Ciutat Vella,Entire home/apt,8,3.0,16,163.0,227.8,64.8,40.0
+49333584,Colectia Stays Pau Claris - Double Room,la Dreta de l'Eixample,Eixample,Private room,2,1.0,6,174.0,125.7,-48.3,-28.0
+49375703,Stunning 4-bedroom apt with Sagrada Familia views,la Sagrada Família,Eixample,Entire home/apt,8,4.0,16,468.0,224.9,-243.1,-52.0
+49376170,Spacious 4 Bedroom Duplex Apartment in Gracia,el Baix Guinardó,Horta-Guinardó,Entire home/apt,7,4.0,16,320.0,191.8,-128.2,-40.0
+49379242,Bright 2 Bedroom Apartment in Gracia neighbourhood,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,4,2.0,16,221.0,131.8,-89.2,-40.0
+49477010,Kronos on the beach suite 4,la Barceloneta,Ciutat Vella,Entire home/apt,4,2.0,5,298.0,136.0,-162.0,-54.0
+49477480,Kronos on the beach suite 2,la Barceloneta,Ciutat Vella,Entire home/apt,4,2.0,5,243.0,136.0,-107.0,-44.0
+49491415,ACOGEDOR APARTAMENTO EN POBLENOU,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,4,2.0,5,100.0,134.2,34.2,34.0
+49492382,Precioso apartamento + Parking cerca de la playa,el Poblenou,Sant Martí,Entire home/apt,6,3.0,5,110.0,170.7,60.7,55.0
+49503015,Apartament next to the beach!,la Barceloneta,Ciutat Vella,Entire home/apt,4,2.0,4,106.0,123.8,17.8,17.0
+49624553,Huge 4-Bedroom Apt - Stunning Sagrada Familia View,la Sagrada Família,Eixample,Entire home/apt,8,4.0,16,468.0,224.9,-243.1,-52.0
+49749120,Ella Hostel habitación individual baño compartido,la Dreta de l'Eixample,Eixample,Private room,1,1.0,16,75.0,70.2,-4.8,-6.0
+49749459,Ella Hostel habitación doble baño privado,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,96.0,70.6,-25.4,-26.0
+49749559,Ella Hostel habitación doble/triple superior,la Dreta de l'Eixample,Eixample,Private room,3,1.0,16,105.0,77.6,-27.4,-26.0
+49763238,Eixample | Balcón | Cocina | Wifi | TV | Lavadora,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,130,141.0,145.3,4.3,3.0
+49763366,Eixample | Kitchen | Wi-Fi | TV | Air conditioning,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,130,98.0,159.7,61.7,63.0
+49763542,Eixample | Kitchen | Wi-Fi | TV | Washer | AC,la Dreta de l'Eixample,Eixample,Entire home/apt,2,2.0,130,116.0,149.3,33.3,29.0
+49764941,Two bedroom apartment Sagrada Familia-You Stylish,la Sagrada Família,Eixample,Entire home/apt,4,2.0,13,158.0,145.1,-12.9,-8.0
+49783680,1208 - EXCLUSIVE DESIGN APARTMENT,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,15,327.0,187.3,-139.7,-43.0
+49818673,Relax and local life in Gracia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,5,2.0,85,96.0,150.7,54.7,57.0
+49901927,Ola Living Broto,la Dreta de l'Eixample,Eixample,Entire home/apt,8,4.0,75,404.0,328.1,-75.9,-19.0
+49960362,Átic with terrace Incredible views Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,3,1.0,8,145.0,116.2,-28.8,-20.0
+49996522,Hab doble en el corazón de Barcelona,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,1,76.0,58.3,-17.7,-23.0
+50063836,Ella Hostel habitación twin  baño compartido,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,83.0,77.1,-5.9,-7.0
+50064483,Ella Hostel habitación doble baño compartido,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,82.0,77.2,-4.8,-6.0
+50081241,Ella Hostel habitacion triple con baños compartido,la Dreta de l'Eixample,Eixample,Private room,3,1.0,16,103.0,84.8,-18.2,-18.0
+50173384,Central Apartment Close to the Beach,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,1,47.0,114.8,67.8,144.0
+50229454,4br flat in Poble Sec,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,4.0,2,79.0,165.5,86.5,109.0
+50230242,"Pelai, Pelayo - Pça. Universitat i Pça. Catalunya-",l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,2,342.0,182.8,-159.2,-47.0
+50299940,Downtown Plaza Cataluña 2 Bedroom Apartment,la Dreta de l'Eixample,Eixample,Entire home/apt,5,2.0,13,240.0,205.3,-34.7,-14.0
+50335687,0P-3 · Sagrada Familila P3,la Sagrada Família,Eixample,Entire home/apt,6,2.0,29,114.0,163.6,49.6,44.0
+50405013,Simply Stunning - Hidden gem in the heart of Poble Sec,el Poble Sec,Sants-Montjuïc,Entire home/apt,7,3.0,39,184.0,196.7,12.7,7.0
+50430282,Loft in Gracià with terrace,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,42,108.0,116.3,8.3,8.0
+50436765,Luminescent Valencia II,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,42,129.0,169.7,40.7,32.0
+50477947,Past meets present in vibrant flat near la SAGRADA,la Sagrada Família,Eixample,Entire home/apt,6,3.0,5,135.0,161.7,26.7,20.0
+50773012,Seneca 7 BCN near Paseo de Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,2,213.0,135.4,-77.6,-36.0
+50774339,Family apartment  close to paseo de gracia,la Vila de Gràcia,Gràcia,Entire home/apt,5,3.0,2,217.0,153.0,-64.0,-29.0
+50835747,Charming studio on Passeig de Gràcia,la Dreta de l'Eixample,Eixample,Entire home/apt,4,0.0,130,137.0,170.9,33.9,25.0
+51054363,My Address in Plaza Real,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,16,123.0,138.8,15.8,13.0
+51075499,Ático con terraza en l'Eixample de Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,1,180.0,189.3,9.3,5.0
+51100763,Grace | Balcony | WiFi | Washer | Central location,la Vila de Gràcia,Gràcia,Entire home/apt,5,2.0,130,105.0,163.4,58.4,56.0
+51180637,Comfort Double Room City View,la Dreta de l'Eixample,Eixample,Private room,2,1.0,9,140.0,76.2,-63.8,-46.0
+51186421,Centric Doble Room City View,la Dreta de l'Eixample,Eixample,Private room,2,1.0,9,131.0,76.2,-54.8,-42.0
+51186646,Downton Double Room Gallery City View,la Dreta de l'Eixample,Eixample,Private room,2,1.0,9,131.0,126.8,-4.2,-3.0
+51186718,Double Room Gallery extra bed,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,3,1.0,9,157.0,122.0,-35.0,-22.0
+51186902,Internal Standart Double Room,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,9,121.0,66.7,-54.3,-45.0
+51186998,Luxe Triple Room Balcony City View Ronda Sant Pere,la Dreta de l'Eixample,Eixample,Private room,3,1.0,9,163.0,139.4,-23.6,-14.0
+51187086,Triple Room City View,la Dreta de l'Eixample,Eixample,Private room,3,1.0,9,162.0,83.7,-78.3,-48.0
+51196577,Family-friendly Oasis in the City Center,Sant Antoni,Eixample,Entire home/apt,6,3.0,22,195.0,205.0,10.0,5.0
+51224993,"Spacious, Elegant Central Barcelona Apt",la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,12,275.0,231.6,-43.4,-16.0
+51273806,Catalonia Barcelona Plaza 4* Hotel - Double room,Hostafrancs,Sants-Montjuïc,Private room,2,0.0,7,273.0,100.0,-173.0,-63.0
+51274251,Catalonia Barcelona Plaza Hotel 4* - Triple room,Hostafrancs,Sants-Montjuïc,Private room,3,0.0,7,329.0,110.0,-219.0,-67.0
+51274333,Family Suite - Catalonia Barcelona Plaza 4*,Hostafrancs,Sants-Montjuïc,Private room,6,0.0,7,559.0,146.3,-412.7,-74.0
+51274434,Suite with Terrace - Catalonia Barcelona Plaza 4*,Hostafrancs,Sants-Montjuïc,Private room,2,0.0,7,495.0,100.0,-395.0,-80.0
+51274468,"Suite ""The Clock"" - Catalonia Barcelona Plaza 4*",Hostafrancs,Sants-Montjuïc,Private room,2,0.0,7,424.0,100.0,-324.0,-76.0
+51275249,Catalonia Gran Vía BCN 4* Hotel - Double room,Sant Antoni,Eixample,Private room,2,0.0,4,193.0,106.0,-87.0,-45.0
+51275394,Catalonia Gran Vía BCN 4* - Double room with views,Sant Antoni,Eixample,Private room,2,0.0,4,203.0,106.0,-97.0,-48.0
+51275438,Catalonia Gran Vía BCN 4* Hotel - Family room,Sant Antoni,Eixample,Private room,4,0.0,4,262.0,127.9,-134.1,-51.0
+51275487,Catalonia Gran Vía BCN 4* Hotel - Superior room,Sant Antoni,Eixample,Private room,2,0.0,4,223.0,106.1,-116.9,-52.0
+51296683,Catalonia Barcelona Plaza 4* - Room with views,Hostafrancs,Sants-Montjuïc,Private room,2,0.0,7,288.0,100.0,-188.0,-65.0
+51296945,Catalonia Bcn Plaza 4* - Deluxe room with views,Hostafrancs,Sants-Montjuïc,Private room,2,1.0,7,324.0,102.8,-221.2,-68.0
+51462459,Brummell Apartments Montjuïc,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,6,142.0,126.4,-15.6,-11.0
+51569288,Three bedroom superior apartment Paseo de Gracia - You Stylish,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,1,427.0,241.5,-185.5,-43.0
+51590412,Classy and Luxurious Central Apartment,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,12,201.0,150.9,-50.1,-25.0
+51720906,El Piano de Enrique,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,5,423.0,194.4,-228.6,-54.0
+51845044,New Apartments in Sagrada Familia,el Guinardó,Horta-Guinardó,Entire home/apt,2,1.0,13,137.0,124.5,-12.5,-9.0
+51897081,Apartment next to La Sagrada Familia,el Guinardó,Horta-Guinardó,Entire home/apt,4,1.0,13,156.0,150.5,-5.5,-4.0
+52137732,Colectia Stays PauClaris - Double Room Pau Claris,la Dreta de l'Eixample,Eixample,Private room,2,1.0,6,181.0,125.7,-55.3,-31.0
+52139591,Colectia Stays Pau Claris - Double Deluxe Room,la Dreta de l'Eixample,Eixample,Private room,3,1.0,6,183.0,138.2,-44.8,-24.0
+52139610,Colectia Stays Pau Claris - Double Superior Room,la Dreta de l'Eixample,Eixample,Private room,3,1.0,6,186.0,138.2,-47.8,-26.0
+52140381,Colectia Stays Pau Claris - Friends & Family,la Dreta de l'Eixample,Eixample,Private room,4,2.0,6,208.0,170.7,-37.3,-18.0
+52161419,Economy double room in Hotel Praktik Bakery,la Dreta de l'Eixample,Eixample,Private room,2,1.0,3,165.0,124.0,-41.0,-25.0
+52161844,Family room at Hotel Praktik Bakery,la Dreta de l'Eixample,Eixample,Private room,4,1.0,3,340.0,150.0,-190.0,-56.0
+52263771,Double Room Balcony Extra Bed,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,3,1.0,9,151.0,122.0,-29.0,-19.0
+52263906,Double Room Extra Bed City View,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,3,1.0,9,157.0,122.0,-35.0,-22.0
+52631655,Two bedroom apartment Sagrada Familia-You Stylish,la Sagrada Família,Eixample,Entire home/apt,4,2.0,13,143.0,145.1,2.1,1.0
+52789225,Lovely 2bed apartment in trendy Poble-Sec,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,130,90.0,135.8,45.8,51.0
+52932715,Beautiful apt for 7 close to Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,7,4.0,130,189.0,215.1,26.1,14.0
+52997086,FEL41 - Great apartment with terrace,el Congrés i els Indians,Sant Andreu,Entire home/apt,6,3.0,21,99.0,133.4,34.4,35.0
+53140489,Central 1 BR apartment close to beaches,el Barri Gòtic,Ciutat Vella,Entire home/apt,2,1.0,29,470.0,123.9,-346.1,-74.0
+53158023,Single Room Hotel Arenas Atiram,Pedralbes,Les Corts,Private room,1,1.0,4,172.0,78.0,-94.0,-55.0
+53158054,Triple room Hotel Arenas Atiram,Pedralbes,Les Corts,Private room,3,1.0,4,241.0,94.2,-146.8,-61.0
+53227990,"Sunlit Expansive Terrace, AC & Outdoor seating",la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,39,151.0,216.3,65.3,43.0
+53228011,"Eixample : AC, Sunlit Balcony & Prime Location",la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,7,3.0,39,144.0,208.3,64.3,45.0
+53323226,Tranquil&Stylish Haven steps from Sagrada Familia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,2,1.0,1,147.0,100.6,-46.4,-32.0
+53373511,Colorful and spacious home in perfect location,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,8,4.0,85,176.0,240.0,64.0,36.0
+53398022,Beautiful apartment in the heart of Sant Antoni,Sant Antoni,Eixample,Entire home/apt,6,3.0,85,151.0,212.1,61.1,40.0
+53410760,Economy Room | Chic & Basic Lemon,el Raval,Ciutat Vella,Private room,2,1.0,3,118.0,96.7,-21.3,-18.0
+53410851,Exterior Double Room | Chic & Basic Lemon,el Raval,Ciutat Vella,Private room,2,1.0,3,124.0,58.1,-65.9,-53.0
+53410904,Superior Double Balcony | Chic & Basic Lemon,el Raval,Ciutat Vella,Private room,2,1.0,3,135.0,96.7,-38.3,-28.0
+53411031,Double/Twin Deluxe | chic&basic Reding,el Raval,Ciutat Vella,Private room,2,1.0,3,151.0,58.1,-92.9,-62.0
+53411158,Superior Terraza | chic&basic Reding,el Raval,Ciutat Vella,Private room,2,1.0,3,172.0,58.1,-113.9,-66.0
+53636634,Habitación Double Interior- TWIN,el Raval,Ciutat Vella,Private room,2,1.0,4,143.0,53.4,-89.6,-63.0
+53745044,"Akira Flats, close to Sagrada Familia",el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,5,3.0,10,225.0,181.0,-44.0,-20.0
+53778312,City Centre Boutique Apartment in Rambla Catalunya for 6,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,20,216.0,234.2,18.2,8.0
+53778897,Pool and Terrace Attic Apartment in Gràcia for 6,la Vila de Gràcia,Gràcia,Entire home/apt,6,2.0,20,133.0,171.8,38.8,29.0
+53781954,Penthouse in the Center with Private Terrace for 6,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,6,3.0,20,153.0,180.4,27.4,18.0
+53789237,Attic with Private Terrace in City Center for 6,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,6,3.0,20,154.0,180.4,26.4,17.0
+53805151,Bright Executive Apartment in Sarrià – Pedralbes for 4,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,4,2.0,20,118.0,171.3,53.3,45.0
+54158456,New and modern apartment in hip neighbourhood,Sant Antoni,Eixample,Entire home/apt,4,1.0,2,218.0,140.0,-78.0,-36.0
+54158916,"Elegant, recently renovated, trendy Bcn area",Sant Antoni,Eixample,Entire home/apt,5,3.0,2,298.0,177.5,-120.5,-40.0
+54269832,Apartment Suite Japan en La Rambla-Boqueria,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,6,250.0,132.3,-117.7,-47.0
+54342312,Cheerful Olympic Village Beach Apartment,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,3,2.0,22,118.0,164.3,46.3,39.0
+514557338639463011,Three bedroom apartment in Sant Antoni-You Stylish,Sant Antoni,Eixample,Entire home/apt,6,3.0,13,181.0,202.6,21.6,12.0
+548261568232919218,1 Bedroom Apartment Passeig de Gracia,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,6,227.0,148.5,-78.5,-35.0
+548963767781137795,Single room,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,1,1.0,6,131.0,60.1,-70.9,-54.0
+548986047801675449,Habitación Doble estándar en Habana Hoose,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,6,145.0,110.0,-35.0,-24.0
+548990291668456542,Habitación Doble Deluxe con balcón en Habana Hoose,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,6,157.0,110.0,-47.0,-30.0
+552598074343238840,"BORNE SANTA Mª DEL MAR, sustainable apartment","Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,3,1.0,2,183.0,127.4,-55.6,-30.0
+554172251497712287,Four bedroom new apartment in Diputació,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,5,4.0,13,242.0,172.6,-69.4,-29.0
+554261268550964592,Urban green in BCN,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,3.0,1,144.0,126.0,-18.0,-12.0
+554918816305355772,"Sagrada Familia views, big and bright apartment",el Fort Pienc,Eixample,Entire home/apt,7,4.0,9,179.0,214.0,35.0,20.0
+557828567204201541,Cozy Apartment with views of Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,5,2.0,130,93.0,154.2,61.2,66.0
+557840931146065420,2-2 Sagrada Familia Sunny Apartment,la Sagrada Família,Eixample,Entire home/apt,6,2.0,29,107.0,163.6,56.6,53.0
+558386538650616295,Apartamentos Bedmates - Vila i vila 77 (8pax),el Poble Sec,Sants-Montjuïc,Entire home/apt,8,2.0,3,207.0,198.9,-8.1,-4.0
+568682312882868265,L’Eixample | Private balcony | Home office | WiFi,la Sagrada Família,Eixample,Entire home/apt,5,4.0,130,131.0,170.2,39.2,30.0
+570202381452386809,111TT712LAM21 · Modern &amp; Spacious Mallorca,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,3.0,42,211.0,224.4,13.4,6.0
+572182415885999147,City heart,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,2,126.0,132.3,6.3,5.0
+579508271168576240,Precioso apartamento en Les Corts,les Corts,Les Corts,Entire home/apt,3,2.0,42,123.0,135.1,12.1,10.0
+580158039033194716,3 Bedroom Port Forum | Diagonal Mar,el Besòs i el Maresme,Sant Martí,Entire home/apt,7,3.0,13,96.0,183.4,87.4,91.0
+582489186797700658,Nice one bedroom flat in Eixample with parking,el Fort Pienc,Eixample,Entire home/apt,4,1.0,163,148.0,145.0,-3.0,-2.0
+589579390626905653,Vale Beach Poblenou,el Poblenou,Sant Martí,Entire home/apt,4,1.0,12,125.0,136.3,11.3,9.0
+589611910355643304,Apartamento amplio y moderno en el corazón de Bcn,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,2,248.0,133.1,-114.9,-46.0
+594103327704458757,Ola Living Merce Aire 2,el Barri Gòtic,Ciutat Vella,Entire home/apt,5,4.0,75,238.0,182.9,-55.1,-23.0
+598279996217567217,Ella Hostel Ramblas habitación triple superior,el Raval,Ciutat Vella,Private room,3,1.0,16,158.0,110.1,-47.9,-30.0
+598289001750566068,EllaHostel Ramblas habitación individual con ducha,el Raval,Ciutat Vella,Private room,1,1.0,16,89.0,54.7,-34.3,-39.0
+598303149863205503,Ella Hostel Ramblas habitación doble baño privado,el Raval,Ciutat Vella,Private room,2,1.0,16,128.0,100.2,-27.8,-22.0
+598352755393860082,Ella Hostel Ramblas habitación doble superior,el Raval,Ciutat Vella,Private room,2,1.0,16,128.0,100.2,-27.8,-22.0
+598356191171066552,Ella Hostel Ramblas habitación doble con ducha,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,16,105.0,62.5,-42.5,-40.0
+598359787271622681,Ella Hostel Ramblas habitación twin con ducha,el Raval,Ciutat Vella,Private room,2,1.0,16,99.0,60.1,-38.9,-39.0
+602465982075695391,"Rambla Poblenou with balcony, close to sea, quiet",el Poblenou,Sant Martí,Entire home/apt,4,3.0,1,152.0,137.4,-14.6,-10.0
+608326711171270326,Double room with bay window. Private bathroom,el Raval,Ciutat Vella,Private room,2,1.0,7,156.0,98.3,-57.7,-37.0
+615552802893797485,Beautiful apartment overlooking Plaza Catalunya,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,85,114.0,173.8,59.8,52.0
+619221117496490646,Plaza Catalunya IX Apartment,el Raval,Ciutat Vella,Entire home/apt,2,1.0,130,124.0,113.3,-10.7,-9.0
+627265064954604092,Central apartment with amazing views,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,0.0,130,117.0,138.3,21.3,18.0
+627265292877158257,Family apartment | Stay Unique Apartments Cent,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,130,95.0,174.5,79.5,84.0
+627265697042852881,3bed Apartment with Port Views,la Barceloneta,Ciutat Vella,Entire home/apt,4,3.0,130,128.0,137.8,9.8,8.0
+629497618747603407,Moianes | Apartment,Hostafrancs,Sants-Montjuïc,Entire home/apt,5,2.0,15,139.0,167.8,28.8,21.0
+630164181422001308,Bright Apartment next to Plaça de Catalunya,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,130,136.0,175.6,39.6,29.0
+635390589497826280,Precioso apartamento en la mejor zona de Barcelona,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,2,1.0,1,161.0,136.0,-25.0,-16.0
+637529350254259653,Elegant apartment Camp Nou,Sants - Badal,Sants-Montjuïc,Entire home/apt,6,2.0,17,112.0,249.2,137.2,122.0
+639532767514790712,Apartment with terrace a step away from Montjuic,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,85,109.0,134.4,25.4,23.0
+639535093685040414,Spacious 3 bed Apt. in the heart of Sant Antoni,Sant Antoni,Eixample,Entire home/apt,6,3.0,85,118.0,194.0,76.0,64.0
+639651152189598622,Centrally located | Stay Unique Apartments Bruc,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,130,127.0,197.3,70.3,55.0
+640247261761923344,Casanova | Superior 1-Bedroom Apartment,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,15,183.0,142.7,-40.3,-22.0
+640247295903048065,Casanova | 1-Bedroom Apartment,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,15,163.0,142.8,-20.2,-12.0
+640247356626623830,Casanova | 1-Bedroom Apartment with Street View,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,15,173.0,142.7,-30.3,-18.0
+640269677620707994,SibsBcn-PaseodeGracia Luxury Exclusive Gaudi,la Dreta de l'Eixample,Eixample,Entire home/apt,12,5.0,6,411.0,465.0,54.0,13.0
+640985189020592082,Bright Apartment at Barcelona Port,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,6,3.0,130,116.0,255.8,139.8,121.0
+643237642648902323,Ola Living Macba 1,el Raval,Ciutat Vella,Entire home/apt,2,1.0,75,124.0,111.8,-12.2,-10.0
+643237654635430610,Ola Living Macba 2,Sant Antoni,Eixample,Entire home/apt,3,2.0,75,134.0,154.7,20.7,15.0
+643237668014309054,Ola Living Macba 0,Sant Antoni,Eixample,Entire home/apt,4,3.0,75,187.0,191.1,4.1,2.0
+646086748806529148,ET3 Habitación privada en BCN para 2,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,41.0,61.1,20.1,49.0
+648293667457187687,3bed/3bath Apartment in BCN Sants,Sants,Sants-Montjuïc,Entire home/apt,6,3.0,130,120.0,211.7,91.7,76.0
+648418271959360998,Elegant Eixample Apartment nicely decorated,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,1,122.0,117.3,-4.7,-4.0
+649681231556673057,L’Eixample | Private terrace | Washer | Kitchen,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,130,120.0,197.3,77.3,64.0
+651470163593240325,BALCONY CENTRAL DOUBLE ROOM,la Dreta de l'Eixample,Eixample,Private room,2,1.0,3,65.0,81.4,16.4,25.0
+652949441685292527,CENTRAL GALLERY DOUBLE ROOM,la Dreta de l'Eixample,Eixample,Private room,2,1.0,3,55.0,81.4,26.4,48.0
+656117489866704375,Duplex de diseño en el centro ciudad,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,5,163.0,182.9,19.9,12.0
+657929524889873860,Lof Premium Double Suite with terrace Barcelona,les Corts,Les Corts,Private room,4,1.0,1,115.0,74.9,-40.1,-35.0
+659169786153328646,Central Modern Apartment with Pool,Provençals del Poblenou,Sant Martí,Entire home/apt,2,1.0,130,100.0,128.4,28.4,28.0
+661534419768040453,Jardín secreto en el corazón de Barcelona,el Raval,Ciutat Vella,Private room,2,1.0,1,90.0,57.1,-32.9,-37.0
+662265681470797103,Hab 2 lliteres Gràcia ben comunicat amb centre,la Salut,Gràcia,Private room,2,1.0,1,45.0,46.1,1.1,2.0
+670689597354973890,Piso con soleada terraza Centro de Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,6,124.0,143.7,19.7,16.0
+670806732522172356,Magnificent apartment Plaza España,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,17,120.0,141.3,21.3,18.0
+683039998057334657,Confortable Apartamento,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,4,105.0,137.1,32.1,31.0
+683941003011180871,"Hotel Acta Laumon, Apartamento 3 dormitorios",la Sagrera,Sant Andreu,Entire home/apt,6,3.0,5,202.0,156.3,-45.7,-23.0
+683942367890488023,"Hotel Acta Laumon, Apartamento 3 dormitorios",la Sagrera,Sant Andreu,Entire home/apt,6,3.0,5,202.0,156.3,-45.7,-23.0
+696007792432489673,Enjoy Barcelona one step away from Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,3,1.0,85,96.0,122.9,26.9,28.0
+703367535468938265,Precioso apartamento zona alta Diagonal Barcelona,Pedralbes,Les Corts,Entire home/apt,4,1.0,1,171.0,109.1,-61.9,-36.0
+711432986754400842,We Casa Barcelona,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,6,3.0,1,327.0,211.5,-115.5,-35.0
+717020927181957893,Catalonia Mikado 3* Hotel - Double room,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Private room,2,0.0,3,126.0,83.4,-42.6,-34.0
+717032907945200215,Catalonia Rigoletto 4* Hotel - Double room,la Maternitat i Sant Ramon,Les Corts,Private room,2,1.0,1,183.0,84.7,-98.3,-54.0
+717103667485346966,Ola Living Born 10 Attic,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,75,174.0,122.0,-52.0,-30.0
+717105293942612635,Ola Living Born 3,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,75,121.0,122.0,1.0,1.0
+717119569864803923,Ola Living Hostal Diagonal 11,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,0.0,75,93.0,111.0,18.0,19.0
+719397111975816166,Catalonia Mikado 3* Hotel - Premium room,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Private room,2,0.0,3,146.0,83.4,-62.6,-43.0
+719406141016402467,Catalonia Mikado 3* Hotel - Triple room,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Private room,3,0.0,3,142.0,91.7,-50.3,-35.0
+730770106844508847,Habitación Doble Deluxe con balcón y desayuno,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,6,191.0,110.0,-81.0,-42.0
+730792866039237749,Double room with breakfast,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,6,179.0,110.0,-69.0,-39.0
+733053314209654368,Preciosa habitación pequeña,el Besòs i el Maresme,Sant Martí,Private room,1,0.0,1,45.0,50.9,5.9,13.0
+735175800985977587,MA21 - Community terrace apartment in Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,21,83.0,136.4,53.4,64.0
+735175951395258961,MA22 · MA22 - Apartment in Sants communal terrac,Sants,Sants-Montjuïc,Entire home/apt,5,2.0,21,83.0,150.2,67.2,81.0
+739542419166462008,Experience local life in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,7,4.0,85,148.0,225.7,77.7,52.0
+740991954347455192,Hyper centre + parking public,el Poble Sec,Sants-Montjuïc,Entire home/apt,7,3.0,1,290.0,167.5,-122.5,-42.0
+749276559600049796,Sagrada Familia Family Flat (parking free),la Sagrada Família,Eixample,Entire home/apt,8,3.0,8,165.0,215.7,50.7,31.0
+749956728602400360,"Apartment near Pedralbes Park, Les Corts",Pedralbes,Les Corts,Entire home/apt,3,1.0,130,100.0,109.9,9.9,10.0
+751366494397364607,Lovely apartment in the hearth of Gràcia,la Vila de Gràcia,Gràcia,Entire home/apt,5,2.0,20,143.0,156.2,13.2,9.0
+756929757340439726,Señor Urgell | Apartment,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,15,200.0,168.6,-31.4,-16.0
+757122339420535687,II Sagrada Familia Family Flat II (parking free),la Sagrada Família,Eixample,Entire home/apt,8,3.0,8,189.0,215.7,26.7,14.0
+757685864295807422,Apartment Loft Plus in La Rambla - Boqueria,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,6,244.0,132.3,-111.7,-46.0
+757728749703970747,"Hotel Acta Laumon, Apartamento 3 dormitorios",la Sagrera,Sant Andreu,Entire home/apt,6,3.0,5,202.0,156.3,-45.7,-23.0
+757734491875983586,Precioso apartamento con terraza céntrico,la Sagrera,Sant Andreu,Entire home/apt,4,2.0,5,187.0,125.8,-61.2,-33.0
+765649463759787409,Design and comfort in the trendy neighborhood,Sant Antoni,Eixample,Entire home/apt,6,4.0,85,174.0,217.9,43.9,25.0
+765650466923637744,Style and design in the best location,Sant Antoni,Eixample,Entire home/apt,6,3.0,85,152.0,211.9,59.9,39.0
+767198561522580112,New 2 bedroom apartment in Plaza España,Hostafrancs,Sants-Montjuïc,Entire home/apt,3,2.0,163,173.0,134.5,-38.5,-22.0
+767951192535886373,Fall in love with BCN in the best location,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,85,111.0,148.8,37.8,34.0
+770197796050143618,SibsBcn-Paseo de Gracia Penthouse-Luxury-Terraces,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,6,323.0,227.9,-95.1,-29.0
+771636301532499375,Ella Hostel Ramblas habiación twin baño privado,el Raval,Ciutat Vella,Private room,2,1.0,16,123.0,100.1,-22.9,-19.0
+772255653382568241,Ola Living Aribau C E1,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,7,4.0,75,186.0,296.2,110.2,59.0
+772255831866649302,Ola Living Aribau C P2,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,5,3.0,75,163.0,218.2,55.2,34.0
+774521618800904567,Habitación doble renovada en Barcelona,la Verneda i la Pau,Sant Martí,Private room,2,3.0,3,41.0,54.2,13.2,32.0
+780401144564841258,2HAB cerca Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,3,87.0,200.1,113.1,130.0
+785236874240138030,Modernist and stylish flat in Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,16,80.0,146.9,66.9,84.0
+787047215619340423,"Single room in Barcelona, perfect deal in the area",la Verneda i la Pau,Sant Martí,Private room,1,1.0,3,39.0,46.6,7.6,19.0
+787400993894639604,Bright urban loft near the beach,el Poblenou,Sant Martí,Entire home/apt,4,1.0,85,109.0,142.8,33.8,31.0
+795763342039117146,Elegant apartment Rambla Badal,Sants - Badal,Sants-Montjuïc,Entire home/apt,4,1.0,17,110.0,183.6,73.6,67.0
+796840831471490402,Port View Apartment in Barceloneta,la Barceloneta,Ciutat Vella,Entire home/apt,4,3.0,130,111.0,137.8,26.8,24.0
+797737825175871349,Apartamento Moderno en Sant Antoni Barcelona,Sant Antoni,Eixample,Entire home/apt,4,3.0,2,170.0,154.5,-15.5,-9.0
+800553496638814663,Maravillosa suite en coliving en Enric Granados,l'Antiga Esquerra de l'Eixample,Eixample,Private room,1,1.0,16,55.0,100.0,45.0,82.0
+801294111570442501,Cozy Apt. with charm and exquisite natural light,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,85,111.0,134.4,23.4,21.0
+801909472414507212,Ola Living Aribau C P1,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,4.0,75,180.0,233.7,53.7,30.0
+801957211943872343,Elegante suite en coliving en Enric Granados,l'Antiga Esquerra de l'Eixample,Eixample,Private room,1,1.0,16,55.0,100.0,45.0,82.0
+802768694773948291,Casanova | 1-Bedroom Apartment with Terrace,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,1.0,15,158.0,142.7,-15.3,-10.0
+805613744613788165,Encantadora suite en coliving en Enric Granados,l'Antiga Esquerra de l'Eixample,Eixample,Private room,1,1.0,16,50.0,100.0,50.0,100.0
+805660358079557751,Luminosa suite en coliving en Enric Granados,l'Antiga Esquerra de l'Eixample,Eixample,Private room,1,1.0,16,45.0,100.0,55.0,122.0
+811659628297518683,La Rambla- Catalonia Square Apt 4BD-2BTH,el Raval,Ciutat Vella,Entire home/apt,10,4.0,2,393.0,261.3,-131.7,-34.0
+812802457291207253,The essence of Barcelona next to Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,7,4.0,85,183.0,203.8,20.8,11.0
+826753350641848159,Sants-Montjuïc | Patio | Balcony | Wi-Fi | Washer,Hostafrancs,Sants-Montjuïc,Entire home/apt,3,1.0,130,108.0,130.2,22.2,21.0
+830164967691501040,Eixample Apart. Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,3.0,29,360.0,139.2,-220.8,-61.0
+833758077040934199,Ola Living Hostal Diagonal 1,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Private room,2,1.0,75,104.0,132.3,28.3,27.0
+836117118064159934,Ola Living Aribau D 3,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,7,4.0,75,201.0,296.2,95.2,47.0
+838903968438826965,Loft with terrace & Pool in Gràcia - Seasonal,la Vila de Gràcia,Gràcia,Entire home/apt,6,1.0,20,116.0,167.2,51.2,44.0
+841259680279946238,Apartamento con terraza privada de 40 m2,la Bordeta,Sants-Montjuïc,Private room,2,1.0,1,91.0,78.8,-12.2,-13.0
+841891002383960277,Luminous Apt | Stay Unique Apartments Diagonal III,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,130,153.0,209.6,56.6,37.0
+843975708540678323,Appartement dans la Sagrada Familia II,la Sagrada Família,Eixample,Entire home/apt,4,2.0,42,159.0,149.1,-9.9,-6.0
+844000308449536253,Apartment in Sagrada Familia IV,la Sagrada Família,Eixample,Entire home/apt,2,1.0,42,143.0,114.8,-28.2,-20.0
+846184430918401507,Ola Living Vidreria 3,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,75,130.0,125.4,-4.6,-4.0
+846955622593972871,alguera apartments - 3 habitaciones 4 personas lt,la Dreta de l'Eixample,Eixample,Entire home/apt,4,3.0,8,79.0,189.7,110.7,140.0
+846994162597159540,alguera apartments - 4 habitaciones 6 personas lt,el Fort Pienc,Eixample,Entire home/apt,6,4.0,8,89.0,176.9,87.9,99.0
+848326797901196254,Family Apartment near to Plaza Lesseps,la Vila de Gràcia,Gràcia,Entire home/apt,6,3.0,130,117.0,220.3,103.3,88.0
+849729562695392039,Up to 8.Comfortable chic. FCB stadium.FREEPARKING.,Sants - Badal,Sants-Montjuïc,Entire home/apt,8,3.0,1,260.0,293.6,33.6,13.0
+853120162211750138,Sants-Montjuïc | Private balcony | Washer | Wi-Fi,Sants,Sants-Montjuïc,Entire home/apt,5,2.0,130,95.0,156.7,61.7,65.0
+854330154663960073,Elegant Apartment in Passeig de Gràcia,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,130,125.0,244.9,119.9,96.0
+856935325654137282,Apartment Barcelona,el Fort Pienc,Eixample,Entire home/apt,6,3.0,3,313.0,169.1,-143.9,-46.0
+868564073760096193,Ola Living Vidreria 6 Atic,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,75,165.0,125.4,-39.6,-24.0
+869586123125988656,Luminous Apartment in Ronda General Mitre,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,6,3.0,130,122.0,188.8,66.8,55.0
+872245744798771752,Ola Living Diagonal A 3-2,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,7,4.0,75,179.0,296.5,117.5,66.0
+881157271880812107,Habitación a cerca a la iglesia sagrada familia,la Sagrada Família,Eixample,Private room,2,1.0,2,52.0,60.1,8.1,16.0
+881827237241010174,Sagrada Familia,el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,4,2.0,1,120.0,125.0,5.0,4.0
+883028991185379514,Stunning Designer 2 Bed Apt in Glorious Gràcia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,1,194.0,134.1,-59.9,-31.0
+888797321692257265,Apartment in the Heart of Barrio Gótico,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,16,144.0,151.8,7.8,5.0
+894802749867457100,PG4B Habitación céntrica doble!,la Bordeta,Sants-Montjuïc,Private room,2,1.0,12,41.0,82.4,41.4,101.0
+897932854878269795,Sant Antoni | Wi-Fi | Washer | Kitchen | TV,Sant Antoni,Eixample,Entire home/apt,6,4.0,130,162.0,201.4,39.4,24.0
+898224815241042753,Sants-Montjuïc | Terrace | Duplex | TV | Wi-Fi,Hostafrancs,Sants-Montjuïc,Entire home/apt,9,4.0,130,213.0,298.0,85.0,40.0
+898225407397504275,Eixample | Private Balcony | Amazing Views | TV,Sant Antoni,Eixample,Entire home/apt,6,4.0,130,179.0,201.2,22.2,12.0
+898225612303810666,Sant Martí | Private patio | 4 bedrooms | Wi-Fi,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,7,4.0,130,148.0,228.6,80.6,54.0
+898225913797400158,Sant Martí | 4 bedrooms | Kitchen | Wi-Fi | TV,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,7,4.0,130,120.0,238.9,118.9,99.0
+898943786259930598,Paseo de Gracia with Terrace,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,16,132.0,167.1,35.1,27.0
+899017028977792694,Sant Antoni | Central location | 5 bed | WiFi | TV,Sant Antoni,Eixample,Entire home/apt,7,4.0,130,158.0,231.4,73.4,46.0
+899017523131904526,Eixample | Luxury Penthouse | Private Terrace,Sant Antoni,Eixample,Entire home/apt,3,3.0,130,162.0,147.3,-14.7,-9.0
+899017850207792392,Sants-Montjuïc | Terrace | Private balcony | 7 bed,Hostafrancs,Sants-Montjuïc,Entire home/apt,10,5.0,130,196.0,308.2,112.2,57.0
+899292103075317653,Sants-Montjuïc | TV | Balcony | Wi-Fi | AC,Hostafrancs,Sants-Montjuïc,Entire home/apt,4,2.0,130,101.0,147.1,46.1,46.0
+899322797491777204,Sants-Montjuïc | Balcony | Wi-Fi | Washer | TV,Hostafrancs,Sants-Montjuïc,Entire home/apt,3,1.0,130,106.0,130.3,24.3,23.0
+899337137645826708,Sants-Montjuïc | Studio | Washer | TV | Wi-Fi,Hostafrancs,Sants-Montjuïc,Entire home/apt,2,0.0,130,93.0,115.2,22.2,24.0
+900433883197624838,Modern apartment Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,1.0,17,98.0,137.7,39.7,41.0
+900774613237474099,F022 Room Sant Antoni/Raval,Sant Antoni,Eixample,Private room,2,1.0,4,55.0,65.4,10.4,19.0
+901919753219829860,Comfy Eixample apartment,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,42,126.0,121.0,-5.0,-4.0
+907175580518009921,Apartamento moderno en Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,5,3.0,1,400.0,151.4,-248.6,-62.0
+909169250414700926,Piso completo en centro de BCN,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,5,2.0,6,122.0,158.0,36.0,30.0
+909184810122925628,Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,2,1.0,3,186.0,103.6,-82.4,-44.0
+910970451949527146,TN1 Habitación doble en BCN!,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,92.0,61.1,-30.9,-34.0
+913581229263494529,Sagrada Familia Apartime,la Sagrada Família,Eixample,Entire home/apt,2,1.0,12,168.0,106.7,-61.3,-36.0
+915032631480292375,"Warm light, comfort and views of the S. Familia",el Fort Pienc,Eixample,Entire home/apt,6,3.0,85,153.0,190.6,37.6,25.0
+915854855253032544,"Habitación amplia exterior, salón y baño propio",la Dreta de l'Eixample,Eixample,Private room,2,1.0,1,126.0,121.7,-4.3,-3.0
+917112190135966249,Top location! Ideal couple+kid,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,5,2.0,1,124.0,177.7,53.7,43.0
+926505793392937922,Big terrace Apartment,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,4,2.0,1,252.0,140.7,-111.3,-44.0
+936080678340256960,Stylish Apartment with Terrace for Couple/Family,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,4,1.0,1,134.0,113.0,-21.0,-16.0
+937447130141428110,Luminous Oasis with views of Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,3.0,85,207.0,172.5,-34.5,-17.0
+940930879956130147,Sagrada Familia Luxurious,la Sagrada Família,Eixample,Entire home/apt,6,3.0,8,235.0,178.2,-56.8,-24.0
+940948838592461031,Sagrada Familia 2 (parking free),el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,5,3.0,8,158.0,160.2,2.2,1.0
+943928658717986567,Apartamento en Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,5,3.0,5,169.0,160.6,-8.4,-5.0
+944626922730964974,Les Corts | 2-Bedroom Apartment with Balcony,les Corts,Les Corts,Entire home/apt,6,3.0,15,160.0,180.2,20.2,13.0
+949384115283907730,PG3 Habitación individual centro,Hostafrancs,Sants-Montjuïc,Private room,1,1.0,12,36.0,56.9,20.9,58.0
+949514110183931099,Sagrada Familia | Views | Wi-Fi | TV | Washer,la Sagrada Família,Eixample,Entire home/apt,3,2.0,130,134.0,127.6,-6.4,-5.0
+949732268110733336,New charming apartment in best location old town,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,3,1.0,3,171.0,128.3,-42.7,-25.0
+950099989059403887,34REA518 -  Bright & NEW 1BR Apt,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,4,1.0,1,1725.0,122.1,-1602.9,-93.0
+951626782249289175,comfortable apartment,Hostafrancs,Sants-Montjuïc,Entire home/apt,4,2.0,1,160.0,132.8,-27.2,-17.0
+952609827495209798,"Apartamento en carrer Blai, Poble Sec",el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,1,153.0,133.9,-19.1,-12.0
+954772148506393563,Ola Living Paseo De Gracia 2,la Dreta de l'Eixample,Eixample,Entire home/apt,5,3.0,75,327.0,229.8,-97.2,-30.0
+958683990660101023,Tiny flat in Barcelona,la Font de la Guatlla,Sants-Montjuïc,Entire home/apt,3,2.0,2,114.0,106.6,-7.4,-6.0
+961287943216806993,Double Interior Room,el Fort Pienc,Eixample,Private room,2,1.0,10,129.0,109.1,-19.9,-15.0
+961326564931037927,Triple Room with Cityview,el Fort Pienc,Eixample,Private room,3,1.0,10,221.0,119.9,-101.1,-46.0
+961366766971995841,Triple Superior Room,el Fort Pienc,Eixample,Private room,3,1.0,10,233.0,119.9,-113.1,-49.0
+961432736998107565,Quadruple Interior Room,el Fort Pienc,Eixample,Private room,4,1.0,10,267.0,131.8,-135.2,-51.0
+962001350636179305,Duplex Quadruple Interior Room,el Fort Pienc,Eixample,Private room,4,1.0,10,267.0,131.9,-135.1,-51.0
+962008012608030143,Quadruple Room with Cityview,el Fort Pienc,Eixample,Private room,4,1.0,10,279.0,131.9,-147.1,-53.0
+962014237365570857,Duplex Family Interior Room,el Fort Pienc,Eixample,Private room,5,1.0,10,371.0,145.0,-226.0,-61.0
+962019639163520802,Superior Family Room,el Fort Pienc,Eixample,Private room,5,1.0,10,382.0,144.9,-237.1,-62.0
+962065457996345477,My Address in Sant Antoni,Sant Antoni,Eixample,Entire home/apt,5,2.0,16,119.0,164.9,45.9,39.0
+963442010132014770,Industrial style a few steps from the beach,el Poblenou,Sant Martí,Entire home/apt,5,2.0,85,89.0,161.3,72.3,81.0
+963631383617517082,Barcelona Beach Breeze,el Poblenou,Sant Martí,Entire home/apt,5,2.0,1,135.0,147.0,12.0,9.0
+968176137541436170,Charming Apartment in Clot,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,6,2.0,39,98.0,182.9,84.9,87.0
+969658917795252587,Zen & Stylish Room · A/C · Private Bath Next Metro,la Maternitat i Sant Ramon,Les Corts,Private room,2,1.0,2,69.0,85.6,16.6,24.0
+969683313495052679,Les Corts Area Cozy Room A/C Next Camp Nou & Metro,la Maternitat i Sant Ramon,Les Corts,Private room,2,1.0,2,61.0,51.4,-9.6,-16.0
+970810266771253295,Great and Stylish Seaside Apart,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,6,3.0,1,450.0,230.8,-219.2,-49.0
+974548465644564948,Apartamento en Barcelona.,la Bordeta,Sants-Montjuïc,Entire home/apt,6,4.0,1,189.0,146.7,-42.3,-22.0
+976085385245668269,Spacious apartment in the Gothic,el Barri Gòtic,Ciutat Vella,Entire home/apt,12,3.0,2,344.0,348.9,4.9,1.0
+980228551350759307,Gràcia: Parc Güell by Interhome,el Coll,Gràcia,Entire home/apt,2,1.0,19,115.0,117.8,2.8,2.0
+980925025814952480,Renovated apartment in a historic neighborhood,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,85,104.0,141.1,37.1,36.0
+983856971931354069,Tranquila habitación con terraza -4,la Vila de Gràcia,Gràcia,Private room,2,1.0,4,122.0,61.7,-60.3,-49.0
+985302796843868017,Terraza y amueblado Centro BCN,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,4.0,6,155.0,210.9,55.9,36.0
+990305133467866113,piso lujoso en Eixample,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,1,406.0,221.0,-185.0,-46.0
+990548023795377659,Ola Living Sagrada Familia 3,la Sagrada Família,Eixample,Entire home/apt,6,3.0,75,169.0,187.7,18.7,11.0
+990548055858925399,Ola Living Sagrada Familia 1,la Sagrada Família,Eixample,Entire home/apt,5,3.0,75,161.0,156.3,-4.7,-3.0
+994072959507806171,Central Plaza,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,3,272.0,154.9,-117.1,-43.0
+994185630807462150,Tranquilo cerca de la playa,el Poblenou,Sant Martí,Entire home/apt,4,3.0,1,93.0,150.1,57.1,61.0
+994238313069797296,Tranquila habitación con balcón -2,la Vila de Gràcia,Gràcia,Private room,2,1.0,4,116.0,102.7,-13.3,-11.0
+1001147737090334838,"Sunny mornings, peace and comfort in renovated Apt",les Corts,Les Corts,Entire home/apt,6,4.0,85,114.0,210.8,96.8,85.0
+1004050393795425378,Cozy apt a few meters from Montjuic park,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,85,94.0,134.4,40.4,43.0
+1004061286188136589,Studio overlooking Parc de Joan Miró,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,0.0,1,139.0,101.6,-37.4,-27.0
+1006485882552852234,3-Bedroom Apt near Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,5,3.0,130,112.0,158.5,46.5,42.0
+1009315969065710816,Charming renovated Apt. minutes from the center,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,3.0,85,109.0,182.5,73.5,67.0
+1015683414768230026,112TT64COR11 · Plaza España,Sant Antoni,Eixample,Entire home/apt,3,2.0,42,123.0,139.5,16.5,13.0
+1016174561786629928,Bright apartment near Casa Batló,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,130,139.0,159.7,20.7,15.0
+1018157022872686414,FB1 Preciosa habitación en BCN,el Poble Sec,Sants-Montjuïc,Private room,1,1.0,20,41.0,53.1,12.1,30.0
+1018167167534469139,FB3 lujosa habitación para 2 BCN,Sant Antoni,Eixample,Private room,2,1.0,20,49.0,67.8,18.8,38.0
+1018184199097698853,Pn3 habitación sileciosa para 2,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,20,40.0,63.8,23.8,60.0
+1018642361056545603,Ola Living Consell De Cent 7,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,75,160.0,178.0,18.0,11.0
+1024484813629677319,Simple room + perfect location,la Dreta de l'Eixample,Eixample,Private room,2,1.0,13,40.0,146.1,106.1,265.0
+1025981229888939036,Family Apartment with private terrace!,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,5,2.0,3,118.0,153.4,35.4,30.0
+1029511770857449273,Mini room,el Besòs i el Maresme,Sant Martí,Private room,2,1.0,2,47.0,92.5,45.5,97.0
+1030383588506836234,Whiteroom,el Besòs i el Maresme,Sant Martí,Private room,2,1.0,2,47.0,92.5,45.5,97.0
+1032555375595933808,Lovely apartment in the old town,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,5,2.0,3,198.0,159.4,-38.6,-19.0
+1033231851313620707,Apartment with terrace in the Heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,1.0,20,118.0,138.3,20.3,17.0
+1034716796350873200,Renovated penthouse in excellent location,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,85,105.0,123.1,18.1,17.0
+1035331707234082533,112TT7ROB11 · Nice apartment in Les Corts,les Corts,Les Corts,Entire home/apt,3,2.0,42,130.0,135.1,5.1,4.0
+1038253539642153955,Céntrico piso modernista,la Dreta de l'Eixample,Eixample,Entire home/apt,4,3.0,1,258.0,167.2,-90.8,-35.0
+1042002618810922779,Unforgettable days and total comfort in the center,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,5,2.0,85,177.0,175.7,-1.3,-1.0
+1042489489753484898,Casa Lavander,la Marina del Prat Vermell,Sants-Montjuïc,Entire home/apt,6,5.0,39,259.0,188.6,-70.4,-27.0
+1044943466524448582,MU22 - Spacious apartment FC Barcelona,Sants - Badal,Sants-Montjuïc,Entire home/apt,5,3.0,21,99.0,214.2,115.2,116.0
+1045643308119685183,Ola Living Diagonal B 4-2,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,8,5.0,75,212.0,334.9,122.9,58.0
+1046349023651123519,Peace and local life in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,1.0,85,123.0,143.2,20.2,16.0
+1046854952628031055,Loft next to Santa Maria del Mar,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,0.0,1,142.0,102.2,-39.8,-28.0
+1051168434312883282,"Akira Flats, Sagrada Familia 1",el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,5,3.0,10,250.0,181.0,-69.0,-28.0
+1051389055033236390,Luxury Sunny Apartment,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,5,3.0,13,166.0,166.7,0.7,0.0
+1052059237727382593,Charming Apartment in Eixample,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,3,1.0,130,111.0,136.7,25.7,23.0
+1052761970191046037,Luxury LOFT in Sagrada Familia,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,2,0.0,13,147.0,115.5,-31.5,-21.0
+1056549571210903203,Penthouse next to Sagrada Familia,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,2,0.0,13,140.0,115.5,-24.5,-18.0
+1057041833493542204,Aqua | 3-Bedroom Apartment with Balcony,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,8,3.0,15,185.0,225.6,40.6,22.0
+1060422657871604333,L’Eixample | Private terrace | Kitchen | Washer,Sant Antoni,Eixample,Entire home/apt,7,3.0,130,121.0,215.5,94.5,78.0
+1060616119496133117,Local life in Gracia and minutes from Parc Guell,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,93.0,147.2,54.2,58.0
+1061570890253488479,Feels of home next to Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,5,3.0,85,158.0,156.9,-1.1,-1.0
+1070092845980222899,Encantador Apartamento en Poble Nou,el Poblenou,Sant Martí,Entire home/apt,6,2.0,15,233.0,170.1,-62.9,-27.0
+1071188666823259019,Apartment with Terrace in Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,6,4.0,130,184.0,179.1,-4.9,-3.0
+1072292018276206558,111TT73REB33 · Cómodo apartamento en Les Corts,les Corts,Les Corts,Entire home/apt,4,2.0,42,160.0,162.4,2.4,2.0
+1079486266176781851,"Tarradellas 1, para 9 personas",la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,9,0.0,2,270.0,227.3,-42.7,-16.0
+1082792771487909075,FB1 Preciosa habitación para 1,Sant Antoni,Eixample,Private room,1,1.0,20,41.0,61.7,20.7,50.0
+1082800043192649050,FB3 Lujosa habitación para 2 BCN,Sant Antoni,Eixample,Private room,2,1.0,20,41.0,67.8,26.8,65.0
+1084560357947897514,Surfhouse with terrace just steps from the beach,el Poblenou,Sant Martí,Entire home/apt,4,2.0,85,100.0,160.4,60.4,60.0
+1086196636412105174,2-Bed Apartment close to Camp Nou,la Maternitat i Sant Ramon,Les Corts,Entire home/apt,4,2.0,130,101.0,125.3,24.3,24.0
+1086385318652132563,Single room in Barcelona [discounted],la Verneda i la Pau,Sant Martí,Private room,1,1.0,3,41.0,46.6,5.6,14.0
+1099721412168905834,Casa cerca Sagrada Familia,el Clot,Sant Martí,Entire home/apt,6,5.0,4,571.0,177.1,-393.9,-69.0
+1099748272553853855,Apartamento en planta baja,el Baix Guinardó,Horta-Guinardó,Entire home/apt,4,3.0,4,355.0,136.2,-218.8,-62.0
+1099870287507230742,Ola Living Aribau C B,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,75,201.0,216.3,15.3,8.0
+1100532721091656032,A2BA - Atico con terraza en Sant Gervasi,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,5,3.0,21,106.0,211.8,105.8,100.0
+1103367824564814963,F17 Room Pobla Sec-Montjuic-Bcn,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,4,200.0,56.4,-143.6,-72.0
+1105566118777432500,112TT24SOR21b · Bonito apartamento en l'Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,2.0,42,131.0,115.7,-15.3,-12.0
+1105608754093837987,Apartamento amplio y luminoso único en Barcelona,la Maternitat i Sant Ramon,Les Corts,Entire home/apt,6,3.0,1,190.0,153.7,-36.3,-19.0
+1106505420069310568,Family apartment Plaza España,Sant Antoni,Eixample,Entire home/apt,4,2.0,17,98.0,150.3,52.3,53.0
+1106603457636848502,Quiet Private Room w/ Balcony in Gothic Area,el Barri Gòtic,Ciutat Vella,Private room,1,1.0,1,71.0,89.7,18.7,26.0
+1107746109545051898,Flat in a typical old building,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,8,93.0,127.1,34.1,37.0
+1108733077769179453,Josep Tarradellas 80,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,3.0,1,197.0,145.7,-51.3,-26.0
+1110775765657684157,2 Bedrooms Apartment,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,5,2.0,3,106.0,140.3,34.3,32.0
+1111505105873726216,Cute apartment in Olivera st,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,8,90.0,127.1,37.1,41.0
+1112020751881882887,Barcelona Eixample | Swimming pool | Gym | TV,la Dreta de l'Eixample,Eixample,Entire home/apt,7,3.0,7,185.0,251.3,66.3,36.0
+1112035175395440903,Barcelona Eixample | Swimming pool | Gym | TV | AC,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,7,131.0,149.1,18.1,14.0
+1112047199192689492,Plaça Catalunya Apartment for 6 people,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,7,178.0,228.6,50.6,28.0
+1112083488339022495,Comfortable and Modern Apt for 4,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,7,163.0,168.4,5.4,3.0
+1112482274937242839,TN4 Habitación para 2!,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,59.0,61.1,2.1,4.0
+1115690065090507820,Bright penthouse with 2 terraces in Eixample,Sant Antoni,Eixample,Entire home/apt,5,3.0,85,208.0,176.5,-31.5,-15.0
+1116002947007399192,Bright and quiet Duplex apartment,la Vila de Gràcia,Gràcia,Entire home/apt,6,3.0,2,324.0,184.0,-140.0,-43.0
+1116441890063435973,Ample flat next to Apolo Theater,el Poble Sec,Sants-Montjuïc,Entire home/apt,5,3.0,8,119.0,143.6,24.6,21.0
+1116461632180718154,Bright flat next to Montjuïc,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,8,88.0,127.1,39.1,44.0
+1116687398658104108,Charming Private Room near Sagrada Familia,la Dreta de l'Eixample,Eixample,Private room,5,1.0,3,95.0,108.2,13.2,14.0
+1117105865284699328,Jewel of Catalan architecture,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,3.0,85,141.0,182.6,41.6,30.0
+1117561076128765095,La Casa de Pintoresco En  L'Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,1,144.0,161.0,17.0,12.0
+1117853472032877484,Apartment for 4 in the Heart of Barcelona,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,7,197.0,168.4,-28.6,-15.0
+1118014954762604260,Art House Sagrada Familia 2,la Sagrada Família,Eixample,Entire home/apt,4,2.0,18,186.0,146.2,-39.8,-21.0
+1118050701862951281,Modern complex Diagonal Mar  with Parking,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,4,2.0,17,145.0,169.7,24.7,17.0
+1119293730710917108,Acogedor estudio en Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,1,135.0,107.9,-27.1,-20.0
+1119566349245457667,3 bedrooms apartment,el Fort Pienc,Eixample,Entire home/apt,6,3.0,3,313.0,169.1,-143.9,-46.0
+1120246413792546112,112TT85GR1Ab · Apartamento con vistas,el Baix Guinardó,Horta-Guinardó,Entire home/apt,5,3.0,42,181.0,144.5,-36.5,-20.0
+1120911441618100743,"Modern apartment in Balmes, Barcelona",Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,8,4.0,130,178.0,330.3,152.3,86.0
+1120928859797530137,Central Apartment perfect for Couples,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,7,110.0,135.6,25.6,23.0
+1120962733649439908,Eixample | Wi-Fi | TV | Microwave | Kitchen | AC,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,130,102.0,145.3,43.3,42.0
+1121475986100360045,Cozy studio with terrace in Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,85,96.0,118.4,22.4,23.0
+1121646333340353852,Vibrant and modern aparment,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,8,94.0,127.1,33.1,35.0
+1121662054327222102,Lively flat next to Blai street,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,3.0,8,92.0,130.6,38.6,42.0
+1123760311510238252,F4 Habitación doble centro!,Sant Antoni,Eixample,Private room,2,1.0,20,46.0,112.9,66.9,145.0
+1125269276064219428,Enchanting 2  BR flat w/ terrace | Plaça Espanya,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,1,176.0,140.7,-35.3,-20.0
+1126613779447054663,1 Bedroom Apartment,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,4,1.0,3,99.0,124.0,25.0,25.0
+1127467824016941933,Art House Travessera de Gràcia-1,la Vila de Gràcia,Gràcia,Entire home/apt,3,1.0,18,134.0,125.4,-8.6,-6.0
+1128581032044277155,Elegant apartment old town w elevator,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,5,2.0,3,282.0,159.4,-122.6,-43.0
+1130242781601206098,Family Oriented Apartment in Rambla Catalunya,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,17,265.0,233.3,-31.7,-12.0
+1130848541079746656,Bright studio with views to Park Güell,el Carmel,Horta-Guinardó,Entire home/apt,2,1.0,130,61.0,93.1,32.1,53.0
+1130972593917618398,Modern renovated Loft minutes from the beach,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,2,1.0,85,103.0,115.4,12.4,12.0
+1132425590222475634,Chic 3BR Retreat with Private Terrace,la Sagrada Família,Eixample,Entire home/apt,6,3.0,39,249.0,184.8,-64.2,-26.0
+1133124820229510790,Spacious 4BR Family Retreat,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,4.0,39,266.0,230.0,-36.0,-14.0
+1133668845146798255,Family Apt close to la Sagrada Familia,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,6,2.0,2,93.0,171.6,78.6,85.0
+1135378509709911508,Stylish 4BR City View Apt Near Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,7,4.0,39,194.0,208.9,14.9,8.0
+1137750037151318432,Lazy Donkey BCN,la Sagrada Família,Eixample,Entire home/apt,4,2.0,1,134.0,126.6,-7.4,-6.0
+1141198953006148843,Ola Living Diagonal A Bajos 2,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,75,153.0,166.5,13.5,9.0
+1142043034863950894,Family Apt up to 10 in Turo Park (terrace & pkg),Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,10,4.0,2,412.0,349.1,-62.9,-15.0
+1142567755780101977,Habitación suite Barcelona,el Camp de l'Arpa del Clot,Sant Martí,Private room,2,1.0,1,85.0,63.2,-21.8,-26.0
+1144278763255549265,Habitación cerca  de Sants estacio,la Bordeta,Sants-Montjuïc,Private room,2,1.0,1,200.0,78.7,-121.3,-61.0
+1145481008786845097,Modern Penthouse with terrace and the best sunsets,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,159.0,153.8,-5.2,-3.0
+1147527725945110675,Supertop! Downtown apartment.,el Poble Sec,Sants-Montjuïc,Entire home/apt,2,1.0,1,83.0,98.6,15.6,19.0
+1147765505964672167,111TTSIB132ARA13b · Bonito apartamento para 6,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,42,141.0,228.0,87.0,62.0
+1150689290527843746,One Bedroom Apartment in Eixample Esquerra,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,13,144.0,109.5,-34.5,-24.0
+1151257659108707273,Ola Living Paseo De Gracia 1,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,75,307.0,252.6,-54.4,-18.0
+1152603049035461337,Nice apartment next to El Molino,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,8,90.0,127.1,37.1,41.0
+1152724920113615206,Ola Living Consell De Cent 5,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,75,155.0,177.9,22.9,15.0
+1155780047070266837,Spacious 1 br. home in Bonanova,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,2,1.0,9,107.0,94.2,-12.8,-12.0
+1157453487638622893,Eixample | Balcony | Kitchen | TV | Wi-Fi | Washer,la Dreta de l'Eixample,Eixample,Entire home/apt,7,3.0,130,226.0,269.3,43.3,19.0
+1157514816865924675,Bright Apt in the Center of Barcelona,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,130,113.0,145.3,32.3,29.0
+1157551446348892058,4Bed Apartment in Barcelona,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,8,4.0,130,174.0,229.8,55.8,32.0
+1157789657547374208,Room in Barcelona,la Marina del Prat Vermell,Sants-Montjuïc,Private room,2,1.0,1,53.0,83.9,30.9,58.0
+1157875388835811635,Days to remember in a modern penthouse w/ terrace,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,85,193.0,193.1,0.1,0.0
+1162199266045846103,Apartamento Familiar Superior,el Raval,Ciutat Vella,Private room,6,1.0,4,310.0,78.0,-232.0,-75.0
+1162893699111840880,Three Bedroom Apartment Calle Diputació YouStylish,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,13,182.0,165.2,-16.8,-9.0
+1163007442156150539,Bonito apartamento planta baja.,el Coll,Gràcia,Entire home/apt,6,2.0,1,62.0,182.6,120.6,195.0
+1163534886371114052,3 Bedroom Apartment in Carrer Diputació YouStylish,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,3.0,13,157.0,150.2,-6.8,-4.0
+1163636760230234166,Cozy home in top location,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,2.0,85,109.0,126.5,17.5,16.0
+1163836485290983708,"Apartment for 6, spacious and bright in Bonanova",Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,6,4.0,9,178.0,245.3,67.3,38.0
+1167908449760490618,Planta baja con barbacoa,la Sagrada Família,Eixample,Entire home/apt,3,2.0,4,396.0,128.6,-267.4,-68.0
+1172217766909595496,alguera apartments- atico 3 hab,el Fort Pienc,Eixample,Entire home/apt,4,3.0,8,72.0,142.5,70.5,98.0
+1173173612230312659,Beautiful apartment near Plaza Catalunya,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,17,171.0,121.0,-50.0,-29.0
+1175962683968950429,Bright Apt in the modernist neighborhood,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,85,116.0,142.3,26.3,23.0
+1175973084464497731,Cosy 1bedroom flat in Sants,Sants,Sants-Montjuïc,Entire home/apt,2,1.0,163,166.0,115.4,-50.6,-30.0
+1178189674856297359,Cosy 2 bedroom flat in Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,163,255.0,143.2,-111.8,-44.0
+1178194119666204675,Great 3 bedroom flat in Sants,Sants,Sants-Montjuïc,Entire home/apt,6,3.0,163,212.0,194.5,-17.5,-8.0
+1178201532256668159,Comfy 4bedroom apartment great for  families-Sants,Sants - Badal,Sants-Montjuïc,Entire home/apt,8,4.0,163,243.0,335.9,92.9,38.0
+1178846807690858150,Spacious Stylish 4-BR Modernist Apartment,la Dreta de l'Eixample,Eixample,Entire home/apt,8,4.0,21,289.0,318.5,29.5,10.0
+1181105642704994874,Cosy central Studio Born area Wifi/Aircon,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,2,133.0,115.9,-17.1,-13.0
+1181791994776563273,Lovely double room Barcelona,la Vila de Gràcia,Gràcia,Private room,2,1.0,1,51.0,57.7,6.7,13.0
+1183108967315268306,Cómodo Apto a un paso del estadio Camp Nou,les Corts,Les Corts,Entire home/apt,5,4.0,85,114.0,191.8,77.8,68.0
+1183207450790603952,Apartment next to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,8,109.0,136.0,27.0,25.0
+1183217040576344489,Apartment next to Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,3,1.0,8,112.0,116.3,4.3,4.0
+1183418623106448217,Apartment next to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,8,114.0,136.0,22.0,19.0
+1183421328709517090,Apartment next to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,8,119.0,149.6,30.6,26.0
+1183423211453322650,Apartment next to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,8,112.0,149.6,37.6,34.0
+1183424894772759027,Apartment next to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,8,112.0,149.6,37.6,34.0
+1183426589996210036,Loft next to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,8,114.0,136.0,22.0,19.0
+1183428269290839829,Loft next to Sagrada Familia,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,8,122.0,136.0,14.0,11.0
+1187052795767730340,Sunny big room with sofa in attic. Plaza Catalunya,el Raval,Ciutat Vella,Private room,2,1.0,1,106.0,57.1,-48.9,-46.0
+1188621594250819165,"apartamento exclusivo junto sagrada familia B.C.N,",la Sagrada Família,Eixample,Entire home/apt,9,3.0,10,105.0,227.6,122.6,117.0
+1188956009632335761,Guest Suite A,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,2,144.0,145.6,1.6,1.0
+1188964822446498251,Apartamento centrico B.C.N junto Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,9,3.0,10,105.0,227.6,122.6,117.0
+1188965596779469721,Guest Suite D,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,2,144.0,132.4,-11.6,-8.0
+1196206808412526072,Barcelona Cozy Apartment - Poble Sec - Montjuic,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,1,170.0,122.6,-47.4,-28.0
+1197032644218520496,Guest Suite B,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,3,173.0,133.3,-39.7,-23.0
+1197035849221340252,Guest Suite E,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,3,148.0,133.3,-14.7,-10.0
+1197046354983828189,Guest Suite C,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,3,154.0,146.6,-7.4,-5.0
+1197082508477861921,Modern apartment with pool near the Cathedral,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,2,172.0,129.6,-42.4,-25.0
+1197146536471095941,Bright flat / 3 bedrooms / Barcelona,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,3.0,130,137.0,161.4,24.4,18.0
+1197993987379633328,Maravillosos apartamentos de vacaciones,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,5,2.0,1,75.0,154.5,79.5,106.0
+1200702852049384644,Apartamento Familiar en el Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,1,210.0,160.1,-49.9,-24.0
+1203388205050933268,Apartamento al lado de Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,1.0,42,110.0,132.8,22.8,21.0
+1203591412271478352,Spacious 3BR | AC | Bright & well-located,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,3.0,130,126.0,161.4,35.4,28.0
+1204138121863893550,Modern apartment with Terrace in Hospital Clinic,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,42,126.0,112.6,-13.4,-11.0
+1204775151923807353,Habitación con baño privado (H1),la Vila de Gràcia,Gràcia,Private room,1,1.0,4,128.0,89.3,-38.7,-30.0
+1207151163201424411,Ola Living Gracia 2,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,75,132.0,118.0,-14.0,-11.0
+1207151379773125361,Ola Living Gracia 3,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,75,125.0,118.0,-7.0,-6.0
+1210129999708891888,Habitación doble con  Baño privado.,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,1.0,4,89.0,106.7,17.7,20.0
+1210798015220889177,Spacious 1 br. home in Bonanova,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,2,1.0,9,113.0,94.2,-18.8,-17.0
+1211542322291615675,Joan Blanques 2 1 Apartime,la Vila de Gràcia,Gràcia,Entire home/apt,4,3.0,12,121.0,144.3,23.3,19.0
+1211581179889144921,Habitación doble con baño compartido.,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,1.0,4,95.0,64.1,-30.9,-33.0
+1211715758385482674,Habitación triple con baño privado.,l'Antiga Esquerra de l'Eixample,Eixample,Private room,3,1.0,4,125.0,117.3,-7.7,-6.0
+1212265621410539148,Habitación individual con baño compartido.,l'Antiga Esquerra de l'Eixample,Eixample,Private room,1,1.0,4,99.0,97.0,-2.0,-2.0
+1212898022215132757,Ola Living Plaza Catalunya 3,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,75,218.0,235.2,17.2,8.0
+1213748073540965945,Private Double Room near Metro,la Dreta de l'Eixample,Eixample,Private room,2,1.0,3,831.0,81.4,-749.6,-90.0
+1217913061910383554,Gracia Torrijos by Interhome,la Vila de Gràcia,Gràcia,Entire home/apt,3,2.0,19,141.0,129.0,-12.0,-9.0
+1218689817339568829,ÁTICO dúplex en el Eixample,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,3,1.0,1,133.0,123.4,-9.6,-7.0
+1219561473030220539,Habitación con terraza (H3),la Vila de Gràcia,Gràcia,Private room,2,1.0,4,109.0,102.7,-6.3,-6.0
+1223000395012760436,Great memories just a step away from the Cathedral,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,85,108.0,170.9,62.9,58.0
+1224627536379677833,Live in Barcelona on Gaudí Avenue,la Sagrada Família,Eixample,Entire home/apt,5,3.0,130,144.0,158.6,14.6,10.0
+1224713457770160181,Spacious home with private balcony in Barcelona,el Baix Guinardó,Horta-Guinardó,Entire home/apt,8,3.0,2,113.0,180.0,67.0,59.0
+1228812933215136247,Cozy 3BR/2BA Apartment near Plaza de España,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,5,3.0,2,135.0,161.8,26.8,20.0
+1229441398544053040,Renovated Apartment in Vila de Gràcia,la Vila de Gràcia,Gràcia,Entire home/apt,5,3.0,16,128.0,174.6,46.6,36.0
+1233058476075764147,'Heart of Barcelona: Renovated apartment',el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,16,108.0,138.9,30.9,29.0
+1233065916751109687,Paseo de Gracia and Casa Batlló,la Dreta de l'Eixample,Eixample,Entire home/apt,4,0.0,16,150.0,148.7,-1.3,-1.0
+1236302090661707675,PG3 Habitación individual!,Hostafrancs,Sants-Montjuïc,Private room,1,1.0,12,36.0,94.6,58.6,163.0
+1236407294748105225,Panots Apartment Barcelona,la Dreta de l'Eixample,Eixample,Entire home/apt,7,4.0,1,300.0,249.7,-50.3,-17.0
+1237879811895916563,Spacious 1 bedroom home in Bonanova,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,2,1.0,9,96.0,94.2,-1.8,-2.0
+1239115479150278221,Cozy home equipped and very well connected,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,85,100.0,134.4,34.4,34.0
+1239157945175591246,Apartment located in the heart of Barcelona,la Sagrada Família,Eixample,Entire home/apt,5,4.0,130,137.0,162.9,25.9,19.0
+1239273147811714328,Encantador apartamento Poblenou,el Poblenou,Sant Martí,Entire home/apt,5,3.0,17,94.0,159.4,65.4,70.0
+1240414706566604979,Family 4BR | AC | Full kitchen comfort,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,7,4.0,130,130.0,274.8,144.8,111.0
+1243725256538878381,Habitación Top espejo,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,49.0,84.3,35.3,72.0
+1258087056070281135,Magnífico apartamento Poblenou,el Poblenou,Sant Martí,Entire home/apt,5,3.0,17,105.0,174.2,69.2,66.0
+1259188461725426904,Luxury beach apartment(Parking free),Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,6,2.0,8,290.0,201.8,-88.2,-30.0
+1259293393052162749,Habitación en centre Barcelona,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,1,46.0,52.7,6.7,15.0
+1263585901328683133,シ Mediterranean Port Loft,el Poblenou,Sant Martí,Entire home/apt,2,1.0,1,140.0,107.7,-32.3,-23.0
+1263902919365762489,propietaria,el Poble Sec,Sants-Montjuïc,Entire home/apt,5,2.0,1,159.0,134.6,-24.4,-15.0
+1268105332052391445,Modern apartment for 7 with patio in Barcelona,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,7,4.0,130,152.0,191.3,39.3,26.0
+1268681935743633284,MAB1 - Apartment with private terrace in Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,21,87.0,136.5,49.5,57.0
+1270073699311402931,H1 The Streets Passeig de Gracia,la Dreta de l'Eixample,Eixample,Private room,2,,5,47.0,128.7,81.7,174.0
+1270085080626746092,A13 The Streets Passeig de Gracia,la Dreta de l'Eixample,Eixample,Private room,2,,5,63.0,77.3,14.3,23.0
+1273772981140000553,Enrique Granados Baby Apartime,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,2.0,12,139.0,120.7,-18.3,-13.0
+1274573185296007598,Apartment in Sagrada Familia V,la Sagrada Família,Eixample,Entire home/apt,6,3.0,42,155.0,185.4,30.4,20.0
+1275325827894556206,Bonito apartamento para 8,la Sagrada Família,Eixample,Entire home/apt,8,4.0,42,198.0,230.2,32.2,16.0
+1278489396583107915,Entrance one,el Fort Pienc,Eixample,Private room,1,1.0,2,37.0,57.7,20.7,56.0
+1278939391302989570,"New Cozy 1 bedroom, next to Sants Estacio",Sants,Sants-Montjuïc,Entire home/apt,2,1.0,39,122.0,111.5,-10.5,-9.0
+1282464405130904001,Bonito Apartamento en Monumental,el Fort Pienc,Eixample,Entire home/apt,4,2.0,42,138.0,144.2,6.2,4.0
+1283056469715520102,Sardenya - Casp by Interhome,el Fort Pienc,Eixample,Entire home/apt,6,2.0,19,171.0,171.1,0.1,0.0
+1283310674234099615,Apartamento para 6 Sagrada Familia-Sant Joan,la Dreta de l'Eixample,Eixample,Entire home/apt,6,2.0,42,162.0,212.2,50.2,31.0
+1283331283027985342,Apartamento en Gracia con terraza,la Vila de Gràcia,Gràcia,Entire home/apt,4,1.0,42,122.0,140.6,18.6,15.0
+1283387196397163220,A1 The Streets Passeig de Gracia,la Dreta de l'Eixample,Eixample,Private room,2,0.0,5,50.0,66.9,16.9,34.0
+1284672054446846600,"VD3 Habitación doble, centro",la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,58.0,61.1,3.1,5.0
+1284673447324384374,VD4 Habitación espaciosa céntrica,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,49.0,61.1,12.1,25.0
+1285442701470370489,Apartamento cerca Plaza España,Hostafrancs,Sants-Montjuïc,Entire home/apt,3,2.0,42,113.0,136.0,23.0,20.0
+1285518492653137479,Cute Studio Enric Granados,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,42,121.0,121.0,0.0,0.0
+1289711388153884003,Ola Living Boqueria 1,el Raval,Ciutat Vella,Entire home/apt,6,3.0,75,198.0,188.3,-9.7,-5.0
+1289711609008675584,Ola Living Boqueria 2,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,75,250.0,157.5,-92.5,-37.0
+1289711913724159460,Ola Living Boqueria 4,el Raval,Ciutat Vella,Entire home/apt,4,2.0,75,173.0,151.6,-21.4,-12.0
+1289712250241327646,Ola Living Boqueria 7 Atic,el Raval,Ciutat Vella,Entire home/apt,2,1.0,75,148.0,111.8,-36.2,-24.0
+1292072156537563417,Habitación Barcelona,la Sagrada Família,Eixample,Private room,2,1.0,1,62.0,56.9,-5.1,-8.0
+1292750816888153923,LB Nice Apartment Sagrada Familia,el Baix Guinardó,Horta-Guinardó,Entire home/apt,4,3.0,2,235.0,123.1,-111.9,-48.0
+1298465152735173323,Eixample Dret Aragó Roger de Lluria by Interhome,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,19,171.0,164.8,-6.2,-4.0
+1299327928451308644,Stylish typical BCN flat,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,8,115.0,127.1,12.1,11.0
+1299879800698984127,Ola Living Batllo 1,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,3,2.0,75,146.0,141.0,-5.0,-3.0
+1299929145735637840,Ola Living Batllo Attic,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,0.0,75,143.0,111.1,-31.9,-22.0
+1302000375810060014,¡Habitacion Bonita Privada en Centro de Barcelona!,el Raval,Ciutat Vella,Private room,2,1.0,2,45.0,57.7,12.7,28.0
+1302743852023653426,Amplio apartamento en Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,42,128.0,150.2,22.2,17.0
+1303550131257931742,Elegance and authenticity in centric flat (Gracia),el Camp d'en Grassot i Gràcia Nova,Gràcia,Entire home/apt,5,2.0,5,140.0,141.4,1.4,1.0
+1304938870438868046,Comfort and warmth in a privileged location,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,3.0,85,155.0,184.6,29.6,19.0
+1305002871504629631,Ola Living Poblenou Beach 1,el Poblenou,Sant Martí,Entire home/apt,3,2.0,75,123.0,133.0,10.0,8.0
+1305003029149989832,Ola Living Poblenou Beach 5,el Poblenou,Sant Martí,Entire home/apt,4,2.0,75,131.0,146.2,15.2,12.0
+1305003207182580634,Ola Living Poblenou Beach 6,el Poblenou,Sant Martí,Entire home/apt,3,1.0,75,116.0,129.4,13.4,12.0
+1305003393108534173,Ola Living Poblenou Beach 15,el Poblenou,Sant Martí,Entire home/apt,6,3.0,75,165.0,198.4,33.4,20.0
+1307809072229276191,Charm and Comfort in the Heart of Sant Antoni,Sant Antoni,Eixample,Entire home/apt,4,2.0,85,92.0,163.3,71.3,78.0
+1307980669393269424,112TT061AD43 Apartamento en Diagonal,Provençals del Poblenou,Sant Martí,Entire home/apt,6,3.0,42,209.0,210.5,1.5,1.0
+1308648086744624847,Comfortable Corts Apartment,les Corts,Les Corts,Entire home/apt,3,0.0,42,122.0,139.9,17.9,15.0
+1308693253144149108,1-BR flat with terrace -Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,3,1.0,29,148.0,122.6,-25.4,-17.0
+1308701077592779204,2BR flat with terrace - Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,29,210.0,144.8,-65.2,-31.0
+1310093352132261619,Cozy 2 bedroom apartment in Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,29,469.0,137.4,-331.6,-71.0
+1310100081373243295,Cosy one bedroom apartment in Sants,Sants,Sants-Montjuïc,Entire home/apt,2,1.0,29,600.0,110.7,-489.3,-82.0
+1310109910077027618,Spacious 3 bedroom flat plus 2 bathrooms in Sants,Sants,Sants-Montjuïc,Entire home/apt,6,3.0,29,352.0,186.5,-165.5,-47.0
+1310121770912206401,Big 4 bedroom flat plus 2 bathroom in Sants,Sants,Sants-Montjuïc,Entire home/apt,8,4.0,29,300.0,253.3,-46.7,-16.0
+1310131832748359862,Nice Attic 2 bedroom with big terrace in Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,29,545.0,150.3,-394.7,-72.0
+1310136638630782575,Lovely Apartment in Montjuïc,Sant Antoni,Eixample,Entire home/apt,5,3.0,2,223.0,177.5,-45.5,-20.0
+1314442961407059261,Ola Living St Antoni 201,Sant Antoni,Eixample,Entire home/apt,3,1.0,75,135.0,137.7,2.7,2.0
+1314453766983340426,Ola Living St Antoni 202,Sant Antoni,Eixample,Entire home/apt,4,2.0,75,134.0,155.7,21.7,16.0
+1314457064511854908,Ola Living St Antoni 303,Sant Antoni,Eixample,Entire home/apt,6,3.0,75,203.0,211.4,8.4,4.0
+1314459637621301332,Ola Living St Antoni 401,Sant Antoni,Eixample,Entire home/apt,2,1.0,75,133.0,125.3,-7.7,-6.0
+1314460161293801208,Ola Living St Antoni 102,Sant Antoni,Eixample,Entire home/apt,3,2.0,75,141.0,141.6,0.6,0.0
+1315900817259894389,Penthouse with terrace near Gran Via and Camp Nou,la Bordeta,Sants-Montjuïc,Entire home/apt,6,3.0,9,236.0,162.4,-73.6,-31.0
+1318259314072503731,Style and comfort in Barcelona Apt.,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,130,121.0,119.7,-1.3,-1.0
+1320273074989903960,Modern | Family-friendly | Full kitchen,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,7,3.0,130,131.0,207.6,76.6,58.0
+1323172417110122176,Ola Living St Antoni A3,Sant Antoni,Eixample,Entire home/apt,4,2.0,75,179.0,170.1,-8.9,-5.0
+1323778677959063329,Progres Apartime,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,12,123.0,140.4,17.4,14.0
+1325589351694778888,加泰罗尼亚现代主义建筑公寓,la Dreta de l'Eixample,Eixample,Entire home/apt,8,4.0,3,497.0,305.3,-191.7,-39.0
+1330981031993585566,Classic Sagrada Familia apt.,la Sagrada Família,Eixample,Entire home/apt,4,2.0,29,137.0,135.2,-1.8,-1.0
+1331153709044444663,Muntaner P2 Apartime,Sant Antoni,Eixample,Entire home/apt,4,2.0,12,179.0,149.0,-30.0,-17.0
+1331179987662850953,Apartamento Plaza España,Hostafrancs,Sants-Montjuïc,Entire home/apt,4,2.0,42,163.0,143.1,-19.9,-12.0
+1333303136380101593,Penthouse Oasis/Private Terrace/Paseo de Gracia/AC,la Dreta de l'Eixample,Eixample,Entire home/apt,4,1.0,7,385.0,164.0,-221.0,-57.0
+1334850920640908759,habitación cómoda sagrada,la Sagrada Família,Eixample,Private room,2,1.0,2,45.0,60.1,15.1,34.0
+1336040646972899486,Cómodo apartamento en Sants,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,42,161.0,138.6,-22.4,-14.0
+1336044416178659748,FB1 Bonita habitación individual,Sant Antoni,Eixample,Private room,1,1.0,20,47.0,61.7,14.7,31.0
+1336045538621484990,FB2 Lujosa habitación,Sant Antoni,Eixample,Private room,2,1.0,20,46.0,67.8,21.8,47.0
+1337192405692068449,New Penthouse vilaolimpica ( 2 parkings free),la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,9,5.0,8,369.0,351.6,-17.4,-5.0
+1339939422295250449,Apartamento Centro Barcelona y playa con piscina,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,6,2.0,2,177.0,179.5,2.5,1.0
+1343315218370013704,Connect with the city and rest like at home.,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,2.0,85,87.0,122.2,35.2,40.0
+1344056768779967791,Eixample | Balcony | Wi-Fi | TV | Washer | Kitchen,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,130,171.0,180.4,9.4,5.0
+1346473519252448282,Putxet | TV | Washer | Wifi | Kitchen,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,5,3.0,130,113.0,171.6,58.6,52.0
+1349117881476228657,Wonderful apartment for 6,la Dreta de l'Eixample,Eixample,Entire home/apt,6,3.0,42,208.0,217.9,9.9,5.0
+1354420227523365801,Modern flat with stunning view of Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,130,129.0,140.3,11.3,9.0
+1356649495026613989,Cozy apartment in Putxet: comfort and charm,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,3,2.0,130,92.0,126.5,34.5,38.0
+1358057203772969829,Sangria sunsets in El Born,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,6,3.0,1,429.0,211.5,-217.5,-51.0
+1358650361151431608,Enrique Granados Apartime,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,12,128.0,117.4,-10.6,-8.0
+1358875721064060900,Bunkers Carmel Cosy single room,el Carmel,Horta-Guinardó,Private room,1,1.0,1,52.0,42.7,-9.3,-18.0
+1359274788988845680,Art House Travessera de Gràcia-2,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,18,130.0,114.1,-15.9,-12.0
+1359389748779400036,Spacious Renovated 3BR·2BA Apt in Gràcia w/Balcony,la Vila de Gràcia,Gràcia,Entire home/apt,8,3.0,2,150.0,222.3,72.3,48.0
+1363745016064553873,The Feather Van Original - Ebre,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,1.0,2,86.0,109.5,23.5,27.0
+1363957230867016975,Cozy Home | Modern | Center | AC | WiFi,el Raval,Ciutat Vella,Entire home/apt,3,1.0,2,121.0,113.4,-7.6,-6.0
+1364425540755963449,Elegance and comfort in an exclusive neighbourhood,les Tres Torres,Sarrià-Sant Gervasi,Entire home/apt,6,3.0,85,258.0,202.2,-55.8,-22.0
+1364436964919537178,Triple room | chic&basic Reding,el Raval,Ciutat Vella,Private room,3,1.0,3,192.0,106.3,-85.7,-45.0
+1368965855500703159,Chic Rooftop Flat with Terrace near Casa Batlló,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,1,149.0,131.1,-17.9,-12.0
+1369469834506107469,3Bed New & Modern Apartment,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,7,3.0,130,138.0,203.4,65.4,47.0
+1369524636715523843,Beautiful Guinardó apartment,el Baix Guinardó,Horta-Guinardó,Entire home/apt,2,1.0,42,114.0,103.0,-11.0,-10.0
+1370096139042365672,Apartamento en Poble Sec,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,2.0,42,160.0,132.1,-27.9,-17.0
+1370111542036309071,3Bed Apartment in Barcelona,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,8,3.0,130,146.0,223.6,77.6,53.0
+1370409725807207154,Habitación linda con litera cerca de la Ramba,el Raval,Ciutat Vella,Private room,2,1.0,2,49.0,63.0,14.0,29.0
+1371572398074696923,"Spacious, bright and close to the Arc de Triomphe",el Fort Pienc,Eixample,Entire home/apt,6,3.0,85,158.0,199.2,41.2,26.0
+1371599033626253385,Unique experience in the heart of Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,2.0,85,111.0,153.8,42.8,39.0
+1373222493376074198,Porxos Garden Hostal Boutique,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,11.0,4,900.0,142.1,-757.9,-84.0
+1375267654355525259,Poblenou 22@ Cerca de la playa,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Entire home/apt,5,2.0,1,120.0,161.6,41.6,35.0
+1375985085394145219,Familiar apartment in Sants,Sants,Sants-Montjuïc,Entire home/apt,7,3.0,163,208.0,213.8,5.8,3.0
+1376006688454754148,Great apartment families-Sants,Sants,Sants-Montjuïc,Entire home/apt,7,3.0,163,208.0,213.8,5.8,3.0
+1376012590107118769,Big & spacious 3BR flat in Sants,Sants,Sants-Montjuïc,Entire home/apt,7,3.0,163,208.0,213.8,5.8,3.0
+1376082900651731384,Barcelona City with Terrace,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,6,2.0,1,185.0,156.8,-28.2,-15.0
+1379026309141233528,Lucasland BCN Park Güell,la Sagrada Família,Eixample,Entire home/apt,4,3.0,7,174.0,134.5,-39.5,-23.0
+1379505724200088232,Lucasland BCN Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,2,2.0,7,147.0,108.3,-38.7,-26.0
+1379725300582682002,Modern & Cozy Apartment with Balcony in Les Corts,les Corts,Les Corts,Entire home/apt,4,2.0,9,153.0,156.6,3.6,2.0
+1380344661913983023,Gorgeous attic with terrace Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,3,1.0,163,262.0,127.9,-134.1,-51.0
+1380358961887368085,Superb 2 bedroom attic with terrace in Eixample,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,163,272.0,151.0,-121.0,-44.0
+1381973847726659361,Camper The Feather Van Nomad4,el Poble Sec,Sants-Montjuïc,Entire home/apt,4,1.0,2,86.0,120.4,34.4,40.0
+1385446585173724049,Cozy Flat Center | Walk Beach | Ramblas & Old Town,el Raval,Ciutat Vella,Entire home/apt,4,1.0,1,91.0,123.5,32.5,36.0
+1387397804940001108,santa marta,Sant Andreu,Sant Andreu,Entire home/apt,10,4.0,1,1564.0,286.1,-1277.9,-82.0
+1390359674436485702,Icaria by Interhome,el Poblenou,Sant Martí,Entire home/apt,4,2.0,19,155.0,141.4,-13.6,-9.0
+1394269933602155513,L’Eixample | Fast Wi-Fi | TV | Kitchen | Washer,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,4,3.0,130,116.0,156.2,40.2,35.0
+1395475960356201608,4Bedroom modern apartment on Balmes,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,10,4.0,130,173.0,399.4,226.4,131.0
+1395517298662932132,3 bedroom apartment with private terrace,Sants,Sants-Montjuïc,Entire home/apt,5,3.0,163,195.0,177.0,-18.0,-9.0
+1395556997227600715,3 bedroom apartment with private terrace,Sants,Sants-Montjuïc,Entire home/apt,5,3.0,29,430.0,169.7,-260.3,-61.0
+1396203306515467127,2 bedroom flat with private terrace,Sants,Sants-Montjuïc,Entire home/apt,4,2.0,163,170.0,156.6,-13.4,-8.0
+1396230791016753907,Precioso apto en Rda. Sant Pau,el Raval,Ciutat Vella,Entire home/apt,3,1.0,6,100.0,115.9,15.9,16.0
+1396237626268476789,Great 3 bedroom flat in Barcelona sants for 6,Sants,Sants-Montjuïc,Entire home/apt,6,3.0,163,219.0,194.5,-24.5,-11.0
+1396268866136022255,Beautiful 4-bedroom flat ideal for families-Sants,Sants,Sants-Montjuïc,Entire home/apt,8,4.0,163,243.0,241.7,-1.3,-1.0
+1396364814218289239,Habitación Individual Solo Alojamiento,Sant Antoni,Eixample,Private room,1,1.0,14,103.0,61.1,-41.9,-41.0
+1396373104251718445,Habitación Individual Desayuno Incluido,Sant Antoni,Eixample,Private room,1,1.0,14,117.0,61.1,-55.9,-48.0
+1396378183659760562,Habitación Individual con Terraza Solo Alojamiento,Sant Antoni,Eixample,Private room,1,1.0,14,112.0,61.1,-50.9,-45.0
+1396383167995728010,Habitación Individual con Terraza con Desayuno,Sant Antoni,Eixample,Private room,1,1.0,14,125.0,61.1,-63.9,-51.0
+1396389720322461976,Habitación Doble Estándar Solo Alojamiento,Sant Antoni,Eixample,Private room,2,1.0,14,159.0,67.2,-91.8,-58.0
+1396392297911374994,Habitación Doble Estándar Desayuno incluido,Sant Antoni,Eixample,Private room,2,1.0,14,186.0,67.2,-118.8,-64.0
+1396397668311116247,Habitación Doble con Balcón Solo Alojamiento,Sant Antoni,Eixample,Private room,2,1.0,14,171.0,67.2,-103.8,-61.0
+1396400508378215188,Habitación Doble con Balcón Desayuno incluido,Sant Antoni,Eixample,Private room,2,1.0,14,198.0,67.2,-130.8,-66.0
+1396999775183317412,3 bedroom flat in sants for 6 persons,Sants,Sants-Montjuïc,Entire home/apt,6,3.0,163,219.0,194.5,-24.5,-11.0
+1397091440686735009,Habitación Twin con Balcón Solo Alojamiento,Sant Antoni,Eixample,Private room,2,1.0,14,167.0,67.2,-99.8,-60.0
+1397093721699197842,Habitación Twin con Balcón Desayuno incluido,Sant Antoni,Eixample,Private room,2,1.0,14,194.0,67.2,-126.8,-65.0
+1397100073124078693,Doble o Twin Superior con Terraza Solo Alojamiento,Sant Antoni,Eixample,Private room,2,1.0,14,179.0,67.2,-111.8,-62.0
+1397102105156555604,Doble o Twin Superior con Terraza con Desayuno,Sant Antoni,Eixample,Private room,2,1.0,14,207.0,67.2,-139.8,-68.0
+1397106840296209049,Habitación Triple Solo Alojamiento,Sant Antoni,Eixample,Private room,3,1.0,14,190.0,73.9,-116.1,-61.0
+1397109782926212490,Habitación Triple Desayuno incluido,Sant Antoni,Eixample,Private room,3,1.0,14,231.0,73.9,-157.1,-68.0
+1399855656798030757,"Plaza Universitat/Céntrico, moderno con 2 baños",Sant Antoni,Eixample,Entire home/apt,6,2.0,1,188.0,188.1,0.1,0.0
+1399886538088603296,Ola Living St Antoni 402,Sant Antoni,Eixample,Entire home/apt,3,2.0,75,200.0,154.6,-45.4,-23.0
+1400737410506859636,Renovated cozy apartment near the city center,el Poblenou,Sant Martí,Entire home/apt,3,1.0,4,140.0,121.1,-18.9,-13.0
+1401385986995887201,Great room with breakfast included   in Eixample,Sant Antoni,Eixample,Private room,2,1.0,163,119.0,118.7,-0.3,-0.0
+1404974672441698751,Renovated cozy apartment near the city center,el Poblenou,Sant Martí,Entire home/apt,3,1.0,4,126.0,121.1,-4.9,-4.0
+1405567766859236525,Cozy Room in Barcelona Centre,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,1,1.0,1,42.0,60.9,18.9,45.0
+1410692356282106039,Ola Living Poblenou Beach 14,el Poblenou,Sant Martí,Entire home/apt,5,3.0,75,183.0,180.4,-2.6,-1.0
+1412183069362512996,Prime Eixample flat 15 mins walk to PlazaCatalunya,Sant Antoni,Eixample,Entire home/apt,6,2.0,130,98.0,190.6,92.6,94.0
+1413717132618870886,TN5 Habitación doble,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,48.0,61.1,13.1,27.0
+1415861713642942275,Sagrada Familia view | Balcony | Cozy flat for 2,la Sagrada Família,Eixample,Entire home/apt,2,1.0,130,93.0,112.9,19.9,21.0
+1421121264700859038,Lovely apartment Poblenou,el Poblenou,Sant Martí,Entire home/apt,5,3.0,17,93.0,174.2,81.2,87.0
+1421144681926553120,Modern apartment Poblenou,el Poblenou,Sant Martí,Entire home/apt,5,3.0,17,88.0,174.2,86.2,98.0
+1421838649879501232,Quiet Luxury apartment ArcTriomf,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,8,153.0,168.9,15.9,10.0
+1423242967203377837,Cerca de Plaza Real,el Barri Gòtic,Ciutat Vella,Private room,4,1.0,1,61.0,71.7,10.7,18.0
+1429480856866215342,UG1 Habitación doble,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,1.0,20,48.0,69.4,21.4,45.0
+1429504595313448077,UG3 Habitación con litera,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,20,47.0,64.6,17.6,37.0
+1429509998993910717,UG5 Habitación bonita doble,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,1.0,20,48.0,69.4,21.4,45.0
+1429546763393821385,UG4 Habitación doble bonita,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,20,48.0,64.6,16.6,35.0
+1430394827676020559,Top 53,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,46.0,84.3,38.3,83.0
+1430970564194920022,Superior room by Vincci Maritimo,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Private room,2,1.0,5,154.0,113.1,-40.9,-27.0
+1430973613284652650,Hotel room by Vincci Maritimo,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Private room,2,1.0,5,125.0,113.1,-11.9,-10.0
+1430973657408322381,Vincci room with extra bed by Vincci Maritimo,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Private room,3,1.0,5,174.0,124.4,-49.6,-29.0
+1432511428306154738,BBarcelona Brusi Flat,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,4,2.0,2,111.0,163.3,52.3,47.0
+1433332300066640518,Cosy private room in centre,la Dreta de l'Eixample,Eixample,Private room,1,1.0,3,26.0,74.0,48.0,185.0
+1434690082993762986,Self & Early Check-In / City View/ Luggage storage,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,1.0,2,66.0,66.2,0.2,0.0
+1434795371738902338,m,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,18,39.0,67.7,28.7,74.0
+1434913012912788831,Catalán apartament,el Raval,Ciutat Vella,Entire home/apt,2,1.0,3,75.0,103.9,28.9,39.0
+1435281701861082566,m.3.3,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,18,39.0,67.7,28.7,74.0
+1435290041678361159,p.2.2,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,18,45.0,58.2,13.2,29.0
+1435403818261798161,Charming Room Steps from Center,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,2,46.0,59.8,13.8,30.0
+1436918128494238239,New Boutique Hotel Plaça Reial,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,6,149.0,101.8,-47.2,-32.0
+1439900314729132332,Aviuno,les Corts,Les Corts,Private room,2,1.0,18,59.0,65.5,6.5,11.0
+1439984636030445391,Habitación 54,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,54.0,84.3,30.3,56.0
+1440366033689417406,Svijetli jednosobni stan s parkirnim mjestom,el Bon Pastor,Sant Andreu,Entire home/apt,2,1.0,1,98.0,90.2,-7.8,-8.0
+1440503447412524379,Steps to Sagrada Familia: 2Bedroom Retreat,el Camp de l'Arpa del Clot,Sant Martí,Entire home/apt,3,2.0,39,103.0,137.7,34.7,34.0
+1440590229528643742,Comfy double in lively NorthEast of Barcelona,Navas,Sant Andreu,Private room,2,1.0,2,92.0,112.2,20.2,22.0
+1440590280843563406,Comfy twin in lively NorthEast of Barcelona,Navas,Sant Andreu,Private room,2,1.0,2,100.0,112.1,12.1,12.0
+1441242761387593730,"Balcony, space and location in a top neighborhood",Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,6,4.0,85,161.0,236.6,75.6,47.0
+1441989390465546884,BBarcelona Perill Flat,la Vila de Gràcia,Gràcia,Entire home/apt,2,1.0,2,132.0,109.0,-23.0,-17.0
+1444667155027954310,Rambla Catalunya New Apartment,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,5,234.0,182.9,-51.1,-22.0
+1445488460319309470,Stylish Cozy Home • Bright & Quiet•Balcony•Center,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,1.0,1,101.0,138.6,37.6,37.0
+1446177148565063985,Double room with shared bathroom I C&B Drassanes,el Raval,Ciutat Vella,Shared room,2,,4,72.0,34.3,-37.7,-52.0
+1447066887223966057,Joan Blanques 3 2 Apartime,la Vila de Gràcia,Gràcia,Entire home/apt,5,3.0,12,121.0,158.7,37.7,31.0
+1448003370886869643,p.2,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,18,65.0,58.2,-6.8,-10.0
+1448007171226547292,p3.3,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,18,48.0,58.2,10.2,21.0
+1448013237225987684,p4.4.4,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,18,46.0,58.2,12.2,27.0
+1449257071548889485,Cute apartment Gracia,la Vila de Gràcia,Gràcia,Entire home/apt,4,1.0,17,119.0,137.7,18.7,16.0
+1449802618140366657,Small room,el Fort Pienc,Eixample,Private room,1,1.0,2,43.0,57.7,14.7,34.0
+1451964614908573375,Bonito apartamento para 2,el Poble Sec,Sants-Montjuïc,Entire home/apt,2,1.0,42,105.0,106.3,1.3,1.0
+1451977612606645868,Beautiful apartment in Sants,Sants,Sants-Montjuïc,Entire home/apt,2,1.0,42,120.0,111.6,-8.4,-7.0
+1453541778685347934,Super appartement Barcelone,el Fort Pienc,Eixample,Entire home/apt,6,3.0,3,270.0,169.1,-100.9,-37.0
+1455192515180470935,B/1 Connect Airport&Center,la Maternitat i Sant Ramon,Les Corts,Entire home/apt,2,1.0,6,50.0,93.9,43.9,88.0
+1455195952187267633,SacredKey Connect Airport&Center,la Maternitat i Sant Ramon,Les Corts,Entire home/apt,2,1.0,6,38.0,93.9,55.9,147.0
+1455612068829915781,Apartamento en Poble-Sec para 3,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,2.0,42,196.0,120.2,-75.8,-39.0
+1456471243797269714,Design and comfort very close to Sagrada Familia,el Fort Pienc,Eixample,Entire home/apt,6,3.0,85,210.0,199.2,-10.8,-5.0
+1457779084216756757,Apartamento en la Feria,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,4.0,21,132.0,181.1,49.1,37.0
+1460960902161270621,Habitación 13.,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,44.0,84.3,40.3,92.0
+1460977167072258657,Habitación 23.,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,47.0,84.3,37.3,79.0
+1460990032073076183,Habitación 43.,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,48.0,84.3,36.3,76.0
+1460997934710969298,Habitación 63.,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,45.0,84.3,39.3,87.0
+1461013567205578365,Habitación 14.,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,44.0,84.3,40.3,92.0
+1461671095302834965,Cozy room with A/C near Las Ramblas,el Raval,Ciutat Vella,Private room,2,1.0,1,46.0,62.4,16.4,36.0
+1461902138404375415,Cozy room in a design apartment,el Raval,Ciutat Vella,Private room,1,1.0,1,35.0,51.9,16.9,48.0
+1462320563723931007,Private terrace | Dishwasher | 3 bedrooms,el Poble Sec,Sants-Montjuïc,Entire home/apt,6,3.0,130,121.0,168.8,47.8,40.0
+1462369669221559467,Habitación tranquila con A/C,el Raval,Ciutat Vella,Private room,2,1.0,2,38.0,63.0,25.0,66.0
+1463800416128209449,NST1 Habitación en la playa,la Barceloneta,Ciutat Vella,Private room,1,1.0,20,48.0,52.5,4.5,9.0
+1463804306597382003,NST3 Habitación doble playa,la Barceloneta,Ciutat Vella,Private room,2,1.0,20,48.0,57.7,9.7,20.0
+1467295534963754631,New Boutique Hotel Plaça Reial,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,6,126.0,101.7,-24.3,-19.0
+1467530417223162127,Private Terrace | Washer | Central | TV,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,130,110.0,143.7,33.7,31.0
+1467606479318178758,Yoga Corner | Barcelona | WiFi | Kitchen | Washer,la Nova Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,130,103.0,115.7,12.7,12.0
+1471003284823357098,Ola Living Doble Económica,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Private room,2,0.0,75,94.0,128.7,34.7,37.0
+1471718230597168342,2 Bedrooms | TV | Washing Machine | WiFi,les Corts,Les Corts,Entire home/apt,4,2.0,130,78.0,152.7,74.7,96.0
+1471957655148606863,mPilarcuatro,el Barri Gòtic,Ciutat Vella,Private room,4,0.0,18,93.0,80.5,-12.5,-13.0
+1472295345475369099,Ola Living St Antoni Sa1,Sant Antoni,Eixample,Entire home/apt,6,3.0,75,171.0,211.4,40.4,24.0
+1472296181361274176,Ola Living St Antoni 101,Sant Antoni,Eixample,Entire home/apt,6,3.0,75,1038.0,211.4,-826.6,-80.0
+1475212455728229246,piso y terraza centro Barcelona,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,7,4.0,6,103.0,210.9,107.9,105.0
+1475312391871157754,Spacious classic executive Bonanova Apartment,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,8,4.0,20,227.0,219.8,-7.2,-3.0
+1475445175115973149,avia2,les Corts,Les Corts,Private room,2,1.0,18,57.0,65.5,8.5,15.0
+1475458596854704936,Room in city center-Easy / Flexible check in,l'Antiga Esquerra de l'Eixample,Eixample,Private room,2,1.0,2,69.0,66.2,-2.8,-4.0
+1476664465012349496,RIUA - Private terrace penthouse next to the Fair,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,2.0,21,122.0,118.3,-3.7,-3.0
+1480327315862919300,Recently refurbished 3-bedroom apartment-terrace,Sants,Sants-Montjuïc,Entire home/apt,5,3.0,29,360.0,155.2,-204.8,-57.0
+1480639792699175800,aviación2.2.,les Corts,Les Corts,Private room,2,1.0,18,46.0,71.6,25.6,56.0
+1481029715121468926,Comfortable room with A/C,el Raval,Ciutat Vella,Private room,2,1.0,1,36.0,57.1,21.1,59.0
+1482682955331414662,Petit City View,el Poble Sec,Sants-Montjuïc,Private room,2,7.0,4,140.0,188.2,48.2,34.0
+1482718267636965975,Plaza City View Extra,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,4,160.0,93.9,-66.1,-41.0
+1485422620982464344,Prime Family Apartment near Sagrada Familia,el Fort Pienc,Eixample,Entire home/apt,9,4.0,17,220.0,261.7,41.7,19.0
+1485521525568629148,Eixample | Barcelona | A/C | Wifi | TV,Sant Antoni,Eixample,Entire home/apt,4,2.0,130,97.0,157.7,60.7,63.0
+1485652478917007696,Piso en Sarrià  para 8 personas,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,8,3.0,2,192.0,245.2,53.2,28.0
+1491170285090726585,Sants Apartment,la Bordeta,Sants-Montjuïc,Entire home/apt,4,2.0,12,158.0,110.0,-48.0,-30.0
+1492650781456816471,Recently refurbished 3-bedroom apartment-terrace,Sants,Sants-Montjuïc,Entire home/apt,5,3.0,163,244.0,161.8,-82.2,-34.0
+1492747535951219453,Elegant R1 Central Flat BCN,el Raval,Ciutat Vella,Entire home/apt,2,1.0,6,49.0,105.4,56.4,115.0
+1493646889599026231,Habitación 24.,la Dreta de l'Eixample,Eixample,Private room,2,1.0,16,49.0,84.3,35.3,72.0
+1493675106627838993,Triple 44,la Dreta de l'Eixample,Eixample,Private room,3,1.0,16,53.0,92.7,39.7,75.0
+1495530301085181042,Apartamento en Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,2.0,1,84.0,138.3,54.3,65.0
+1495588725806756126,H12The Streets Passeig de Gracia,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,5,46.0,134.6,88.6,193.0
+1495682230606346520,Sant Gervasi | 3 bedrooms | 3 baths,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,8,3.0,130,128.0,223.8,95.8,75.0
+1496354153291644904,Nice and comfortable apartment,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Entire home/apt,4,2.0,42,232.0,174.3,-57.7,-25.0
+1497000650438727810,Muntaner 3 1 Apartime,Sant Antoni,Eixample,Entire home/apt,8,3.0,12,194.0,244.4,50.4,26.0
+1497060322287640439,Joan Blanques 3 3 Apartime,la Vila de Gràcia,Gràcia,Entire home/apt,5,3.0,12,120.0,158.6,38.6,32.0
+1498002735045870806,Barcelona Seaside Villa - Designer Minmin’s Nest,la Vila Olímpica del Poblenou,Sant Martí,Entire home/apt,7,4.0,3,414.0,277.6,-136.4,-33.0
+1502856221269823539,Habitacion en Sagrada Familia Barcelona,el Clot,Sant Martí,Private room,2,1.0,1,231.0,90.4,-140.6,-61.0
+1505982110570002598,Bright & Stylish 2 Bedroom Apartment,les Tres Torres,Sarrià-Sant Gervasi,Entire home/apt,4,2.0,9,131.0,129.2,-1.8,-1.0
+1509967843719967108,l3,el Raval,Ciutat Vella,Private room,1,1.0,14,34.0,54.5,20.5,60.0
+1510097707335156391,m2,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,14,34.0,67.3,33.3,98.0
+1510794718039361530,plaza3,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,14,45.0,57.9,12.9,29.0
+1511458242717938826,Avicuatro,les Corts,Les Corts,Private room,4,1.0,18,76.0,131.7,55.7,73.0
+1511665152513985571,Great Terraza Apartment,el Putxet i el Farró,Sarrià-Sant Gervasi,Entire home/apt,4,2.0,1,108.0,125.3,17.3,16.0
+1511700736263741425,¡Habitación Soleada En Pleno Centro de Barcelona!,el Raval,Ciutat Vella,Private room,3,1.0,2,59.0,63.4,4.4,7.0
+1511751921317636099,Habítacion en Poble sec,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,1,38.0,55.1,17.1,45.0
+1512522442483253529,Charming Flat with Terrace in Barcelona Heart,el Raval,Ciutat Vella,Entire home/apt,3,1.0,1,150.0,112.3,-37.7,-25.0
+1515421853914432349,El born estudio,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,4,101.0,117.3,16.3,16.0
+1515769725669632268,Urban comfort just steps from Fira Plaza España,Hostafrancs,Sants-Montjuïc,Entire home/apt,5,3.0,85,134.0,172.0,38.0,28.0
+1516068539778749489,Eixample | 2 bedrooms | Gym | Terrace,la Dreta de l'Eixample,Eixample,Entire home/apt,4,2.0,130,128.0,180.4,52.4,41.0
+1516439140312289819,mm1,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,14,33.0,67.3,34.3,104.0
+1516803342353135444,plaza4,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,14,50.0,57.9,7.9,16.0
+1517386010580628399,Diversión,el Raval,Ciutat Vella,Entire home/apt,4,2.0,1,170.0,126.9,-43.1,-25.0
+1517942493480167956,F18 Room R008 Pobla Sec,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,4,44.0,56.4,12.4,28.0
+1517954062359728775,F01S Room baño privado Sant Antoni Raval,el Raval,Ciutat Vella,Private room,2,1.0,4,57.0,97.2,40.2,71.0
+1518111461419691435,Intimate Eixample: art & style,la Dreta de l'Eixample,Eixample,Entire home/apt,3,1.0,85,112.0,158.1,46.1,41.0
+1518950444792061010,Habitación doble- Planta baja - Larga estancia.,Sants - Badal,Sants-Montjuïc,Private room,4,3.0,1,63.0,112.2,49.2,78.0
+1519412083323574937,Cozy Room in Shared BCN Apartment,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,8,43.0,57.2,14.2,33.0
+1519418380330603099,Comfortable Stay in BCN Shared Apt,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,8,43.0,57.2,14.2,33.0
+1519423369211505500,Guest Bedroom in Barcelona Housing,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,8,43.0,57.2,14.2,33.0
+1519452930712897610,Shared Flat Guest Room Barcelona,el Raval,Ciutat Vella,Private room,3,1.0,16,54.0,66.2,12.2,23.0
+1519505226814250062,Private Room with WiFi in BCN,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,16,46.0,62.5,16.5,36.0
+1519514447169304634,Simple Stay in BCN Shared Housing,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,16,46.0,62.5,16.5,36.0
+1519541245364751716,Guest Space in Barcelona Apartment,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,16,46.0,62.5,16.5,36.0
+1519548995532060639,Apartamento privado para 4 huéspedes en BCN,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,12,152.0,138.1,-13.9,-9.0
+1519559677767378424,Apartamento Privado a Metros de la Rambla,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,1.0,12,153.0,134.4,-18.6,-12.0
+1519575309793352196,Hermoso apartamento privado a metros de la Rambla,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,12,152.0,138.1,-13.9,-9.0
+1519628217053840363,Taller two,el Raval,Ciutat Vella,Private room,2,1.0,18,71.0,65.9,-5.1,-7.0
+1519728925928392780,"m,1","Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,14,57.0,73.6,16.6,29.0
+1520328173620110685,Private single room in downtown BCN,la Dreta de l'Eixample,Eixample,Private room,1,1.0,12,30.0,69.7,39.7,132.0
+1520329198539279993,Quiet double room in BCN center,la Dreta de l'Eixample,Eixample,Private room,2,1.0,12,39.0,76.7,37.7,97.0
+1520329209549691978,Chill Double Room Barcelona,la Dreta de l'Eixample,Eixample,Private room,2,1.0,12,39.0,76.7,37.7,97.0
+1520355527487848395,Double room in the Heart of Barcelona,la Dreta de l'Eixample,Eixample,Private room,2,1.0,12,39.0,76.7,37.7,97.0
+1520355581212499529,Central BCN Double Room,la Dreta de l'Eixample,Eixample,Private room,2,1.0,12,39.0,76.7,37.7,97.0
+1520366049250322173,Affordable Room in Shared BCN Apt,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,8,43.0,57.2,14.2,33.0
+1520371024692593258,BCN Stay in Shared Apartment,la Dreta de l'Eixample,Eixample,Private room,2,1.0,8,39.0,76.0,37.0,95.0
+1520372027083390663,BCN Shared Housing Modest Guest Stay,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,16,43.0,58.1,15.1,35.0
+1520376138650327678,Simple Private Space in BCN Flat,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,16,48.0,58.1,10.1,21.0
+1520412813071650428,Comfortable Guest Room in BCN Flat,la Dreta de l'Eixample,Eixample,Private room,3,1.0,8,53.0,83.6,30.6,58.0
+1520424789115875282,Shared Flat Modest Room for 4 in BCN,la Dreta de l'Eixample,Eixample,Private room,4,1.0,8,61.0,91.9,30.9,51.0
+1520865777438891209,recently refurbished one bedroom apartment,Sants - Badal,Sants-Montjuïc,Entire home/apt,2,1.0,163,72.0,160.3,88.3,123.0
+1521814663337306711,Elegante apartamento Sagrada Familia,la Sagrada Família,Eixample,Entire home/apt,4,1.0,17,110.0,130.0,20.0,18.0
+1523142586560897018,Shared Flat Modest Room in BCN,la Dreta de l'Eixample,Eixample,Private room,2,1.0,8,48.0,76.0,28.0,58.0
+1523186007866359489,Sarrià-Sant Gervasi | TV | Wi-Fi | Washer,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Entire home/apt,7,3.0,130,116.0,186.2,70.2,61.0
+1523298389983759894,Fira-Montjuïc |Balcony & Views | Business & Family,la Marina de Port,Sants-Montjuïc,Entire home/apt,5,2.0,130,126.0,136.6,10.6,8.0
+1523393836546007163,Habitación en Poblesec iluminada y tranquila,el Poble Sec,Sants-Montjuïc,Private room,1,1.0,1,49.0,50.1,1.1,2.0
+1524012610294328304,Estilo y confort en el corazón de Barcelona,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,1,97.0,114.7,17.7,18.0
+1526213842410632577,Art House Joan Aribau City Center,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,4,2.0,18,151.0,161.0,10.0,7.0
+1527707281597139929,Beautiful and peaceful apartment in Barcelona,el Guinardó,Horta-Guinardó,Entire home/apt,7,2.0,1,286.0,196.0,-90.0,-31.0
+1529837675825956666,a2,les Corts,Les Corts,Private room,2,1.0,14,48.0,65.1,17.1,36.0
+1529851466598349993,a4,les Corts,Les Corts,Private room,4,1.0,14,68.0,131.0,63.0,93.0
+1529875315481298063,a1,les Corts,Les Corts,Private room,2,1.0,14,45.0,65.1,20.1,45.0
+1529878541680531573,a3,les Corts,Les Corts,Private room,2,1.0,14,44.0,65.1,21.1,48.0
+1529884549166924574,plaza2,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,14,33.0,57.9,24.9,75.0
+1531862356423854526,Apartment Port Olympic,el Parc i la Llacuna del Poblenou,Sant Martí,Entire home/apt,8,4.0,13,153.0,221.1,68.1,45.0
+1532565672493115333,Wonderful apartment in Montjuic,el Poble Sec,Sants-Montjuïc,Entire home/apt,3,2.0,42,147.0,120.1,-26.9,-18.0
+1534211447068175026,Fira-Montjuïc | Balcony | Business and Family,la Marina de Port,Sants-Montjuïc,Entire home/apt,3,2.0,130,127.0,113.0,-14.0,-11.0
+1534231081575085771,ANP Bonito apartamento para 2,la Dreta de l'Eixample,Eixample,Entire home/apt,2,1.0,12,78.0,137.2,59.2,76.0
+1534745785348487695,El born cozy room,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,1,74.0,64.1,-9.9,-13.0
+1535285662282101013,"a1,1",les Corts,Les Corts,Private room,2,1.0,14,51.0,65.1,14.1,28.0
+1539622242096141999,Apartamento en el centro Barcelona,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,2,1.0,1,82.0,114.7,32.7,40.0
+1539693531709290328,Habitación acogedora en el centro,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,1,38.0,64.1,26.1,69.0
+1541146870506176998,Habitación tranquila junto al Parc Ciutadella,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,1,44.0,67.0,23.0,52.0
+1542606291492047122,MU11 · MU11 - Spacious flat near FC Barcelona,Sants - Badal,Sants-Montjuïc,Entire home/apt,6,3.0,21,99.0,235.5,136.5,138.0
+1544337449785363004,Comfortable Stay with Private Ensuite,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,1,83.0,106.7,23.7,29.0
+1544555810784718915,Eneritz,l'Antiga Esquerra de l'Eixample,Eixample,Entire home/apt,2,1.0,6,87.0,115.7,28.7,33.0
+1544555884217869384,City Center Stay (Priv.bathroom),la Dreta de l'Eixample,Eixample,Private room,1,1.0,6,40.0,114.3,74.3,186.0
+1544566232739888760,City Center Stay (Priv.bathroom),la Dreta de l'Eixample,Eixample,Private room,1,1.0,6,39.0,114.3,75.3,193.0
+1544568939821776779,City Center Stay (Priv.bathroom),la Dreta de l'Eixample,Eixample,Private room,1,1.0,6,36.0,114.3,78.3,218.0
+1544572267854979501,Sants Stay,les Corts,Les Corts,Private room,1,1.0,6,35.0,58.1,23.1,66.0
+1544998168868805710,Gracia 4,la Vila de Gràcia,Gràcia,Private room,2,1.0,16,45.0,69.5,24.5,54.0
+1545002931197552961,Gracia 6.,la Vila de Gràcia,Gràcia,Private room,2,1.0,16,40.0,69.5,29.5,74.0
+1545223439673375794,Sants Stay,les Corts,Les Corts,Private room,1,1.0,6,35.0,58.1,23.1,66.0
+1545592536589159637,ET1 Habitación con litera,les Corts,Les Corts,Private room,2,1.0,12,44.0,64.9,20.9,48.0
+1545683230608637072,TN3 Habitación doble,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,48.0,61.1,13.1,27.0
+1545693371091581249,TN2 Habitación doble centro,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,12,86.0,61.1,-24.9,-29.0
+1545697588005535564,RT1 Habitación doble Sants,Sants,Sants-Montjuïc,Private room,2,1.0,12,49.0,60.6,11.6,24.0
+1545753482167671996,RT2 Habitación doble Sants,Sants,Sants-Montjuïc,Private room,2,1.0,12,48.0,60.6,12.6,26.0
+1545759203480836962,RT3 Habitación con litera Sants,Sants,Sants-Montjuïc,Private room,2,1.0,12,51.0,60.6,9.6,19.0
+1545761649429981046,RT4 Habitación grande Sants,Sants,Sants-Montjuïc,Private room,2,1.0,12,51.0,60.6,9.6,19.0
+1545866405477016187,GR4 Habitación doble centro,Hostafrancs,Sants-Montjuïc,Private room,2,1.0,12,56.0,62.5,6.5,12.0
+1545873278862087041,GR2 Habitación doble,Hostafrancs,Sants-Montjuïc,Private room,2,1.0,12,48.0,62.5,14.5,30.0
+1545875312955595035,GR1 Habitación doble centro,Hostafrancs,Sants-Montjuïc,Private room,2,1.0,12,51.0,62.5,11.5,23.0
+1546300764622390998,m.2.m.2,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,18,38.0,67.7,29.7,78.0
+1546364229424200446,aaaa4,les Corts,Les Corts,Private room,4,1.0,18,58.0,131.8,73.8,127.0
+1546392085329669772,a. dos,les Corts,Les Corts,Private room,2,1.0,18,59.0,65.5,6.5,11.0
+1546496347800913414,ll. uno,el Poble Sec,Sants-Montjuïc,Private room,1,1.0,18,37.0,53.0,16.0,43.0
+1546613044873885427,Romantic retreat for two,el Barri Gòtic,Ciutat Vella,Private room,2,1.0,2,50.0,65.4,15.4,31.0
+1546613623866875378,llda 3,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,18,47.0,58.2,11.2,24.0
+1546628319482579108,lldo 4,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,18,57.0,58.2,1.2,2.0
+1547237468195619385,PN1 Habitación grande centro,Sant Antoni,Eixample,Private room,2,1.0,20,46.0,67.8,21.8,47.0
+1547697060212832129,PN2 Habitación con baño privado,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,20,48.0,106.3,58.3,121.0
+1547701549340271926,PN5 Habitación individual centro,el Raval,Ciutat Vella,Private room,1,1.0,20,44.0,55.0,11.0,25.0
+1547731217084366919,Green Spase,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,4,164.0,159.3,-4.7,-3.0
+1547731963788999987,"NS3 Habitación doble, playa",la Barceloneta,Ciutat Vella,Private room,2,1.0,20,51.0,57.7,6.7,13.0
+1547741518553290663,Rambla _el Born,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Entire home/apt,4,2.0,4,233.0,145.8,-87.2,-37.0
+1547795804954904591,Room for two in Sagrada familia,la Dreta de l'Eixample,Eixample,Private room,2,1.0,3,57.0,74.4,17.4,31.0
+1547806941675150261,Habitación privada en sagrada familia,la Sagrada Família,Eixample,Private room,1,1.0,3,38.0,52.6,14.6,38.0
+1547963978042148376,Gracia 3.,la Vila de Gràcia,Gràcia,Private room,2,1.0,16,41.0,69.5,28.5,70.0
+1548178014374619383,L’Eixample | Private balcony | TV | WiFi,la Sagrada Família,Eixample,Entire home/apt,5,4.0,130,978.0,162.9,-815.1,-83.0
+1548827872337185829,Room for two in Barcelona,la Prosperitat,Nou Barris,Private room,2,1.0,3,68.0,51.3,-16.7,-25.0
+1549264007651461535,Two Bedroom Apartment in BCN City,el Barri Gòtic,Ciutat Vella,Entire home/apt,4,2.0,12,138.0,138.1,0.1,0.0
+1549276509915114993,Cozy Private Room in Barcelona,el Raval,Ciutat Vella,Private room,2,1.0,16,43.0,109.5,66.5,155.0
+1549291850717046198,Bright Room near BCN Center,el Raval,Ciutat Vella,Private room,2,1.0,16,43.0,60.2,17.2,40.0
+1549296285248485274,Private Room in Shared Flat - BCN,el Raval,Ciutat Vella,Private room,2,1.0,16,39.0,60.2,21.2,54.0
+1549299156917234717,Quiet Stay in Barcelona Home,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,16,40.0,67.6,27.6,69.0
+1549307718051340336,Private Room Close to Metro,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,16,41.0,67.6,26.6,65.0
+1549311323786661496,Relaxed Room in Shared Flat,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,16,39.0,67.6,28.6,73.0
+1549482122834430498,sunny apartment,la Verneda i la Pau,Sant Martí,Entire home/apt,3,1.0,4,106.0,101.4,-4.6,-4.0
+1550804710964790591,"p1,1",el Poble Sec,Sants-Montjuïc,Private room,1,1.0,14,30.0,52.6,22.6,75.0
+1551284302869954722,UG6 Habitación doble centro,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,20,48.0,64.6,16.6,35.0
+1551289209457788923,UG2 Habitación para 2,la Nova Esquerra de l'Eixample,Eixample,Private room,2,1.0,20,47.0,64.6,17.6,37.0
+1551297872776750133,AD1 Habitación pequeña céntrica,el Poble Sec,Sants-Montjuïc,Private room,1,1.0,12,38.0,52.5,14.5,38.0
+1551306322416990249,AD2 Habitación con litera,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,12,42.0,57.7,15.7,37.0
+1551321322162045812,AD4 Habitación doble,el Poble Sec,Sants-Montjuïc,Private room,2,1.0,12,59.0,57.7,-1.3,-2.0
+1552182670056272492,Modest Room for One in BCN,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,1,1.0,16,34.0,61.4,27.4,81.0
+1552189246751948996,Shared Apartment near Metro,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,3,1.0,16,48.0,74.3,26.3,55.0
+1552193709750657497,Private BCN Room for Students,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,3,1.0,16,48.0,74.3,26.3,55.0
+1552213226974194832,Simple Stay near BCN Center,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Private room,2,1.0,16,39.0,67.6,28.6,73.0
+1552735883279751230,Elegant R1 Central Flat BCN,el Raval,Ciutat Vella,Entire home/apt,2,1.0,6,71.0,105.4,34.4,48.0

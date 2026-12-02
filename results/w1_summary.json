@@ -3,7 +3,8 @@
   "columnas_total": 90,
   "columnas_tras_limpieza": 47,
   "pct_sin_precio": 17.2,
-  "pct_temporada_cotizacion": 35.3,
+  "criterio_mercado": "cotizacion",
+  "pct_temporada": 35.3,
   "segmentos": {
     "turistico": 7999,
     "temporada": 4451,
@@ -39,8 +40,8 @@
       "RMSE_log": 0.373,
       "MAE_log": 0.27,
       "R2_log": 0.446,
-      "MAE_eur": 80.622,
-      "MedAE_eur": 46.315
+      "MAE_eur": 80.625,
+      "MedAE_eur": 46.158
     },
     "ridge_log_distrito": {
       "RMSE_log": 0.38,
@@ -54,7 +55,7 @@
       "MAE_log": 0.704,
       "R2_log": -4.568,
       "MAE_eur": 146.642,
-      "MedAE_eur": 111.862
+      "MedAE_eur": 111.858
     }
   }
 }

@@ -1,0 +1,6 @@
+modelo,RMSE_log,MAE_log,R2_log,MAE_eur,MedAE_eur
+mediana_global,0.593,0.441,-0.007,69.112,43.0
+mediana_barrio_tipo,0.511,0.381,0.252,62.559,37.0
+ridge_log_barrio,0.449,0.341,0.422,57.643,34.469
+ridge_log_distrito,0.443,0.34,0.438,57.415,34.417
+ridge_precio_barrio,0.846,0.564,-1.048,89.61,56.796

@@ -1,0 +1,31 @@
+id,name,neighbourhood_cleansed,room_type,accommodates,bedrooms,preu,pred,err_log
+1168760836088431969,Cama en Habitación compartida mixta de 10 camas,el Parc i la Llacuna del Poblenou,Shared room,1,1.0,1000.0,42.9,-3.149
+909087702399642381,Modern Apartment With Balcony In Lively Area,la Nova Esquerra de l'Eixample,Entire home/apt,4,2.0,4463.0,241.5,-2.917
+1025978182962418223,"AB Nou de la Rambla, Apartamento familiar p-i",el Poble Sec,Entire home/apt,2,3.0,3533.0,222.5,-2.765
+1375334323814504092,4bdr in Les Corts,la Maternitat i Sant Ramon,Entire home/apt,7,4.0,3200.0,213.7,-2.706
+1325574011713901080,Elegant 2-bedr Apartment with 1-bathr 4 people,la Vila de Gràcia,Entire home/apt,16,2.0,6129.0,521.2,-2.465
+1211581179889144921,Habitación doble con baño compartido.,l'Antiga Esquerra de l'Eixample,Private room,2,1.0,1185.0,115.4,-2.329
+1452076326685923732,Habitación doble exterior,"Sant Pere, Santa Caterina i la Ribera",Private room,2,1.0,1900.0,193.3,-2.285
+1452051133149938976,Habitación doble exterior,"Sant Pere, Santa Caterina i la Ribera",Private room,2,1.0,1900.0,193.3,-2.285
+1452032277341886502,Habitación doble exterior,"Sant Pere, Santa Caterina i la Ribera",Private room,2,1.0,1900.0,193.3,-2.285
+1452082512024483930,Habitación doble interior,"Sant Pere, Santa Caterina i la Ribera",Private room,2,1.0,1900.0,193.9,-2.282
+1452079877123897432,Habitación twin interior,"Sant Pere, Santa Caterina i la Ribera",Private room,2,1.0,1900.0,197.3,-2.265
+42962631,"Hostal Nitzs BCN,  Triple Room",el Barri Gòtic,Private room,3,0.0,999.0,113.3,-2.177
+1445018727330012840,Nice 10-bedroom GroupFlat near Plaza España 25ppl,la Nova Esquerra de l'Eixample,Entire home/apt,16,10.0,4679.0,617.0,-2.026
+1675573552735024197,habitación individual con baño privado.,l'Antiga Esquerra de l'Eixample,Private room,1,1.0,1185.0,172.5,-1.927
+1415938628730902926,Catalonia Ramblas Hotel 4* Sup- Deluxe room,el Raval,Private room,4,0.0,734.0,108.7,-1.91
+1183146635229347122,Apartamento en Sagrada Familia,la Sagrada Família,Entire home/apt,4,2.0,1423.2,218.7,-1.873
+1675454146148454257,habitación doble con baño privado,l'Antiga Esquerra de l'Eixample,Private room,2,1.0,1185.0,186.5,-1.849
+1675552464505941318,habitación doble con baño privado.,l'Antiga Esquerra de l'Eixample,Private room,2,1.0,1185.0,194.8,-1.806
+51184238,Suite / Pool - Catalonia Ramblas Hotel 4* Sup,el Raval,Private room,2,0.0,905.0,151.1,-1.79
+1364532852684774003,"Excellent location, steps away from Ramblas 7 p.!",la Dreta de l'Eixample,Entire home/apt,7,3.0,2363.0,394.7,-1.79
+1604453050269449247,Paseo de Gracia: Lujo junto a Casa Batlló,la Dreta de l'Eixample,Entire home/apt,4,2.0,1565.0,262.1,-1.787
+1396329640376980023,"Great 5-bedr, 4-bath Group Flat close Port-Ramblas",el Poble Sec,Entire home/apt,10,5.0,2443.0,416.0,-1.77
+9488554,"""Acomodis"" 2 Nice Flats by Sagrada Familia-Gaudi",la Sagrada Família,Entire home/apt,10,4.0,2702.5,463.8,-1.762
+1628348475550470175,Royal Suite Bonaventura,la Vila de Gràcia,Private room,4,2.0,1323.64,232.4,-1.74
+42936177,"Flateli. Pelayo, Apartamento familiar h5",la Dreta de l'Eixample,Entire home/apt,15,6.0,209.0,1185.8,1.736
+51342550,Encantador apartamento en zona alta de Barcelona.,Pedralbes,Entire home/apt,8,1.0,1754.29,313.4,-1.722
+1405062163700981309,"web Acomodis, Apartamento familiar",la Dreta de l'Eixample,Entire home/apt,16,12.0,7293.0,1306.1,-1.72
+1497187630706463563,Cozy 10-Bedroom Group Flat near Plaza España 25ppl,la Nova Esquerra de l'Eixample,Entire home/apt,16,10.0,4679.0,849.0,-1.707
+1369476163883480858,Nice 12-BR GroupFlat for max. 30ppl - Plaza España,la Nova Esquerra de l'Eixample,Entire home/apt,16,12.0,5293.0,993.1,-1.673
+29115483,"Yurbban Suite, Breakfast Included","Sant Pere, Santa Caterina i la Ribera",Hotel room,2,1.0,800.0,151.0,-1.667
