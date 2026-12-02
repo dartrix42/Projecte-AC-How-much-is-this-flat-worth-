@@ -20,15 +20,19 @@ git clone https://github.com/dartrix42/Projecte-AC-How-much-is-this-flat-worth-.
 cd Projecte-AC-How-much-is-this-flat-worth-
 conda env create -f environment.yml
 conda activate ml-airbnb
-python src/baseline.py          # setmana 1: genera results/ i figures/
+python src/baseline.py                                          # setmana 1 (2026)
+python src/baseline.py --data data/2025-11-17/listings.csv.gz    # setmana 1 (2025)
+python src/run_w2.py                                            # setmana 2 (2026, criteri cotització)
+python src/run_w2.py --criteri minimum_nights                   # setmana 2 (2026, criteri comú)
+python src/run_w2.py --snapshot 2025                            # setmana 2 (2025)
 ```
+Cal executar-ho des de l'arrel del repo: les rutes a `data/`, `results/` i `figures/` són relatives.
 
 ## Estructura del repositori
 ```
 data/        snapshots d'Inside Airbnb (una carpeta per data)
-src/         codi (baseline.py: setmana 1)
-notebooks/   exploració per setmanes
-results/     taules i xifres generades pel codi (prefix w1_ = setmana 1)
+src/         codi: baseline.py (setmana 1), data_utils.py (càrrega comuna), run_w2.py (setmana 2)
+results/     taules generades pel codi (prefix w1_/w2_ = setmana; sufix _<any>_<criteri> = snapshot i criteri de mercat)
 figures/     gràfics usats al decision log
 ```
 
@@ -127,7 +131,60 @@ Al split definitiu (seed 42, `results/w1_metrics_final.csv`), el Ridge log + bar
 3. Millora la predicció si substituïm el barri categòric per la ubicació exacta (kNN geogràfic)?
 4. Quin model (Random Forest / boosting vs Ridge) captura millor les interaccions entre capacitat, tipus d'allotjament i ubicació?
 
-## Setmana 2 · Setmana 3 · Setmana 4
+## Setmana 2: comparació de models amb validació creuada agrupada
+
+Codi: `src/run_w2.py` (funcions comunes a `src/data_utils.py`). Execució de referència: `python src/run_w2.py` (snapshot 2026, mercat turístic segons la cotització, 7.999 anuncis, 2.072 hosts).
+
+### Decisió 1: quin model fem servir i com el validem
+* **Problema:** a la W1 vam veure que el resultat del split agrupat canviava molt segons la partició (RMSE_log 0,419 ± 0,077), i només havíem provat un model lineal amb el barri com a categoria. Volíem saber (1) si una validació més estable confirma el baseline i (2) si un model que fa servir la ubicació exacta o que capta interaccions entre variables prediu millor.
+* **Proposta:** comparar 5 models amb **validació creuada agrupada per host** (`GroupKFold`, 5 folds). Cada anunci és a validació exactament una vegada i cap host apareix alhora a train i a validació. Així tenim 5 mesures per model en comptes d'una, i podem veure si un resultat és estable o depèn de la partició.
+  * `mediana_global`: referència mínima.
+  * `ridge_barri`: el baseline de la W1.
+  * `knn_geo`: només ubicació (coordenades en km, 20 veïns).
+  * `random_forest` i `hist_gb`: arbres amb les variables estructurals i les coordenades.
+
+  Tot el preprocessament va dins del `Pipeline`, de manera que es calcula només amb el train de cada fold.
+* **Evidència:** `results/w2_model_comparison_2026_cotitzacio.csv`, `results/w2_rmse_per_fold_2026_cotitzacio.csv`
+
+  | Model | RMSE_log (mitjana ± desv.) | MAE € |
+  |---|---|---|
+  | Ridge + barri | 0,411 ± 0,095 | 124 |
+  | Random Forest | 0,415 ± 0,158 | 129 |
+  | HistGradientBoosting | 0,417 ± 0,161 | 130 |
+  | Mediana global | 0,590 ± 0,243 | 160 |
+  | kNN geogràfic | 0,640 ± 0,221 | 179 |
+
+  RMSE_log per fold:
+
+  | Fold | Ridge | Random Forest | Hist GB | Host més gran del fold |
+  |---|---|---|---|---|
+  | 0 | **0,578** | 0,697 | 0,703 | 480 anuncis |
+  | 1 | 0,397 | **0,368** | 0,373 | 285 |
+  | 2 | 0,347 | 0,341 | **0,337** | 247 |
+  | 3 | 0,378 | 0,337 | **0,335** | 142 |
+  | 4 | 0,357 | **0,331** | 0,337 | 110 |
+
+  ![Comparació de models](figures/w2_model_comparison_2026_cotitzacio.png)
+
+  * Filtre d'outliers (preu > p99 calculat només amb el train de cada fold): Ridge 0,411 → 0,415; Random Forest 0,415 → 0,427.
+  * Robustesa: amb el criteri `minimum_nights` al 2026 (6.527 anuncis), el Random Forest guanya (0,416 contra 0,426 del Ridge). Al 2025 també (0,484 contra 0,494).
+* **Anàlisi:**
+  * **La mitjana amaga el resultat real.** Els models d'arbres guanyen el Ridge en 4 dels 5 folds. Perden de molt en un sol fold, el 0, i aquesta única derrota basta per baixar-los per sota del Ridge en la mitjana.
+  * **El fold 0 conté "Acomodis Apartments"**, un sol host amb 480 anuncis (el 6 % del mercat). La mediana dels seus preus és de 955 €, i el 49 % dels seus anuncis passen de 1.000 € (a la resta del mercat, el 0,7 %). Com que el split és per host, quan Acomodis és a validació no hi ha cap pis semblant a train.
+  * **Per què els arbres hi fallen:** una fulla d'un arbre retorna la mitjana dels preus de train que hi han caigut, així que un arbre no pot predir per sobre del preu més alt que ha vist. No extrapola. El Ridge sí que pot, perquè la seva predicció és una combinació lineal que continua creixent. Tot i això, també s'equivoca molt (0,578).
+  * **Per què els arbres guanyen als altres folds:** quan els pisos de validació s'assemblen als de train, els arbres capten interaccions (per exemple, "molta capacitat i a prop del centre") que el Ridge no pot representar, perquè suma els efectes per separat.
+  * **El kNN geogràfic és pitjor que la mediana global:** la ubicació sola no explica el preu si no saps la mida del pis. En canvi, les coordenades sí que són útils com a variables dins dels arbres.
+  * **Filtrar outliers no ajuda:** el problema no són uns quants preus solts, sinó un host sencer amb un tipus de pis diferent. Si en traiem els preus més alts del train, encara hi ha menys pisos cars per aprendre.
+  * El guanyador també depèn del criteri de mercat: amb `minimum_nights` desapareixen anuncis i canvia la composició dels folds. La decisió de mercat afecta la comparació de models.
+* **Decisió:** el **Random Forest** passa a ser el model principal. Guanya en 4 dels 5 folds i en les altres dues configuracions (2026 amb `minimum_nights` i 2025). El Ridge es manté com a baseline. Deixem escrita la seva limitació: no pot predir pisos més cars que els de train. No filtrem outliers. A partir d'ara, la validació és sempre `GroupKFold` de 5 folds, i reportem els resultats fold a fold, no només la mitjana. A la W3 investigarem el cas d'Acomodis: si cal tractar-lo com un altre mercat, o si una variable que el model pugui fer servir (p. ex. el nombre d'habitacions o d'anuncis de l'host) li permet distingir aquests pisos.
+* **Owner:** [nom]
+
+## Preguntes per a la setmana 3
+1. Acomodis i els *group flats* són part del mercat que volem modelar, o els hauríem d'excloure (i dir-ho) com a mercat diferent?
+2. Ajustar els hiperparàmetres del Random Forest (amb una validació interna, sense tocar els folds d'avaluació) en millora el resultat?
+3. Quins barris queden naturalment agrupats segons el tipus d'oferta? (clustering, obligatori al projecte)
+
+## Setmana 3 · Setmana 4
 (pendents)
 
 ## Resultats i valoració crítica
