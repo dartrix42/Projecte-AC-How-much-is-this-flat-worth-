@@ -1,0 +1,8 @@
+model,outliers_filtrats,RMSE_log,MAE_eur,MedAE_eur,RMSE_log_std,MAE_eur_std
+ridge_barri,False,0.411,124.472,54.779,0.095,105.078
+random_forest,False,0.415,129.05,52.102,0.158,128.515
+ridge_barri,True,0.415,127.074,54.408,0.111,113.286
+hist_gb,False,0.417,130.058,53.81,0.161,128.859
+random_forest,True,0.427,131.804,51.715,0.188,135.257
+mediana_global,False,0.59,160.321,72.357,0.243,150.504
+knn_geo,False,0.64,178.829,81.553,0.221,140.778

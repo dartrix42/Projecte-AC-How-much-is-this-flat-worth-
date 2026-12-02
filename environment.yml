@@ -2,9 +2,10 @@ name: ml-airbnb
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
-  - numpy
-  - pandas
-  - scikit-learn
-  - matplotlib
+  - python=3.11.18
+  - numpy=2.4.6
+  - pandas=3.1.2
+  - scikit-learn=1.9.1
+  - joblib=1.6.0
+  - matplotlib=3.11.2
   - jupyterlab

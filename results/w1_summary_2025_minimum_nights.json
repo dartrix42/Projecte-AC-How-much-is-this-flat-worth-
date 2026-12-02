@@ -1,0 +1,61 @@
+{
+  "filas_total": 17934,
+  "columnas_total": 79,
+  "columnas_tras_limpieza": 57,
+  "pct_sin_precio": 20.6,
+  "criterio_mercado": "minimum_nights",
+  "pct_temporada": 41.8,
+  "segmentos": {
+    "turistico": 7851,
+    "temporada": 5950,
+    "ambiguo": 430
+  },
+  "precio_mediana_eur": 141.0,
+  "precio_p99_eur": 1223.0,
+  "precio_max_eur": 9715.0,
+  "filas_modelo": 7851,
+  "anuncios_casi_identicos": 740,
+  "hosts_distintos": 2111,
+  "split_rmse_log_aleatorio": 0.481,
+  "split_rmse_log_agrupado": 0.469,
+  "pct_test_con_host_en_train_aleatorio": 82.4,
+  "train": 6331,
+  "test": 1520,
+  "metricas_final": {
+    "mediana_global": {
+      "RMSE_log": 0.593,
+      "MAE_log": 0.441,
+      "R2_log": -0.007,
+      "MAE_eur": 69.112,
+      "MedAE_eur": 43.0
+    },
+    "mediana_barrio_tipo": {
+      "RMSE_log": 0.511,
+      "MAE_log": 0.381,
+      "R2_log": 0.252,
+      "MAE_eur": 62.559,
+      "MedAE_eur": 37.0
+    },
+    "ridge_log_barrio": {
+      "RMSE_log": 0.449,
+      "MAE_log": 0.341,
+      "R2_log": 0.422,
+      "MAE_eur": 57.643,
+      "MedAE_eur": 34.469
+    },
+    "ridge_log_distrito": {
+      "RMSE_log": 0.443,
+      "MAE_log": 0.34,
+      "R2_log": 0.438,
+      "MAE_eur": 57.415,
+      "MedAE_eur": 34.417
+    },
+    "ridge_precio_barrio": {
+      "RMSE_log": 0.846,
+      "MAE_log": 0.564,
+      "R2_log": -1.048,
+      "MAE_eur": 89.61,
+      "MedAE_eur": 56.796
+    }
+  }
+}
