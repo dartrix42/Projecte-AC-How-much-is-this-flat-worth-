@@ -177,7 +177,7 @@ Codi: `src/run_w2.py` (funcions comunes a `src/data_utils.py`). Execució de ref
   * **Filtrar outliers no ajuda:** el problema no són uns quants preus solts, sinó un host sencer amb un tipus de pis diferent. Si en traiem els preus més alts del train, encara hi ha menys pisos cars per aprendre.
   * El guanyador també depèn del criteri de mercat: amb `minimum_nights` desapareixen anuncis i canvia la composició dels folds. La decisió de mercat afecta la comparació de models.
 * **Decisió:** el **Random Forest** passa a ser el model principal. Guanya en 4 dels 5 folds i en les altres dues configuracions (2026 amb `minimum_nights` i 2025). El Ridge es manté com a baseline. Deixem escrita la seva limitació: no pot predir pisos més cars que els de train. No filtrem outliers. A partir d'ara, la validació és sempre `GroupKFold` de 5 folds, i reportem els resultats fold a fold, no només la mitjana. A la W3 investigarem el cas d'Acomodis: si cal tractar-lo com un altre mercat, o si una variable que el model pugui fer servir (p. ex. el nombre d'habitacions o d'anuncis de l'host) li permet distingir aquests pisos.
-* **Owner:** [nom]
+* **Owner:** Grup
 
 ## Preguntes per a la setmana 3
 1. Acomodis i els *group flats* són part del mercat que volem modelar, o els hauríem d'excloure (i dir-ho) com a mercat diferent?
