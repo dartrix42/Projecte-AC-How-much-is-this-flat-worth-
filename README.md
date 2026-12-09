@@ -25,13 +25,18 @@ python src/baseline.py --data data/2025-11-17/listings.csv.gz    # setmana 1 (20
 python src/run_w2.py                                            # setmana 2 (2026, criteri cotització)
 python src/run_w2.py --criteri minimum_nights                   # setmana 2 (2026, criteri comú)
 python src/run_w2.py --snapshot 2025                            # setmana 2 (2025)
+python src/run_w3.py --pas ablacio                              # setmana 3: variables noves (amenities, banys relatius)
+python src/run_w3.py --pas pesos                                # setmana 3: pes de cada amenity / bloc i efecte per zona
+python src/run_w3.py --pas mercat                               # setmana 3: Acomodis i group flats
+python src/run_w3.py --pas tuning --model random_forest        # setmana 3: hiperparàmetres (CV niuada; --folds 0,1,... per partir-ho)
+python src/run_w3.py --pas clustering                           # setmana 3: clustering de barris (--k 4 per a l'exploració)
 ```
 Cal executar-ho des de l'arrel del repo: les rutes a `data/`, `results/` i `figures/` són relatives.
 
 ## Estructura del repositori
 ```
 data/        snapshots d'Inside Airbnb (una carpeta per data)
-src/         codi: baseline.py (setmana 1), data_utils.py (càrrega comuna), run_w2.py (setmana 2)
+src/         codi: baseline.py (setmana 1), data_utils.py (càrrega i variables comunes), run_w2.py (setmana 2), run_w3.py (setmana 3)
 results/     taules generades pel codi (prefix w1_/w2_ = setmana; sufix _<any>_<criteri> = snapshot i criteri de mercat)
 figures/     gràfics usats al decision log
 ```
@@ -184,8 +189,123 @@ Codi: `src/run_w2.py` (funcions comunes a `src/data_utils.py`). Execució de ref
 2. Ajustar els hiperparàmetres del Random Forest (amb una validació interna, sense tocar els folds d'avaluació) en millora el resultat?
 3. Quins barris queden naturalment agrupats segons el tipus d'oferta? (clustering, obligatori al projecte)
 
-## Setmana 3 · Setmana 4
-(pendents)
+## Setmana 3: processament corregit, Acomodis, hiperparàmetres i clustering
+
+Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapshot 2026, mercat turístic segons la cotització (7.999 anuncis, 2.072 hosts), `GroupKFold` de 5 folds per host com a la W2. El Random Forest fa servir 200 arbres a tots els passos de la W3, per tenir comparacions coherents entre si.
+
+### Decisió 2.1: pes de les amenities, banys i ubicació (correcció del professor)
+* **Problema:** fins a la W2 les amenities entraven com a `n_amenities`, un recompte on una piscina val igual que un assecador de cabell. Els banys entraven en brut (2 banys per a 2 persones i per a 10 és el mateix) i el Ridge no feia servir la ubicació exacta. El professor ens va demanar corregir el pes de cada element segons el context (no és el mateix un pis cèntric que un amb piscina).
+* **Proposta:** no fixar els pesos a mà, sinó donar al model les variables específiques i deixar que n'aprengui el pes:
+  1. 18 variables 0/1 d'amenities (`am_*`), construïdes amb regex que agrupen les variants del text (el CSV té ~1.500 noms diferents d'amenities): piscina, jacuzzi/sauna, gimnàs, vistes al mar, balcó, aparcament, aire condicionat, calefacció, ascensor, rentadora, assecadora, rentaplats, TV, cuina, serveis tipus hotel, entrada privada, self check-in, espai de treball.
+  2. Banys, habitacions i llits en relatiu a la capacitat (`banys_per_persona`, `hab_per_persona`, `persones_per_llit`), `banys_privats` (un bany compartit no compta com a privat) i `log_dist_centre`.
+  3. Interaccions amenity × centralitat per al Ridge (els arbres les fan sols).
+* **Evidència:** `results/w3_ablacio.csv`, `results/w3_ablacio_folds.csv`, `results/w3_pesos_*.csv`, `results/w3_efecte_parcial_zona.csv`
+
+  RMSE_log (mitjana de 5 folds). A = variables de la W2 amb coordenades, B = A + relatives, C = B + amenities:
+
+  | Model | A | B | C |
+  |---|---|---|---|
+  | Ridge + barri | 0,410 | 0,395 | **0,391** |
+  | Random Forest | 0,415 | 0,414 | **0,400** |
+  | HistGradientBoosting | 0,417 | 0,417 | **0,399** |
+
+  Amb C, el Random Forest torna a guanyar el Ridge en 4 dels 5 folds (0,679 / 0,351 / 0,326 / 0,324 / 0,321 contra 0,540 / 0,387 / 0,337 / 0,349 / 0,341); el fold 0 (Acomodis) segueix sent el pitjor per als arbres.
+
+  Pes per bloc de variables (quant empitjora l'RMSE_log si es barreja el bloc a validació, HistGB, `w3_pesos_blocs.csv`):
+
+  | Bloc | Increment RMSE_log |
+  |---|---|
+  | Mida i distribució (capacitat, habitacions, banys, tipus) | 0,252 |
+  | Amenities (18 variables) | 0,031 |
+  | Ubicació (coordenades, distància, barri) | 0,022 |
+  | Recompte `n_amenities` | 0,001 |
+  | Host | ≈ 0 |
+
+  Efecte parcial d'una amenity (el mateix model, canviant només aquesta de 0 a 1), % sobre el preu predit, segons la distància al centre:
+
+  | Amenity | < 1 km | 1–2 km | 2–3,5 km | > 3,5 km |
+  |---|---|---|---|---|
+  | Piscina | +21,9 % | +18,0 % | +16,3 % | +15,8 % |
+  | Ascensor | +2,4 % | +0,8 % | +0,2 % | +0,2 % |
+  | Aparcament | −4,8 % | −2,6 % | +0,1 % | +2,0 % |
+  | Balcó | +0,9 % | +0,6 % | +0,3 % | +0,5 % |
+  | Aire condicionat | +1,9 % | +1,6 % | +0,6 % | +2,9 % |
+
+  ![Pesos](figures/w3_pesos.png)
+* **Anàlisi:**
+  * El recompte d'amenities no aporta res (0,001): el que importa és *quines* amenities hi ha. Substituir-lo per variables específiques millora els arbres en 0,015–0,018 i el Ridge ho fa sobretot gràcies als banys i la ubicació relatius (0,410 → 0,395).
+  * La mida pesa molt més que qualsevol amenity (0,252 contra 0,031). Els banys són dins d'aquest bloc: `bany_compartit` i `n_banys` són dues de les variables amb més pes.
+  * La piscina és l'amenity amb més efecte (+16 a +22 %) i val més al centre que a la perifèria, que és el que apuntava el professor. Amb pocs anuncis amb piscina per zona (61–145), les xifres són orientatives.
+  * **Cal anar amb compte amb la interpretació causal.** `am_tv` i `am_cuina` tenen pes perquè separen pisos complets de pisos tipus hotel/habitació, no perquè una TV encareixi el pis. L'aparcament passa de negatiu al centre a positiu a la perifèria: reflecteix el tipus d'allotjament de cada zona més que el valor de l'aparcament.
+  * Les interaccions amenity × centralitat al Ridge no aporten res clar (0,391 → 0,389) i s'han provat també amb la capacitat (empitjoren). No s'incorporen al model final.
+  * Experiment (no adoptat): afegir les valoracions (`review_scores_*`) baixa l'HistGB a 0,379 i el fold 0 de 0,677 a 0,602. No les afegim perquè un pis nou no en té (el 10 % dels anuncis tampoc) i la pregunta és quant val un pis, no quant val un pis amb reputació. Ho deixem com a decisió per al grup.
+* **Decisió:** el conjunt de variables passa a ser el **C** (`FINAL` a `run_w3.py`). Els pesos els aprèn el model; no n'assignem cap a mà. El Random Forest segueix com a model principal i el Ridge com a baseline.
+* **Owner:** Grup
+
+### Decisió 2.2: Acomodis i els group flats (pregunta 1)
+* **Problema:** Acomodis (un sol host, 480 anuncis, 6 % del mercat) fa que el fold 0 tingui un RMSE_log de 0,68 contra ~0,32 als altres.
+* **Proposta:** mirar si és un altre mercat (excloure'l) comparant l'error sobre les mateixes files de validació entrenant amb tot, sense Acomodis, o sense els pisos amb `accommodates` = 16.
+* **Evidència:** `results/w3_acomodis_descripcio.csv`, `results/w3_mercat.csv`
+
+  | | Acomodis | Resta |
+  |---|---|---|
+  | Anuncis | 480 | 7.519 |
+  | Preu (mediana) | 955 € | 245 € |
+  | % amb preu > 1.000 € | 49 % | 0,7 % |
+  | % amb `accommodates` = 16 | 27,9 % | 0,2 % |
+
+  Dels 147 anuncis amb `accommodates` = 16, 134 són d'Acomodis.
+
+  | Escenari d'entrenament (HistGB) | RMSE_log resta | RMSE_log Acomodis (fold 0) |
+  |---|---|---|
+  | Amb tot | 0,336 | 1,105 |
+  | Sense Acomodis | 0,338 | 1,105 |
+  | Sense `accommodates` = 16 | 0,336 | 1,119 |
+
+  Amb el Random Forest el resultat és el mateix (0,337 / 0,337 / 0,337; Acomodis 1,108 / 1,108 / 1,180).
+* **Anàlisi:**
+  * Quan Acomodis és a validació, el model no l'ha vist mai i en prediu només un ~39 % del preu real (biaix −0,95 en log). Tot l'error del fold 0 ve d'aquests anuncis: la resta del fold té un RMSE_log de 0,36.
+  * Treure Acomodis de l'entrenament no canvia res per a la resta del mercat (0,336 contra 0,338), així que mantenir-lo no perjudica els altres pisos.
+  * Excloure els pisos amb `accommodates` = 16 empitjora el Random Forest, perquè són informació útil sobre pisos grans i cars.
+  * No és un problema que es pugui arreglar amb més variables: ja tenim habitacions, banys i mida del host, i el model no pot extrapolar a pisos de 5,7 habitacions de mitjana quan només n'ha vist uns pocs d'altres hosts.
+* **Decisió:** Acomodis i els group flats són part del mercat turístic i **es mantenen** a entrenament i avaluació. Reportem sempre l'RMSE_log global i el de la resta (sense Acomodis), i deixem escrita la limitació: el model infrapredeix pisos grans d'un host que no ha vist.
+* **Owner:** Grup
+
+### Decisió 2.3: ajust d'hiperparàmetres (pregunta 2)
+* **Problema:** els hiperparàmetres del Random Forest eren els per defecte. Ajustar-los podria millorar-lo.
+* **Proposta:** validació niuada: el fold exterior (el de la W2) només avalua; la cerca (`RandomizedSearchCV`, 6 combinacions, `GroupKFold` de 3 per host) només veu el train de cada fold exterior. S'ha fet també per a l'HistGB.
+* **Evidència:** `results/w3_tuning_random_forest.csv`, `results/w3_tuning_hist_gb.csv`
+
+  | Model | Per defecte | Ajustat | Millora | Folds on millora |
+  |---|---|---|---|---|
+  | Random Forest | 0,400 | 0,398 | +0,003 | 4 de 5 |
+  | HistGB | 0,399 | 0,403 | −0,004 | 1 de 5 |
+* **Anàlisi:** la millora del Random Forest és de 0,003 i al fold 3 empitjora; els paràmetres triats canvien d'un fold a un altre. L'HistGB ajustat és pitjor. El que limita el model són les dades (Acomodis i les variables disponibles), no els hiperparàmetres.
+* **Decisió:** no ajustem hiperparàmetres; es mantenen els per defecte de la W2.
+* **Owner:** Grup
+
+### Decisió 2.4: clustering de barris segons el tipus d'oferta (pregunta 3)
+* **Problema:** volem saber quins barris s'agrupen naturalment segons el tipus d'oferta.
+* **Proposta:** perfil per barri amb només variables de l'oferta (% de pisos sencers, capacitat i habitacions mitjanes, banys per persona, % d'hosts professionals, % de serveis tipus hotel, % de balcó, aire i ascensor, distància al centre); **sense el preu**, que es mira després. Només els 31 barris amb 30 o més anuncis (7.655 anuncis; els altres 31 barris sumen 344). K-means, k triat amb silhouette, comprovat amb clustering jeràrquic Ward.
+* **Evidència:** `results/w3_clusters_perfil.csv`, `results/w3_clusters_barris.csv`, `results/w3_clusters_com_a_variable.csv`
+  * Silhouette: k=2 → 0,416; k=3 a 7 → 0,16–0,18. Amb k=2, K-means i Ward coincideixen del tot (ARI = 1,00). Amb k=4, l'acord baixa a 0,42.
+  * Clúster 0 (5 barris, 1.338 anuncis): el Barri Gòtic, el Raval, Sant Pere/Santa Caterina/la Ribera, la Barceloneta i les Tres Torres. 62 % de pisos sencers, 2,5 places i 1 habitació de mediana, 72 % d'hosts professionals, a 1,6 km del centre.
+  * Clúster 1 (26 barris, 6.317 anuncis): la resta (Eixample, Gràcia, Sants, Poblenou...). 86 % de pisos sencers, 4,1 places i 2 habitacions de mediana, 64 % d'hosts professionals.
+  * Preu mitjà dels barris: 233 € al clúster 0 i 245 € a l'1.
+  * Com a variable (recalculat dins de cada fold): HistGB 0,398 amb clúster contra 0,399 sense.
+
+  ![Mapa de clústers](figures/w3_clusters_mapa.png)
+* **Anàlisi:** hi ha una estructura clara: el centre històric (pisos més petits i molta oferta d'hosts professionals) contra la resta. Dins de la resta no hi ha subgrups estables (silhouette baix, k=4 inestable, un clúster amb un sol barri de 30 anuncis). Els dos grups tenen preus quasi iguals, així que l'agrupació descriu el tipus d'oferta, no el preu. No ajuda a predir: el model ja té ubicació i mida.
+* **Decisió:** es presenta la divisió en 2 grups com a resultat descriptiu. No es fa servir com a variable del model.
+* **Owner:** Grup
+
+## Preguntes per a la setmana 4
+1. Afegim les valoracions (`review_scores_*`) com a experiment? Milloren molt l'HistGB, però no existeixen per a pisos nous.
+2. Com generalitza el model C al snapshot 2025, amb un criteri de mercat comú (`minimum_nights`)?
+3. Es pot predir millor el preu de pisos grans d'hosts que el model no ha vist (el cas d'Acomodis)?
+
+## Setmana 4
+(pendent)
 
 ## Resultats i valoració crítica
 (pendent)

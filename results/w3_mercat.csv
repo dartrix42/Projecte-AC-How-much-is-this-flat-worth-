@@ -1,0 +1,7 @@
+model,escenari,RMSE_resta,RMSE_tot,RMSE_acomodis (fold 0),biaix_acomodis (fold 0)
+hist_gb,entrenar amb tot (W2),0.336,0.399,1.105,-0.953
+hist_gb,sense Acomodis a train,0.337,0.4,1.105,-0.953
+hist_gb,sense accommodates=16 a train,0.336,0.401,1.119,-0.967
+random_forest,entrenar amb tot (W2),0.337,0.4,1.108,-0.96
+random_forest,sense Acomodis a train,0.337,0.4,1.108,-0.96
+random_forest,sense accommodates=16 a train,0.337,0.407,1.18,-1.012

@@ -1,0 +1,12 @@
+{
+  "fold": 2,
+  "RMSE_per_defecte": 0.32649546740257757,
+  "RMSE_ajustat": 0.3207176855920837,
+  "RMSE_cerca_interna": 0.42638286775182216,
+  "parametres": {
+    "min_samples_leaf": 1,
+    "max_samples": 0.7,
+    "max_features": 0.5,
+    "max_depth": 10
+  }
+}

@@ -1,0 +1,9 @@
+,Acomodis,Resta
+preu,955.0,244.5
+accommodates,8.0,4.0
+bedrooms,4.0,2.0
+n_banys,2.0,1.0
+dist_centre_km,1.1,1.6
+anuncis,480.0,7519.0
+% preu > 1000 €,49.0,0.7
+% accommodates = 16,27.9,0.2

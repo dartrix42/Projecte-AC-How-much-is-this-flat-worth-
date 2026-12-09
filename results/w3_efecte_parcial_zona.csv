@@ -1,0 +1,21 @@
+amenity,zona,efecte_pct,anuncis_amb_amenity,anuncis_zona
+am_piscina,<1 km,21.9,145,2191
+am_piscina,1-2 km,18.0,79,3227
+am_piscina,"2-3,5 km",16.3,118,2067
+am_piscina,">3,5 km",15.8,61,514
+am_balco,<1 km,0.9,841,2191
+am_balco,1-2 km,0.6,1408,3227
+am_balco,"2-3,5 km",0.3,910,2067
+am_balco,">3,5 km",0.5,212,514
+am_parking,<1 km,-4.8,192,2191
+am_parking,1-2 km,-2.6,279,3227
+am_parking,"2-3,5 km",0.1,312,2067
+am_parking,">3,5 km",2.0,119,514
+am_aire_acond,<1 km,1.9,1819,2191
+am_aire_acond,1-2 km,1.6,2645,3227
+am_aire_acond,"2-3,5 km",0.6,1625,2067
+am_aire_acond,">3,5 km",2.9,403,514
+am_ascensor,<1 km,2.4,1450,2191
+am_ascensor,1-2 km,0.8,2126,3227
+am_ascensor,"2-3,5 km",0.2,1300,2067
+am_ascensor,">3,5 km",0.2,296,514
