@@ -10,6 +10,8 @@ Novetat W3 (correcció del professor sobre el pes de les amenities):
   * Els banys i les habitacions es donen també en relatiu a la capacitat (2 banys per a 2 o per a 10 persones).
   * La centralitat és una variable explícita (`log_dist_centre`) i es pot creuar amb les amenities
     (`afegir_interaccions`): una piscina no val igual al centre que a la perifèria.
+  * Valoracions dels hostes (decisió 2.1): `review_scores_*` més `sense_valoracions`, que marca els pisos sense
+    cap ressenya (pisos nous). Els NaN s'omplen dins del Pipeline de cada model, no aquí.
 """
 import json
 import re
@@ -103,6 +105,19 @@ def afegir_relatives(df):
     return df
 
 
+# Valoracions dels hostes (decisió 2.1). Un pis sense cap ressenya no té valoració (NaN): no l'omplim aquí,
+# sinó dins del Pipeline de cada model (amb el train de cada fold). 'sense_valoracions' fa explícit que el pis
+# no té historial, perquè tots els models (també el Ridge) puguin aprendre'n l'efecte.
+VAL_COLS = ["review_scores_rating", "review_scores_location", "review_scores_cleanliness", "sense_valoracions"]
+
+
+def afegir_valoracions(df):
+    """sense_valoracions = 1 si l'anunci no té cap valoració (anunci nou o que no s'ha llogat mai)."""
+    df = df.copy()
+    df["sense_valoracions"] = df["review_scores_rating"].isna().astype(float)
+    return df
+
+
 # Termes producte per al model lineal (els arbres ja fan aquestes interaccions sols).
 # Només amb la centralitat: a la W3 les interaccions amb la capacitat empitjoraven el Ridge i s'han descartat.
 INTERACCIONS_CENTRE = ["am_piscina", "am_balco", "am_aire_acond", "am_ascensor", "am_parking", "idx_luxe"]
@@ -126,7 +141,7 @@ def carregar_snapshot(path, any_snapshot):
     # Preu: '$1,274.00' -> 1274.0. El que no es pugui convertir queda NaN.
     df["preu"] = pd.to_numeric(df["price"].astype(str).str.replace(r"[$,]", "", regex=True), errors="coerce")
 
-    # Noches de la cotització: només existeixen al 2026 (al 2025 quedarà NaN)
+    # Nits de la cotització: només existeixen al 2026 (al 2025 quedarà NaN)
     if "price_quote_checkin_date" in df.columns:
         entrada = pd.to_datetime(df["price_quote_checkin_date"], errors="coerce")
         sortida = pd.to_datetime(df["price_quote_checkout_date"], errors="coerce")
@@ -148,6 +163,7 @@ def carregar_snapshot(path, any_snapshot):
     df = afegir_amenities(df)
     df = afegir_relatives(df)
     df = afegir_interaccions(df)
+    df = afegir_valoracions(df)
     return df
 
 
