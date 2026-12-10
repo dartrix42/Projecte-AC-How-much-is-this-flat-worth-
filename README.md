@@ -31,6 +31,7 @@ python src/run_w3.py --pas mercat                               # setmana 3: Aco
 python src/run_w3.py --pas hibrid                               # setmana 3: mitjana Ridge + arbres
 python src/run_w3.py --pas tuning --model random_forest        # setmana 3: hiperparàmetres (CV niuada; --folds 0,1,... per partir-ho)
 python src/run_w3.py --pas clustering                           # setmana 3: clustering de barris (--k 4 per a l'exploració)
+python src/run_w3.py --pas tot --snapshot 2025                  # setmana 3: tots els passos amb el snapshot 2025
 ```
 Cal executar-ho des de l'arrel del repo: les rutes a `data/`, `results/` i `figures/` són relatives.
 
@@ -56,7 +57,7 @@ Totes les xifres de la setmana 1 surten de `python src/baseline.py` (resum a `re
   * El 2026 té 11 columnes que el 2025 no té, entre elles totes les `price_quote_*` (data d'entrada i sortida, preu total). Al 2025, `price` és el preu anunciat.
 * **Anàlisi:** qualsevol diferència de rendiment entre anys barrejarà dos efectes: el canvi de mercat i el canvi de definició del preu. No la podrem atribuir només al pas del temps. A més, la segmentació del mercat al 2026 fa servir la durada de la cotització (Decisió 0.2), que al 2025 no existeix: abans de la setmana 4 caldrà un criteri comú als dos anys (p. ex. `minimum_nights`).
 * **Decisió:** el 2026 és l'únic snapshot d'entrenament i avaluació a les setmanes 1–3. El 2025 queda reservat: no s'usa ni per entrenar ni per prendre decisions fins a la setmana 4.
-* **Owner:** Grup
+* **Owner:** Joel León
 
 ### Decisió 0.2: abast del mercat, target i preus ausents
 * **Problema:** al 2026 el preu depèn de la durada de l'estada cotitzada: la mediana és de 225–272 € per nit fins a 7 nits, cau a ~80 € a partir de 8 nits i queda en 52–92 € per a estades de 31 nits o més. El 35 % dels anuncis amb preu tenen una cotització de 31 nits o més: un sol model barrejaria dos mercats (turístic i de temporada) amb preus per nit molt diferents. A més, el 17,2 % dels anuncis no tenen preu i la distribució té una cua molt llarga (mediana 252 €, màxim 7.679 €).
@@ -67,7 +68,7 @@ Totes les xifres de la setmana 1 surten de `python src/baseline.py` (resum a `re
   4. **Extrems:** no es toquen a la setmana 1.
 * **Evidència:**
 
-  | Noches cotitzades | n | Mediana €/nit |
+  | Nits cotitzades | n | Mediana €/nit |
   |---|---|---|
   | 1 | 3.636 | 272 |
   | 2 | 2.647 | 243 |
@@ -90,7 +91,7 @@ Totes les xifres de la setmana 1 surten de `python src/baseline.py` (resum a `re
   * Els preus ausents no són aleatoris: falten molt més en hosts petits (35,6 % amb 1 anunci contra 10,4 % amb 20 o més) i en habitacions privades (31,3 %). El model representa millor hosts professionals i pisos sencers; és una limitació de les dades que no podem corregir.
   * Els preus més alts són *group flats* de 27 a 54 places on `accommodates` val 16 (el màxim que permet Airbnb): el model no pot veure la seva mida real. Alguns semblen errors (p. ex. un pis de 2 habitacions per a 4 persones a 6.129 €).
 * **Decisió:** l'abast és el mercat turístic amb preu: 7.999 anuncis (el 63 % dels que tenen preu). Target: log(preu). Els extrems es mantenen a la setmana 1; el seu tractament (aplicat només a train) és una pregunta de la setmana 2. Limitació: biaix cap a hosts professionals.
-* **Owner:** Grup
+* **Owner:** Joel León
 
 ### Decisió 0.3: split aleatori o agrupat per host
 * **Problema:** molts hosts gestionen molts anuncis gairebé iguals (2.072 hosts per a 7.999 anuncis i 626 anuncis gairebé idèntics). Amb un split aleatori, anuncis del mateix host cauen alhora a train i a test: el model pot "reconèixer" l'host en comptes d'aprendre a estimar pisos nous, i la mètrica surt massa optimista.
@@ -108,7 +109,7 @@ Totes les xifres de la setmana 1 surten de `python src/baseline.py` (resum a `re
   * Tanmateix, la diferència (0,038) és més petita que la desviació del split agrupat (±0,077), així que per si sola no demostra la fuga. L'argument principal és el solapament del 84 %: és una fuga per construcció, independentment de quant mogui la mètrica en aquest model.
   * La desviació tan gran del split agrupat (MAE ±92 €) indica que el resultat depèn molt de quins hosts cauen a test, probablement uns quants hosts grans amb pisos cars. Una sola partició no és fiable: la del split definitiu (seed 42, RMSE_log 0,373) és més favorable que la mitjana.
 * **Decisió:** split agrupat per `host_id`. Reportem la mitjana ± desviació de les 5 repeticions; a la setmana 2 passarem a validació creuada agrupada (`GroupKFold`) per tenir una estimació estable.
-* **Owner:** Grup
+* **Owner:** Joel León
 
 ### Baseline de la setmana 1
 Split agrupat per host. Mitjana de 5 repeticions (`results/w1_split_comparison.csv`):
@@ -183,7 +184,7 @@ Codi: `src/run_w2.py` (funcions comunes a `src/data_utils.py`). Execució de ref
   * **Filtrar outliers no ajuda:** el problema no són uns quants preus solts, sinó un host sencer amb un tipus de pis diferent. Si en traiem els preus més alts del train, encara hi ha menys pisos cars per aprendre.
   * El guanyador també depèn del criteri de mercat: amb `minimum_nights` desapareixen anuncis i canvia la composició dels folds. La decisió de mercat afecta la comparació de models.
 * **Decisió:** el **Random Forest** passa a ser el model principal. Guanya en 4 dels 5 folds i en les altres dues configuracions (2026 amb `minimum_nights` i 2025). El Ridge es manté com a baseline. Deixem escrita la seva limitació: no pot predir pisos més cars que els de train. No filtrem outliers. A partir d'ara, la validació és sempre `GroupKFold` de 5 folds, i reportem els resultats fold a fold, no només la mitjana. A la W3 investigarem el cas d'Acomodis: si cal tractar-lo com un altre mercat, o si una variable que el model pugui fer servir (p. ex. el nombre d'habitacions o d'anuncis de l'host) li permet distingir aquests pisos.
-* **Owner:** Grup
+* **Owner:** Joel León
 
 ## Preguntes per a la setmana 3
 1. Acomodis i els *group flats* són part del mercat que volem modelar, o els hauríem d'excloure (i dir-ho) com a mercat diferent?
@@ -192,7 +193,7 @@ Codi: `src/run_w2.py` (funcions comunes a `src/data_utils.py`). Execució de ref
 
 ## Setmana 3: processament corregit, Acomodis, hiperparàmetres i clustering
 
-Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapshot 2026, mercat turístic segons la cotització (7.999 anuncis, 2.072 hosts), `GroupKFold` de 5 folds per host com a la W2. El Random Forest fa servir 200 arbres a tots els passos de la W3, per tenir comparacions coherents entre si.
+Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Les xifres d'aquesta secció són de l'execució de referència: snapshot 2026, mercat turístic segons la cotització (7.999 anuncis, 2.072 hosts), `GroupKFold` de 5 folds per host com a la W2. El codi també funciona amb el snapshot 2025 (`--snapshot 2025`, criteri `minimum_nights`), que desa els resultats amb el sufix `_2025_minimum_nights`. El Random Forest fa servir 300 arbres, com a la W2, perquè els resultats de les dues setmanes siguin comparables.
 
 ### Decisió 2.1: pes de les amenities, banys i ubicació (correcció del professor)
 * **Problema:** fins a la W2 les amenities entraven com a `n_amenities`, un recompte on una piscina val igual que un assecador de cabell. Els banys entraven en brut (2 banys per a 2 persones i per a 10 és el mateix) i el Ridge no feia servir la ubicació exacta. El professor ens va demanar corregir el pes de cada element segons el context (no és el mateix un pis cèntric que un amb piscina).
@@ -210,7 +211,7 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapsho
   | Random Forest | 0,415 | 0,414 | **0,400** |
   | HistGradientBoosting | 0,417 | 0,417 | **0,399** |
 
-  Amb C, el Random Forest torna a guanyar el Ridge en 4 dels 5 folds (0,679 / 0,351 / 0,326 / 0,324 / 0,321 contra 0,540 / 0,387 / 0,337 / 0,349 / 0,341); el fold 0 (Acomodis) segueix sent el pitjor per als arbres.
+  Amb C, el Random Forest torna a guanyar el Ridge en 4 dels 5 folds (0,680 / 0,350 / 0,326 / 0,324 / 0,321 contra 0,540 / 0,387 / 0,337 / 0,349 / 0,341); el fold 0 (Acomodis) segueix sent el pitjor per als arbres.
 
   Pes per bloc de variables (quant empitjora l'RMSE_log si es barreja el bloc a validació, HistGB, `w3_pesos_blocs.csv`):
 
@@ -241,7 +242,7 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapsho
   * Les interaccions amenity × centralitat al Ridge no aporten res clar (0,391 → 0,389) i s'han provat també amb la capacitat (empitjoren). No s'incorporen al model final.
   * Experiment (no adoptat): afegir les valoracions (`review_scores_*`) baixa l'HistGB a 0,379 i el fold 0 de 0,677 a 0,602. No les afegim perquè un pis nou no en té (el 10 % dels anuncis tampoc) i la pregunta és quant val un pis, no quant val un pis amb reputació. Ho deixem com a decisió per al grup.
 * **Decisió:** el conjunt de variables passa a ser el **C** (`FINAL` a `run_w3.py`). Els pesos els aprèn el model; no n'assignem cap a mà. El Random Forest i el Ridge es mantenen com a models; la decisió sobre el model de referència es pren a la 2.2b.
-* **Owner:** Grup
+* **Owner:** David Cabello
 
 ### Decisió 2.2: Acomodis i els group flats (pregunta 1)
 * **Problema:** Acomodis (un sol host, 480 anuncis, 6 % del mercat) fa que el fold 0 tingui un RMSE_log de 0,68 contra ~0,32 als altres.
@@ -263,14 +264,14 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapsho
   | Sense Acomodis | 0,338 | 1,105 |
   | Sense `accommodates` = 16 | 0,336 | 1,119 |
 
-  Amb el Random Forest el resultat és el mateix (0,337 / 0,337 / 0,337; Acomodis 1,108 / 1,108 / 1,180).
+  Amb el Random Forest el resultat és el mateix (0,337 / 0,337 / 0,337; Acomodis 1,108 / 1,108 / 1,169).
 * **Anàlisi:**
   * Quan Acomodis és a validació, el model no l'ha vist mai i en prediu només un ~39 % del preu real (biaix −0,95 en log). Tot l'error del fold 0 ve d'aquests anuncis: la resta del fold té un RMSE_log de 0,36.
   * Treure Acomodis de l'entrenament no canvia res per a la resta del mercat (0,336 contra 0,338), així que mantenir-lo no perjudica els altres pisos.
   * Excloure els pisos amb `accommodates` = 16 empitjora el Random Forest, perquè són informació útil sobre pisos grans i cars.
   * Més variables no ho arreglen: el model ja té habitacions, banys i mida del host, i les noves variables només baixen el fold 0 de 0,703 a 0,677. Els arbres no poden predir per sobre del que han vist, i Acomodis té una mitjana de 5,7 habitacions quan la resta del mercat en té 2.
 * **Decisió:** Acomodis i els group flats són part del mercat turístic i **es mantenen** a entrenament i avaluació. Reportem sempre l'RMSE_log global i el de la resta (sense Acomodis), i deixem escrita la limitació: els arbres infrapredeixen pisos grans d'un host que no ha vist (vegeu 2.2b per a una mitigació).
-* **Owner:** Grup
+* **Owner:** David Cabello
 
 ### Decisió 2.2b: model híbrid Ridge + arbres
 * **Problema:** a la W2 vam veure que els arbres no extrapolen (perden de molt al fold 0) i que el Ridge sí, però el Ridge perd als altres quatre folds perquè no capta interaccions. Cap dels dos és bo en tots els folds.
@@ -280,7 +281,7 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapsho
   | Model | RMSE_log | Desv. | RMSE_log resta | MAE € | RMSE_log Acomodis (fold 0) |
   |---|---|---|---|---|---|
   | Ridge + barri | 0,391 | 0,086 | 0,357 | 117 | 0,803 |
-  | Random Forest | 0,400 | 0,156 | 0,337 | 127 | 1,108 |
+  | Random Forest | 0,400 | 0,157 | 0,337 | 127 | 1,108 |
   | HistGB | 0,399 | 0,156 | 0,336 | 126 | 1,105 |
   | **Mitjana Ridge + Random Forest** | **0,383** | 0,118 | 0,336 | 121 | 0,934 |
   | Mitjana Ridge + HistGB | 0,383 | 0,118 | 0,336 | 121 | 0,933 |
@@ -289,20 +290,20 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapsho
 
   | Fold | Ridge | Random Forest | Mitjana Ridge + RF |
   |---|---|---|---|
-  | 0 | 0,540 | 0,679 | **0,593** |
-  | 1 | 0,387 | **0,351** | 0,355 |
+  | 0 | 0,540 | 0,680 | **0,593** |
+  | 1 | 0,387 | **0,350** | 0,355 |
   | 2 | 0,337 | 0,326 | **0,321** |
-  | 3 | 0,349 | **0,324** | 0,325 |
+  | 3 | 0,349 | **0,324** | 0,326 |
   | 4 | 0,341 | 0,321 | **0,320** |
 
   ![Híbrid](figures/w3_hibrid.png)
 * **Anàlisi:**
-  * La mitjana és millor que qualsevol dels dos models sols en RMSE_log mitjà (0,383 contra 0,391 i 0,400) i en dispersió (0,118 contra 0,156 del Random Forest). Als folds 1 a 4 empata amb els arbres (les diferències són de 0,005 com a màxim) i al fold 0 recupera una bona part del que perdien (0,679 → 0,593).
+  * La mitjana és millor que qualsevol dels dos models sols en RMSE_log mitjà (0,383 contra 0,391 i 0,400) i en dispersió (0,118 contra 0,157 del Random Forest). Als folds 1 a 4 empata amb els arbres (les diferències són de 0,005 com a màxim) i al fold 0 recupera una bona part del que perdien (0,680 → 0,593).
   * L'error a la resta del mercat és el mateix que el del Random Forest (0,336). La millora ve de predir millor els pisos d'Acomodis, de 1,108 a 0,934.
   * El Ridge sol continua tenint el MAE en euros més baix (117 contra 121) i el millor fold 0; la mitjana renuncia a una part d'això a canvi de no perdre als altres folds.
   * **Limitacions:** la combinació s'ha triat mirant els mateixos 5 folds que l'avaluen (una sola hipòtesi, 50/50, sense ajustar res, però la selecció no és independent). Acomodis continua infrapredit (0,934 és molt més que el 0,336 de la resta).
 * **Decisió:** proposem la **mitjana Ridge + Random Forest** com a model de referència a partir d'ara, amb el Random Forest i el Ridge sols com a components i com a comparació. Ho confirmarem amb dades noves (snapshot 2025) a la W4 abans de donar-ho per bo.
-* **Owner:** Grup
+* **Owner:** David Cabello
 
 ### Decisió 2.3: ajust d'hiperparàmetres (pregunta 2)
 * **Problema:** els hiperparàmetres del Random Forest eren els per defecte. Ajustar-los podria millorar-lo.
@@ -311,11 +312,11 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapsho
 
   | Model | Per defecte | Ajustat | Millora | Folds on millora |
   |---|---|---|---|---|
-  | Random Forest | 0,400 | 0,398 | +0,003 | 4 de 5 |
+  | Random Forest | 0,400 | 0,397 | +0,004 | 4 de 5 |
   | HistGB | 0,399 | 0,403 | −0,004 | 1 de 5 |
-* **Anàlisi:** la millora del Random Forest és de 0,003 i al fold 3 empitjora; els paràmetres triats canvien d'un fold a un altre. L'HistGB ajustat és pitjor. El que limita el model són les dades (Acomodis i les variables disponibles), no els hiperparàmetres.
+* **Anàlisi:** la millora del Random Forest és de 0,004 i al fold 3 empitjora; els paràmetres triats canvien d'un fold a un altre. L'HistGB ajustat és pitjor. El que limita el model són les dades (Acomodis i les variables disponibles), no els hiperparàmetres.
 * **Decisió:** no ajustem hiperparàmetres; es mantenen els per defecte de la W2.
-* **Owner:** Grup
+* **Owner:** David Cabello
 
 ### Decisió 2.4: clustering de barris segons el tipus d'oferta (pregunta 3)
 * **Problema:** volem saber quins barris s'agrupen naturalment segons el tipus d'oferta.
@@ -330,7 +331,7 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Només el snapsho
   ![Mapa de clústers](figures/w3_clusters_mapa.png)
 * **Anàlisi:** hi ha una estructura clara: el centre històric (pisos més petits i molta oferta d'hosts professionals) contra la resta. Dins de la resta no hi ha subgrups estables (silhouette baix, k=4 inestable, un clúster amb un sol barri de 30 anuncis). Els dos grups tenen preus quasi iguals, així que l'agrupació descriu el tipus d'oferta, no el preu. No ajuda a predir: el model ja té ubicació i mida.
 * **Decisió:** es presenta la divisió en 2 grups com a resultat descriptiu. No es fa servir com a variable del model.
-* **Owner:** Grup
+* **Owner:** David Cabello
 
 ## Preguntes per a la setmana 4
 1. Afegim les valoracions (`review_scores_*`) com a experiment? Milloren molt l'HistGB, però no existeixen per a pisos nous.
