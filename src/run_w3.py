@@ -7,6 +7,7 @@ el 2025 queda reservat per a la setmana 4.
     python src/run_w3.py --pas ablacio                    # 1a. Les variables noves milloren els models?
     python src/run_w3.py --pas pesos                      # 1b. Quin pes té cada amenity / bloc, i depèn de la zona?
     python src/run_w3.py --pas mercat                     # Q1. Acomodis i els group flats: dins o fora del mercat?
+    python src/run_w3.py --pas hibrid                     # Q1b. Mitjana Ridge + arbres: millora el cas Acomodis?
     python src/run_w3.py --pas tuning --model random_forest --folds 0,1,2,3,4   # Q2. Hiperparàmetres (CV niuada)
     python src/run_w3.py --pas clustering                 # Q3. Clustering de barris segons el tipus d'oferta
     python src/run_w3.py --pas clustering --k 4           #     (opcional) partició més fina, com a exploració
@@ -307,6 +308,47 @@ def pas_mercat(df):
 
 
 # ----------------------------------------------------------------------------
+# Q1 (continuació). MODEL HÍBRID: el Ridge extrapola i els arbres capten interaccions
+# La W2 va veure que els arbres no poden predir per sobre del que han vist i que el Ridge sí. Provem la combinació
+# més simple: mitjana de les prediccions en log (pesos 50/50 fixats abans de mirar res, cap pes ajustat).
+# ----------------------------------------------------------------------------
+def pas_hibrid(df):
+    print("\n=== Q1b · Model híbrid: mitjana de Ridge i arbres ===")
+    oof = {nom: avaluar(df, nom, FINAL)[1] for nom in ["ridge_barri", "random_forest", "hist_gb"]}
+    oof["mitjana ridge + random_forest"] = (oof["ridge_barri"] + oof["random_forest"]) / 2
+    oof["mitjana ridge + hist_gb"] = (oof["ridge_barri"] + oof["hist_gb"]) / 2
+    files = []
+    for nom, pred in oof.items():
+        for fold, (_, iva) in enumerate(folds_de(df)):
+            v = df.iloc[iva]
+            p = pred.loc[v.index].to_numpy()
+            ac = v.es_acomodis.to_numpy()
+            e = p - np.log(v["preu"].to_numpy())
+            files.append({"model": nom, "fold": fold, **metriques(v["preu"].to_numpy(), p),
+                          "RMSE_resta": float(np.sqrt(np.mean(e[~ac] ** 2))),
+                          "RMSE_acomodis": float(np.sqrt(np.mean(e[ac] ** 2))) if ac.any() else np.nan})
+    t = pd.DataFrame(files)
+    t.round(3).to_csv(RES / "w3_hibrid_folds.csv", index=False)
+    ordre = list(oof)
+    per_fold = t.pivot(index="fold", columns="model", values="RMSE_log")[ordre]
+    resum = pd.DataFrame({"RMSE_log": t.groupby("model")["RMSE_log"].mean(),
+                          "std": t.groupby("model")["RMSE_log"].std(),
+                          "RMSE_resta": t.groupby("model")["RMSE_resta"].mean(),
+                          "MAE_eur": t.groupby("model")["MAE_eur"].mean(),
+                          "RMSE_acomodis (fold 0)": t[t.fold == 0].set_index("model")["RMSE_acomodis"]}).loc[ordre]
+    resum.round(3).to_csv(RES / "w3_hibrid.csv")
+    print("RMSE_log per fold:\n" + per_fold.round(3).to_string())
+    print("\nResum:\n" + resum.round(3).to_string())
+
+    fig, ax = plt.subplots(figsize=(7.5, 4))
+    for nom in ordre:
+        ax.plot(per_fold.index, per_fold[nom], marker="o", label=nom, lw=2.2 if "mitjana ridge + random" in nom else 1.2)
+    ax.set(xlabel="fold (el 0 conté Acomodis)", ylabel="RMSE_log", title="Models simples contra híbrids, fold a fold")
+    ax.set_xticks(per_fold.index); ax.legend(fontsize=7); fig.tight_layout()
+    fig.savefig(FIG / "w3_hibrid.png", dpi=150); plt.close(fig)
+
+
+# ----------------------------------------------------------------------------
 # Q2. HIPERPARÀMETRES: validació niuada (la cerca només veu el train de cada fold)
 # ----------------------------------------------------------------------------
 ESPAI = {
@@ -471,7 +513,7 @@ def pas_clustering(df, k_forcat=None):
 # ----------------------------------------------------------------------------
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--pas", choices=["ablacio", "pesos", "mercat", "tuning", "clustering", "tot"], default="tot")
+    ap.add_argument("--pas", choices=["ablacio", "pesos", "mercat", "hibrid", "tuning", "clustering", "tot"], default="tot")
     ap.add_argument("--model", choices=["random_forest", "hist_gb"], default="random_forest", help="només per --pas tuning")
     ap.add_argument("--k", type=int, default=None, help="només per --pas clustering: força el nombre de clústers")
     ap.add_argument("--folds", default="0,1,2,3,4", help="folds exteriors del tuning, p. ex. 0,1")
@@ -483,6 +525,7 @@ def main():
     if a.pas in ("ablacio", "tot"): pas_ablacio(df)
     if a.pas in ("pesos", "tot"): pas_pesos(df)
     if a.pas in ("mercat", "tot"): pas_mercat(df)
+    if a.pas in ("hibrid", "tot"): pas_hibrid(df)
     if a.pas in ("tuning", "tot"):
         for nom in ([a.model] if a.pas == "tuning" else ["random_forest", "hist_gb"]):
             pas_tuning(df, nom, folds_sel)
