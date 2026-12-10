@@ -1,13 +1,14 @@
-model,conjunt,RMSE_log,std,sense_fold0,fold0
-hist_gb,A_W2,0.417,0.161,0.345,0.703
-hist_gb,B_relatives,0.417,0.157,0.348,0.697
-hist_gb,C_amenities,0.399,0.156,0.33,0.677
-hist_gb,E_C+valoracions (experiment),0.379,0.125,0.323,0.602
-random_forest,A_W2,0.415,0.157,0.345,0.695
-random_forest,B_relatives,0.414,0.154,0.345,0.688
-random_forest,C_amenities,0.4,0.156,0.331,0.679
-ridge_barri,A_W2,0.41,0.097,0.367,0.58
-ridge_barri,B_relatives,0.395,0.083,0.359,0.541
-ridge_barri,C_amenities,0.391,0.086,0.353,0.54
-ridge_barri,D_C+interaccions_centre,0.389,0.085,0.352,0.538
-ridge_barri,E_C+valoracions (experiment),0.388,0.083,0.351,0.532
+model,conjunt,RMSE_log,std,sense_fold0,fold0,RMSE_amb_valoracio,RMSE_sense_valoracio
+hist_gb,A_W2,0.417,0.161,0.345,0.703,0.353,0.913
+hist_gb,B_relatives,0.417,0.157,0.348,0.697,0.355,0.9
+hist_gb,C_amenities,0.399,0.156,0.33,0.677,0.338,0.873
+hist_gb,D_valoracions,0.379,0.125,0.323,0.602,0.325,0.783
+random_forest,A_W2,0.415,0.158,0.344,0.697,0.352,0.901
+random_forest,B_relatives,0.414,0.154,0.345,0.689,0.351,0.893
+random_forest,C_amenities,0.4,0.157,0.33,0.68,0.34,0.875
+random_forest,D_valoracions,0.396,0.155,0.326,0.672,0.328,0.89
+ridge_barri,A_W2,0.41,0.097,0.367,0.58,0.363,0.758
+ridge_barri,B_relatives,0.395,0.083,0.359,0.541,0.353,0.705
+ridge_barri,C_amenities,0.391,0.086,0.353,0.54,0.349,0.7
+ridge_barri,D_valoracions,0.376,0.071,0.345,0.501,0.339,0.649
+ridge_barri,E_D+interaccions_centre,0.375,0.072,0.343,0.502,0.338,0.649

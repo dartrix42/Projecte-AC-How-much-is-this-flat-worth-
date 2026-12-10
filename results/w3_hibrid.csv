@@ -1,0 +1,6 @@
+model,RMSE_log,std,RMSE_resta,MAE_eur,RMSE_acomodis (fold 0),RMSE_amb_valoracio,RMSE_sense_valoracio
+ridge_barri,0.376,0.071,0.349,111.242,0.723,0.339,0.649
+random_forest,0.396,0.155,0.333,124.604,1.096,0.328,0.89
+hist_gb,0.379,0.125,0.328,120.799,0.961,0.325,0.783
+mitjana ridge + random_forest,0.372,0.109,0.33,117.502,0.88,0.323,0.739
+mitjana ridge + hist_gb,0.365,0.095,0.327,114.794,0.82,0.322,0.692

@@ -1,13 +1,13 @@
 {
   "fold": 0,
-  "RMSE_per_defecte": 0.6768501035971936,
-  "RMSE_ajustat": 0.6870348369870586,
-  "RMSE_cerca_interna": 0.32896281406815664,
+  "RMSE_per_defecte": 0.6015454258991331,
+  "RMSE_ajustat": 0.6132281320744393,
+  "RMSE_cerca_interna": 0.32532262018059727,
   "parametres": {
     "min_samples_leaf": 50,
     "max_leaf_nodes": 15,
     "max_iter": 200,
     "learning_rate": 0.03,
-    "l2_regularization": 10.0
+    "l2_regularization": 1.0
   }
 }

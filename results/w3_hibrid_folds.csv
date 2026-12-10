@@ -1,0 +1,26 @@
+model,fold,RMSE_log,MAE_eur,MedAE_eur,RMSE_resta,RMSE_acomodis
+ridge_barri,0,0.501,262.769,60.833,0.367,0.723
+ridge_barri,1,0.369,82.352,58.472,0.369,
+ridge_barri,2,0.334,69.475,45.12,0.334,
+ridge_barri,3,0.336,73.407,47.367,0.336,
+ridge_barri,4,0.339,68.206,43.584,0.339,
+random_forest,0,0.672,349.452,64.235,0.361,1.096
+random_forest,1,0.348,74.678,51.07,0.348,
+random_forest,2,0.322,66.819,42.648,0.322,
+random_forest,3,0.319,69.666,45.472,0.319,
+random_forest,4,0.316,62.408,42.606,0.316,
+hist_gb,0,0.602,329.473,60.192,0.347,0.961
+hist_gb,1,0.344,76.077,53.935,0.344,
+hist_gb,2,0.315,66.184,40.369,0.315,
+hist_gb,3,0.314,69.119,43.669,0.314,
+hist_gb,4,0.321,63.144,42.421,0.321,
+mitjana ridge + random_forest,0,0.565,314.715,60.907,0.352,0.88
+mitjana ridge + random_forest,1,0.346,75.175,53.454,0.346,
+mitjana ridge + random_forest,2,0.317,65.809,41.336,0.317,
+mitjana ridge + random_forest,3,0.317,69.28,45.4,0.317,
+mitjana ridge + random_forest,4,0.317,62.531,41.479,0.317,
+mitjana ridge + hist_gb,0,0.534,300.017,59.895,0.344,0.82
+mitjana ridge + hist_gb,1,0.345,76.095,54.519,0.345,
+mitjana ridge + hist_gb,2,0.313,65.517,41.964,0.313,
+mitjana ridge + hist_gb,3,0.315,69.102,44.119,0.315,
+mitjana ridge + hist_gb,4,0.319,63.238,41.704,0.319,
