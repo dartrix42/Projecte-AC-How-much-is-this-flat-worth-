@@ -333,6 +333,9 @@ def pas_mercat(df):
 # La W2 va veure que els arbres no poden predir per sobre del que han vist i que el Ridge sí. Provem la combinació
 # més simple: mitjana de les prediccions en log (pesos 50/50 fixats abans de mirar res, cap pes ajustat).
 # ----------------------------------------------------------------------------
+MODEL_REFERENCIA = "mitjana ridge + hist_gb"   # model de referència des de la decisió 2.2b (es destaca al gràfic)
+
+
 def pas_hibrid(df):
     print("\n=== Q1b · Model híbrid: mitjana de Ridge i arbres ===")
     oof = {nom: avaluar(df, nom, FINAL)[1] for nom in ["ridge_barri", "random_forest", "hist_gb"]}
@@ -364,7 +367,7 @@ def pas_hibrid(df):
 
     fig, ax = plt.subplots(figsize=(7.5, 4))
     for nom in ordre:
-        ax.plot(per_fold.index, per_fold[nom], marker="o", label=nom, lw=2.2 if "mitjana ridge + random" in nom else 1.2)
+        ax.plot(per_fold.index, per_fold[nom], marker="o", label=nom, lw=2.2 if nom == MODEL_REFERENCIA else 1.2)
     ax.set(xlabel="fold (el 0 conté Acomodis)", ylabel="RMSE_log", title="Models simples contra híbrids, fold a fold")
     ax.set_xticks(per_fold.index); ax.legend(fontsize=7); fig.tight_layout()
     fig.savefig(FIG / f"w3_hibrid{TAG}.png", dpi=150); plt.close(fig)
