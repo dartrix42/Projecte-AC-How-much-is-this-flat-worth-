@@ -2,7 +2,7 @@
 
 Aprenentatge Computacional (UAB) · Curs 2026-27
 
-**Equip:** Joel Leon (1750060) · David Gomez (1749837) · David Cabello (1745464)
+**Equip:** David Cabello (1745464) · David Gómez (1749837) · Joel Leon (1750060)  
 **Grup / subgrup:** 17
 
 ## Objectiu
