@@ -78,7 +78,7 @@ Totes les xifres de la setmana 1 surten de `python src/baseline.py` (resum a `re
   | 31 | 1.976 | 92 |
   | 32 o més | 2.475 | 52–74 |
 
-  ![Preu segons noches cotitzades](figures/w1_price_by_quote_nights.png)
+  ![Preu segons nits cotitzades](figures/w1_price_by_quote_nights.png)
 
   * Preus ausents: 2.626 de 15.236 (17,2 %). 35,6 % en hosts amb 1 anunci i 10,4 % en hosts amb 20 o més; 31,3 % en habitacions privades i 11,5 % en pisos sencers.
   * Target: amb el mateix split, el Ridge sobre log(preu) dona RMSE_log = 0,373; sobre el preu en euros, 1,184.
