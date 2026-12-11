@@ -1,0 +1,14 @@
+model,conjunt,RMSE_log,std,sense_fold0,fold0,RMSE_amb_valoracio,RMSE_sense_valoracio
+hist_gb,A_W2,0.487,0.065,0.479,0.518,0.463,0.664
+hist_gb,B_relatives,0.486,0.063,0.479,0.518,0.461,0.674
+hist_gb,C_amenities,0.463,0.063,0.456,0.49,0.44,0.634
+hist_gb,D_valoracions,0.447,0.058,0.446,0.45,0.431,0.575
+random_forest,A_W2,0.484,0.063,0.472,0.531,0.456,0.681
+random_forest,B_relatives,0.483,0.063,0.472,0.528,0.455,0.679
+random_forest,C_amenities,0.47,0.065,0.458,0.521,0.442,0.669
+random_forest,D_valoracions,0.461,0.063,0.449,0.508,0.432,0.666
+ridge_barri,A_W2,0.494,0.061,0.484,0.531,0.469,0.671
+ridge_barri,B_relatives,0.494,0.067,0.48,0.548,0.464,0.701
+ridge_barri,C_amenities,0.472,0.063,0.461,0.52,0.445,0.669
+ridge_barri,D_valoracions,0.467,0.06,0.457,0.506,0.441,0.654
+ridge_barri,E_D+interaccions_centre,0.467,0.06,0.457,0.507,0.441,0.651
