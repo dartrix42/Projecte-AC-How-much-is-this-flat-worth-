@@ -13,6 +13,7 @@ Predir el preu per nit dels allotjaments d'Airbnb a Barcelona i identificar quin
 * `data/2026-09-17/listings.csv.gz`: snapshot de setembre de 2026 (15.236 anuncis, 90 columnes). **Snapshot principal.**
 * `data/2026-09-17/neighbourhoods.geojson`: polígons dels barris i districtes.
 * `data/2025-11-17/listings.csv.gz`: snapshot de novembre de 2025 (17.934 anuncis, 79 columnes). Vegeu la Decisió 0.1.
+* Què fem amb cada columna del CSV: [COLUMNES.md](COLUMNES.md).
 
 ## Com reproduir-ho
 ```bash
