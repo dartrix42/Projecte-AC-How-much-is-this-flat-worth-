@@ -10,6 +10,7 @@ Predir el preu per nit dels allotjaments d'Airbnb a Barcelona i identificar quin
 
 ## Dades
 * **Font:** [Inside Airbnb – Barcelona](https://insideairbnb.com/get-the-data/) (llicència CC BY 4.0), obtingudes del [repositori del curs](https://github.com/ramonbal/ml-projects-2026-27/tree/main/05-airbnb-bcn).
+* Les dades **no són al repositori** (normes del curs). Abans d'executar res, cal copiar la carpeta `data/` del repositori del curs a l'arrel d'aquest repo (vegeu "Com reproduir-ho"):
 * `data/2026-09-17/listings.csv.gz`: snapshot de setembre de 2026 (15.236 anuncis, 90 columnes). **Snapshot principal.**
 * `data/2026-09-17/neighbourhoods.geojson`: polígons dels barris i districtes.
 * `data/2025-11-17/listings.csv.gz`: snapshot de novembre de 2025 (17.934 anuncis, 79 columnes). Vegeu la Decisió 0.1.
@@ -19,6 +20,8 @@ Predir el preu per nit dels allotjaments d'Airbnb a Barcelona i identificar quin
 ```bash
 git clone https://github.com/dartrix42/Projecte-AC-How-much-is-this-flat-worth-.git
 cd Projecte-AC-How-much-is-this-flat-worth-
+git clone https://github.com/ramonbal/ml-projects-2026-27.git ../ml-projects-2026-27   # dades del curs
+cp -r ../ml-projects-2026-27/05-airbnb-bcn/data ./data                                   # Windows: xcopy /E /I ..\ml-projects-2026-27\05-airbnb-bcn\data data
 conda env create -f environment.yml
 conda activate ml-airbnb
 python src/baseline.py                                          # setmana 1 (2026)
@@ -33,14 +36,22 @@ python src/run_w3.py --pas hibrid                               # setmana 3: mit
 python src/run_w3.py --pas tuning --model random_forest        # setmana 3: hiperparàmetres (CV niuada; --folds 0,1,... per partir-ho)
 python src/run_w3.py --pas clustering                           # setmana 3: clustering de barris (--k 4 per a l'exploració)
 python src/run_w3.py --pas tot --snapshot 2025                  # setmana 3: tots els passos amb el snapshot 2025
+python src/run_w3.py --pas hibrid --criteri minimum_nights      # decisió 3.1: el 2026 amb el criteri comú als dos anys
+python src/run_w4.py --pas ood                                  # decisió 3.2: entrenar amb un any i predir l'altre
+python src/run_w4.py --pas interval                             # decisió 3.3: interval de predicció conformal
+python src/run_w4.py --pas producte                             # decisió 3.4: model final (models/) i mapa de barris
+python src/estimador.py --barri "la Dreta de l'Eixample" --persones 4 --habitacions 2 --llits 2 --banys 1 --amenities aire_acond,ascensor,rentadora,cuina,balco --valoracio 4.8
+python src/estimador.py --help                                  # totes les opcions de l'estimador
 ```
 Cal executar-ho des de l'arrel del repo: les rutes a `data/`, `results/` i `figures/` són relatives.
 
 ## Estructura del repositori
 ```
-data/        snapshots d'Inside Airbnb (una carpeta per data)
-src/         codi: baseline.py (setmana 1), data_utils.py (càrrega i variables comunes), run_w2.py (setmana 2), run_w3.py (setmana 3)
-results/     taules generades pel codi (prefix w1_/w2_ = setmana; sufix _<any>_<criteri> = snapshot i criteri de mercat)
+data/        snapshots d'Inside Airbnb (no és al repo: es copia del repositori del curs)
+src/         codi: baseline.py (setmana 1), data_utils.py (càrrega i variables comunes), run_w2.py (setmana 2),
+             run_w3.py (setmana 3), run_w4.py (setmana 4) i estimador.py (producte final)
+models/      model final entrenat per run_w4.py --pas producte (no és al repo: es regenera en uns segons)
+results/     taules generades pel codi (prefix w1_ a w4_ = setmana; sufix _<any>_<criteri> = snapshot i criteri de mercat)
 figures/     gràfics usats al decision log
 ```
 
@@ -466,5 +477,81 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Les xifres d'aque
 * **Owner:** David Cabello
 
 
+### Decisió 3.4: producte final, estimador i mapa de barris
+* **Problema:** el producte final ha de ser un estimador (entres un pis i surt el preu amb un interval) i un mapa dels barris. Un mapa amb el preu mitjà de cada barri barreja dues coses: la **ubicació** i el **tipus de pisos** que hi ha. Un barri pot semblar car només perquè hi ha pisos grans.
+* **Proposta:**
+  * **Estimador** (`src/estimador.py`): model de referència (mitjana Ridge + HistGB, conjunt D) entrenat amb tot el mercat turístic del 2026, amb l'interval del 80 % de la decisió 3.3. Es pot indicar el barri o les coordenades (el barri es dedueix dels polígons oficials), la mida, els banys, les amenities clau i la valoració (sense valoració = pis nou, interval més ample). Les variables es calculen amb la mateixa funció que el model (`afegir_variables` de `src/data_utils.py`). Avisa quan el Ridge i l'HistGB discrepen més d'un 50 %, perquè indica un pis poc habitual al mercat.
+  * **Mapa** (`python src/run_w4.py --pas producte`): dos mapes un al costat de l'altre. A l'esquerra, el preu mediana observat a cada barri. A la dreta, el preu que el model dona a **un mateix pis tipus** (el pis sencer més habitual: 4 persones, 2 habitacions, 1 bany, les amenities que té més de la meitat dels pisos, amb valoració) col·locat al punt central dels anuncis de cada barri. La diferència entre els dos mapes és l'efecte del tipus d'oferta. Només els 31 barris amb almenys 30 anuncis turístics, el mateix llindar que el clustering (decisió 2.4).
+* **Evidència:** `results/w4_preu_barris.csv`, `figures/w4_mapa_barris.png`.
+
+  ![Mapa de barris](figures/w4_mapa_barris.png)
+
+  | Barri | Anuncis | Preu mediana observat | Pis tipus estimat |
+  |---|---|---|---|
+  | la Vila Olímpica del Poblenou | 82 | 327 € | 304 € |
+  | la Dreta de l'Eixample | 1.411 | 304 € | 302 € |
+  | Diagonal Mar i el Front Marítim del Poblenou | 85 | 307 € | 254 € |
+  | el Barri Gòtic | 423 | 240 € | 274 € |
+  | el Raval | 419 | 193 € | 247 € |
+  | Sants - Badal | 49 | 180 € | 215 € |
+  | la Maternitat i Sant Ramon | 41 | 184 € | 201 € |
+
+  Exemple de l'estimador (pis sencer de 4 persones, 2 habitacions, 1 bany, aire condicionat, ascensor, rentadora, cuina, balcó i valoració 4,8):
+
+  ```
+  python src/estimador.py --barri "la Dreta de l'Eixample" --persones 4 --habitacions 2 --llits 2 --banys 1 --amenities aire_acond,ascensor,rentadora,cuina,balco --valoracio 4.8
+  Preu estimat: 227 €/nit · Interval del 80%: 161 – 319 €/nit
+  ```
+  El mateix pis a Sants - Badal: 171 € (121–240 €). Amb 2 banys i piscina a la Dreta de l'Eixample: 305 € (217–429 €).
+* **Anàlisi:**
+  * **La ubicació per si sola mou el preu un ×1,5:** el mateix pis val de 201 € (la Maternitat i Sant Ramon) a 304 € (la Vila Olímpica). Al mapa observat la diferència és més gran (de 180 € a 327 €), perquè també hi entra el tipus de pisos.
+  * **Alguns barris canvien molt quan es controla el tipus de pis.** El Raval i el Gòtic semblen barats pel preu observat (193 € i 240 €), però el mateix pis hi val 247 € i 274 €: hi ha moltes habitacions (el 56 % i el 43 % dels anuncis, contra el 20 % del mercat) i pisos petits. A Diagonal Mar passa el contrari (307 € observat, 254 € el pis tipus): el 34 % dels anuncis tenen piscina, contra el 5 % del mercat. El preu alt ve en part de l'equipament, no només de la ubicació.
+  * **El mapa de la dreta depèn d'un sol pis tipus:** amb un altre pis tipus (una habitació, o un pis amb piscina) l'ordre dels barris pot canviar, perquè l'efecte d'algunes amenities depèn de la zona (decisió 2.1). I es col·loca el pis al punt central de cada barri, no a tot el barri.
+  * **L'estimador hereta els límits de les decisions 3.2 i 3.3:** és vàlid per al nivell de preus del 2026, i l'interval no està garantit per a pisos grans d'operadors professionals.
+* **Decisió:** el producte final és l'estimador de línia de comandes amb interval i el mapa doble. Al mapa presentem el preu del pis tipus com la resposta a "quant val la ubicació", i el preu observat com la descripció del mercat.
+* **Owner:** David Gómez
+
 ## Resultats i valoració crítica
-(pendent)
+
+### Com ha evolucionat l'error
+RMSE_log al mercat turístic del 2026 (criteri cotització), validació agrupada per host:
+
+| Setmana | Model | RMSE_log | MAE € | Evidència |
+|---|---|---|---|---|
+| 1 | Mediana global | 0,581 | 155 | `results/w1_split_comparison.csv` (5 splits per host) |
+| 1 | Ridge log + barri | 0,419 | 124 | `results/w1_split_comparison.csv` |
+| 2 | Ridge + barri (GroupKFold 5) | 0,411 ± 0,095 | 124 | `results/w2_model_comparison_2026_cotitzacio.csv` |
+| 3 | HistGB, conjunt D | 0,379 | – | `results/w3_ablacio.csv` |
+| 3 | **Mitjana Ridge + HistGB, conjunt D** | **0,365 ± 0,095** | **115** | `results/w3_hibrid.csv` |
+| 4 | El mateix model al snapshot 2025 (CV dins de l'any) | 0,442 | 75 | `results/w3_hibrid_2025_minimum_nights.csv` |
+| 4 | Entrenat amb un any, avaluat amb l'altre | 0,649 – 0,709 | 156 – 171 | `results/w4_ood.csv` |
+
+Un RMSE_log de 0,365 vol dir que l'error típic és d'un factor ×1,44 sobre el preu (e^0,365): per a un pis de 200 €, prediccions habituals entre ~140 € i ~290 €. L'interval del producte (decisió 3.3) ho fa explícit.
+
+### Què fa car un pis
+* **La mida i la distribució** (capacitat, habitacions, banys, tipus de pis) és el que més pesa: barrejar-les empitjora l'RMSE_log en 0,261, contra 0,030 de totes les amenities juntes i 0,022 de la ubicació (decisió 2.1). Que el bloc d'ubicació pesi poc al model no vol dir que la ubicació no importi: el mateix pis tipus val de 201 € a 304 € segons el barri (×1,5, decisió 3.4). Pesa menys perquè la mida varia molt més entre pisos que la ubicació.
+* **Importa quines amenities hi ha, no quantes.** La piscina és la que més afegeix (+12 a +16 %, més al centre que a la perifèria). El recompte total d'amenities no aporta gairebé res (decisió 2.1).
+* **Les valoracions milloren tots els models**, i un pis sense valoració té el doble d'error. Per això l'interval d'un pis nou és més ample (decisions 2.1b i 3.3).
+
+### Què funciona i què no
+* **Funciona:**
+  * La validació agrupada per host (decisió 0.3) i el preprocessament dins del Pipeline eviten la fuga.
+  * Les mateixes decisions es confirmen amb el snapshot 2025, que no s'ha fet servir per triar res (decisió 3.1).
+  * L'estructura que aprèn el model es manté d'un any a l'altre: un cop tret el canvi de nivell, l'error és el mateix que dins de l'any (decisió 3.2).
+  * L'interval per grups cobreix el 80 % que promet tant als pisos amb valoració com sense (decisió 3.3).
+* **No funciona:**
+  * **El nivell de preus no es transfereix d'un any a l'altre.** Un mateix pis val ×1,70 més al 2026 que al 2025, i no podem separar si és per la definició del preu, per l'època de l'any o pel mercat (decisió 3.2). El producte només és vàlid amb el nivell del 2026.
+  * **Acomodis continua mal predit:** RMSE_log de 0,82 contra 0,33 de la resta (decisió 2.2b). L'interval tampoc el cobreix: al fold on hi és, la cobertura dels pisos sense valoració és de 0,42 (decisió 3.3). Els models no poden predir pisos grans d'un operador que no han vist.
+  * **El guany de la mitjana Ridge + HistGB és petit:** al 2025 guanya l'HistGB només per 0,005, i entre anys l'HistGB sol és millor (decisions 3.1 i 3.2). La mantenim perquè és més estable entre folds, no perquè sigui clarament superior.
+
+### Limitacions
+1. **La tria del model s'ha fet amb els mateixos folds que l'avaluen** (decisió 2.2b). El 2025 ho mitiga (decisió 3.1), però no tenim un test del 2026 que no s'hagi mirat mai.
+2. **Els preus absents no són aleatoris:** falten més en hosts petits i habitacions privades (decisió 0.2). El model representa millor els hosts professionals.
+3. **El 2025 i el 2026 no mesuren el mateix preu** (preu anunciat contra cotització, decisió 0.1). La comparació entre anys està limitada per les dades, no pel model.
+4. **No fem servir el text de la descripció** ni les ressenyes, que podrien captar la qualitat que les variables estructurades no recullen (els pisos de luxe infrapredits de la W1).
+
+### Què faríem amb més temps
+* **Recalibrar el nivell** amb una mostra petita de preus recents abans de fer servir el model en un altre moment, i mesurar quants preus calen.
+* Afegir el **text de la descripció** (TF-IDF + Ridge) i comprovar si redueix l'error dels pisos de luxe.
+* Tractar els **operadors professionals grans** com un segment propi, amb un model o un interval separats.
+
