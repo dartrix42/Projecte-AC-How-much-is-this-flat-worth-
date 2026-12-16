@@ -51,7 +51,8 @@ data/        snapshots d'Inside Airbnb (no és al repo: es copia del repositori 
 src/         codi: baseline.py (setmana 1), data_utils.py (càrrega i variables comunes), run_w2.py (setmana 2),
              run_w3.py (setmana 3), run_w4.py (setmana 4) i estimador.py (producte final)
 models/      model final entrenat per run_w4.py --pas producte (no és al repo: es regenera en uns segons)
-results/     taules generades pel codi (prefix w1_ a w4_ = setmana; sufix _<any>_<criteri> = snapshot i criteri de mercat)
+results/     taules generades pel codi (prefix w1_ a w4_ = setmana; sufix _<any>_<criteri> = snapshot i criteri de mercat).
+             Només es conserven les que cita el decision log; la resta es regeneren executant els scripts.
 figures/     gràfics usats al decision log
 ```
 
