@@ -436,5 +436,35 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Les xifres d'aque
 * **Decisió:** el producte s'entrena amb el snapshot 2026 i només és vàlid per al nivell de preus del 2026. Per fer-lo servir en un altre moment s'ha de **reentrenar o, com a mínim, recalibrar el nivell** amb dades recents d'aquell moment, i tornar a calibrar l'interval. Mantenim la mitjana Ridge + HistGB com a model de referència (decisions 2.2b i 3.1), sabent que fora de l'any d'entrenament no és millor que l'HistGB sol.
 * **Owner:** Joel León
 
+### Decisió 3.3: interval de predicció del producte
+* **Problema:** el producte ha de donar un preu **amb un interval**. Un error mitjà no serveix per a un pis concret, i sabem que els pisos sense valoració tenen molt més error (0,692 contra 0,327, decisió 2.1b). Si l'interval té la mateixa amplada per a tots, als pisos nous (justament el cas d'ús del producte) els prometem una seguretat que no tenim.
+* **Proposta:** interval **conformal per grups** (Mondrian split conformal) sobre el log del preu (`python src/run_w4.py --pas interval`):
+  1. Dins del train de cada fold (GroupKFold per host, snapshot 2026, criteri de referència), separem un 20 % dels hosts per **calibrar**. Entrenem el model amb el 80 % restant.
+  2. Amb el conjunt de calibració calculem l'error absolut en log de cada pis i en prenem el quantil del 80 % (amb la correcció ⌈(n+1)·0,8⌉/n), **separadament per als pisos amb valoració i sense**.
+  3. L'interval és `[pred / e^q, pred · e^q]`: multiplicatiu, com l'error en log.
+  4. Mesurem amb el fold de validació, que no ha intervingut enlloc, quina fracció dels preus reals queda dins (**cobertura**) i quina amplada té en euros. Ho comparem amb un interval d'una sola amplada per a tots, i també amb el nivell del 90 %.
+* **Evidència:** `results/w4_interval.csv` (mitjana de 5 folds), `results/w4_interval_folds.csv`, `results/w4_interval_amplades_log.csv`, `figures/w4_interval_cobertura.png`. Interval del 80 %:
+
+  | Interval | Grup | Cobertura | Pitjor fold | Amplada mediana |
+  |---|---|---|---|---|
+  | Una amplada per a tots | amb valoració | 0,831 | 0,760 | 215 € |
+  | Una amplada per a tots | sense valoració | **0,583** | 0,300 | 220 € |
+  | Una amplada per grup | amb valoració | 0,803 | 0,749 | 196 € |
+  | Una amplada per grup | sense valoració | **0,800** | 0,418 | 418 € |
+  | Una amplada per grup | tots | 0,790 | 0,663 | 202 € |
+
+  Al 90 %, amb una amplada per grup: cobertura de 0,901 (amb valoració) i 0,879 (sense). Amb una amplada per a tots, els pisos sense valoració només arriben a 0,715.
+
+  ![Cobertura de l'interval](figures/w4_interval_cobertura.png)
+* **Anàlisi:**
+  * **Una sola amplada és enganyosa:** la cobertura global és bona (0,798), però perquè els pisos amb valoració queden sobrecoberts (0,831). Als pisos sense valoració només encerta el 58 % de les vegades quan promet el 80 %.
+  * **Amb una amplada per grup, els dos grups arriben al 80 %.** Per aconseguir-ho, l'interval dels pisos sense valoració és el doble d'ample (418 € contra 196 €). Al producte final, un pis amb valoració té un interval de ×/÷1,41 al voltant de la predicció, i un pis nou de ×/÷1,74.
+  * **La garantia es trenca amb un host com Acomodis.** El conformal garanteix la cobertura si els pisos de calibració i de test són intercanviables. Al fold 0, 326 dels 414 pisos sense valoració són d'Acomodis, i la cobertura cau a 0,418. La resta de folds queden entre 0,81 i 0,99. Per la mateixa raó, l'amplada dels pisos sense valoració canvia molt segons el fold (de 0,53 a 0,97 en log), segons si Acomodis cau o no a la calibració. Amb tan pocs hosts grans, la mitjana del 0,800 amaga folds molt diferents.
+  * **L'interval només val dins de l'any del model:** d'un any a l'altre la cobertura cau al 24–36 % (decisió 3.2).
+  * **Cost:** el model es calibra amb un 20 % de hosts menys. Al producte final es reentrena amb totes les dades després de calibrar, i les amplades es mantenen.
+* **Decisió:** el producte dona un **interval del 80 % amb una amplada diferent per als pisos amb valoració i sense**. Triem el 80 % i no el 90 % perquè l'interval del 90 % per a un pis nou fa més de 600 € d'amplada mediana i deixa de ser útil. Advertim que la cobertura no està garantida per a pisos grans d'operadors professionals com Acomodis, ni en un altre moment del mercat.
+* **Owner:** David Cabello
+
+
 ## Resultats i valoració crítica
 (pendent)
