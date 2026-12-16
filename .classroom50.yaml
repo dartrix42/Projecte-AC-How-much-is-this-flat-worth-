@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "ed2627ml"
+assignment: "ap-project"
+owner:
+  username: "dartrix42"
+  id: 182500990
+  accepted_at: "2026-12-16T18:32:37Z"
+source:
+  owner: "ML-ED-26-27"
+  owner_id: 336654093
+  repo: "ap-project-template"
+  branch: "main"
