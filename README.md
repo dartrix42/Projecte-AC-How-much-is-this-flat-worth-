@@ -367,8 +367,42 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Les xifres d'aque
 3. Es pot predir millor el preu de pisos grans d'hosts que el model no ha vist (el cas d'Acomodis, que continua amb un RMSE_log de 0,82)?
 4. Com construïm l'interval de predicció del producte final, i com fem que sigui més ample per als pisos sense valoració (RMSE_log de 0,51 contra 0,32)?
 
-## Setmana 4
-(pendent)
+## Setmana 4: generalització al snapshot 2025
+
+### Decisió 3.1: es confirma el model de referència amb el snapshot 2025?
+* **Problema:** la decisió 2.2b va triar la mitjana Ridge + HistGB mirant els mateixos 5 folds que l'avaluen, així que la selecció no era independent. El snapshot 2025 s'havia reservat (decisió 0.1) i no s'ha fet servir per triar res: és la primera comprovació amb dades que no han intervingut en la decisió.
+* **Proposta:** repetir la comparació de la W3 amb el snapshot 2025 (`python src/run_w3.py --pas hibrid --snapshot 2025`): mateixos models, mateix conjunt de variables (D), mateixos hiperparàmetres i `GroupKFold` de 5 folds per host. El 2025 no té cotització, així que el mercat turístic es defineix amb `minimum_nights` <= 7 (7.851 anuncis, 2.111 hosts). Per poder comparar els dos anys amb el mateix criteri, també executem el 2026 amb `minimum_nights` (6.527 anuncis).
+* **Evidència:** `results/w3_hibrid_2025_minimum_nights.csv`, `results/w3_hibrid_2026_minimum_nights.csv` i els fitxers `_folds` corresponents. RMSE_log (mitjana de 5 folds ± desviació), tots dos anys amb criteri `minimum_nights`:
+
+  | Model | 2025 | 2026 | MAE € 2025 | MAE € 2026 |
+  |---|---|---|---|---|
+  | Ridge + barri | 0,467 ± 0,060 | 0,379 ± 0,056 | 90 | 117 |
+  | Random Forest | 0,461 ± 0,063 | 0,397 ± 0,132 | 80 | 130 |
+  | HistGB | 0,447 ± 0,058 | 0,383 ± 0,102 | 75 | 126 |
+  | Mitjana Ridge + Random Forest | 0,448 ± 0,059 | 0,374 ± 0,087 | 75 | 119 |
+  | **Mitjana Ridge + HistGB** | **0,442 ± 0,058** | **0,368 ± 0,075** | 75 | 116 |
+
+  Error dels pisos sense valoració (RMSE_log): mitjana Ridge + HistGB 0,583 al 2025 i 0,621 al 2026; HistGB 0,575 i 0,695.
+
+  RMSE_log per fold al 2025:
+
+  | Fold | Ridge | HistGB | Mitjana Ridge + HistGB |
+  |---|---|---|---|
+  | 0 | 0,506 | **0,450** | 0,454 |
+  | 1 | 0,388 | 0,388 | **0,375** |
+  | 2 | 0,430 | 0,416 | **0,410** |
+  | 3 | 0,471 | **0,438** | 0,441 |
+  | 4 | 0,541 | 0,542 | **0,531** |
+
+  * Les variables noves també ajuden al 2025: amb HistGB, l'RMSE_log passa de 0,487 (conjunt A) a 0,447 (conjunt D) (`results/w3_ablacio_2025_minimum_nights.csv`).
+* **Anàlisi:**
+  * **La mitjana Ridge + HistGB és la millor als dos snapshots** (0,442 al 2025 i 0,368 al 2026 amb el mateix criteri de mercat). La tria es confirma amb dades que no s'havien fet servir per triar-la.
+  * **La mida de l'avantatge depèn de l'any.** Al 2026 guanya per 0,011 al millor model sol (el Ridge, 0,379) i per 0,015 a l'HistGB. Al 2025 només per 0,005 a l'HistGB, molt menys que la desviació entre folds (0,058): l'híbrid guanya en 3 dels 5 folds i l'HistGB en 2 (0 i 3), amb diferències d'1 a 4 mil·lèsimes. Al 2025 no podem dir que l'híbrid sigui clarament millor que l'HistGB; sí que és millor, en mitjana, que el Ridge i el Random Forest.
+  * **El Ridge canvia de paper.** Al 2026 (amb `minimum_nights`) és el millor model sol (0,379); al 2025 és el pitjor (0,467 contra 0,447 de l'HistGB), sobretot als folds 0 i 3. Una hipòtesi és que el Ridge compensa millor els pisos cars i grans d'hosts que no ha vist, i que aquest cas pesa menys al 2025. No ho hem provat directament.
+  * **L'error és més alt al 2025 (0,442 contra 0,368) fins i tot amb el mateix criteri de mercat.** La diferència és de 0,074. Encara queda una diferència entre els dos snapshots que no podem separar: el preu del 2025 és l'anunciat i el del 2026 és el d'una cotització (decisió 0.1), i a més canvia el mercat entre els dos anys. Per tant, no es pot atribuir només al pas del temps.
+  * **Limitació:** aquesta prova entrena i valida **dins** de cada any. Mostra que la metodologia funciona amb un altre snapshot, però no mesura com prediu un model entrenat amb el 2026 sobre pisos del 2025 (vegeu la decisió 3.2).
+* **Decisió:** la mitjana Ridge + HistGB amb el conjunt D es manté com a model de referència: queda primera als dos snapshots i amb els dos criteris de mercat. La presentem com a "millor o igual que l'HistGB" al 2025, i com a millor model al 2026. El Ridge i l'HistGB es mantenen com a components i com a comparació.
+* **Owner:** David Gómez
 
 ## Resultats i valoració crítica
 (pendent)
