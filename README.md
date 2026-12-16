@@ -367,7 +367,7 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Les xifres d'aque
 3. Es pot predir millor el preu de pisos grans d'hosts que el model no ha vist (el cas d'Acomodis, que continua amb un RMSE_log de 0,82)?
 4. Com construïm l'interval de predicció del producte final, i com fem que sigui més ample per als pisos sense valoració (RMSE_log de 0,51 contra 0,32)?
 
-## Setmana 4: generalització al snapshot 2025
+## Setmana 4: generalització, test fora de distribució i producte final
 
 ### Decisió 3.1: es confirma el model de referència amb el snapshot 2025?
 * **Problema:** la decisió 2.2b va triar la mitjana Ridge + HistGB mirant els mateixos 5 folds que l'avaluen, així que la selecció no era independent. El snapshot 2025 s'havia reservat (decisió 0.1) i no s'ha fet servir per triar res: és la primera comprovació amb dades que no han intervingut en la decisió.
@@ -403,6 +403,38 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Les xifres d'aque
   * **Limitació:** aquesta prova entrena i valida **dins** de cada any. Mostra que la metodologia funciona amb un altre snapshot, però no mesura com prediu un model entrenat amb el 2026 sobre pisos del 2025 (vegeu la decisió 3.2).
 * **Decisió:** la mitjana Ridge + HistGB amb el conjunt D es manté com a model de referència: queda primera als dos snapshots i amb els dos criteris de mercat. La presentem com a "millor o igual que l'HistGB" al 2025, i com a millor model al 2026. El Ridge i l'HistGB es mantenen com a components i com a comparació.
 * **Owner:** David Gómez
+
+### Decisió 3.2: test fora de distribució, entrenar amb un any i predir l'altre
+* **Problema:** fins ara sempre hem validat dins d'un mateix snapshot. Un producte real s'entrena amb dades d'un moment i s'utilitza més endavant. Volem saber si el model entrenat amb un any serveix per a l'altre, i si no, per què.
+* **Proposta:** entrenar el model de referència (mitjana Ridge + HistGB, conjunt D) amb **tot** el mercat turístic d'un snapshot i predir el de l'altre, en les dues direccions (`python src/run_w4.py --pas ood`). Els dos anys amb el mateix criteri de mercat (`minimum_nights` <= 7): 7.851 anuncis al 2025 i 6.527 al 2026. Comparem amb el mateix model validat dins de l'any de test (GroupKFold per host). Separem els anuncis de test en **pisos nous** (el seu `id` no és al snapshot d'entrenament) i **pisos repetits** (4.597 anuncis són als dos snapshots), perquè un pis repetit és una forma de fuga entre anys. Per entendre l'error el descomponem en **biaix** (error mitjà en log: el nivell de preus) i **error sense biaix** (desviació dels residus: l'ordenació dels pisos).
+* **Evidència:** `results/w4_ood.csv`, `results/w4_ood_canvi_preu.csv`, `results/w4_ood_cobertura.csv`, `figures/w4_ood_residus.png`.
+
+  | Train → test | Model | RMSE_log | Biaix (log) | RMSE_log sense biaix | Pisos nous | Pisos repetits |
+  |---|---|---|---|---|---|---|
+  | 2025 → 2025 | mitjana Ridge + HistGB (CV per host) | 0,445 | −0,00 | 0,445 | 0,501 | 0,401 |
+  | 2026 → 2025 | Ridge | 0,736 | +0,57 | 0,465 | 0,804 | 0,685 |
+  | 2026 → 2025 | HistGB | **0,694** | +0,54 | **0,435** | 0,742 | 0,658 |
+  | 2026 → 2025 | mitjana Ridge + HistGB | 0,709 | +0,56 | 0,440 | 0,767 | 0,665 |
+  | 2026 → 2026 | mitjana Ridge + HistGB (CV per host) | 0,374 | −0,03 | 0,373 | 0,436 | 0,345 |
+  | 2025 → 2026 | Ridge | 0,678 | −0,57 | 0,372 | 0,693 | 0,671 |
+  | 2025 → 2026 | HistGB | **0,640** | −0,53 | 0,357 | 0,640 | 0,640 |
+  | 2025 → 2026 | mitjana Ridge + HistGB | 0,649 | −0,55 | **0,347** | 0,656 | 0,646 |
+
+  (El 0,445 i el 0,374 de la CV són l'RMSE de totes les prediccions fora de fold juntes; a la decisió 3.1 són la mitjana dels 5 folds, 0,442 i 0,368.)
+
+  * El **mateix pis** (els 4.597 anuncis presents als dos snapshots) val una mediana de **×1,70** més al 2026 que al 2025. La mediana del mercat passa de 141 € a 253 €.
+  * L'interval del 80 % (decisió 3.3) calibrat amb un any i aplicat a l'altre cobreix només el **24 %** dels preus (2026 → 2025) i el **36 %** (2025 → 2026).
+
+  ![Residus d'un any a l'altre](figures/w4_ood_residus.png)
+* **Anàlisi:**
+  * **D'un any a l'altre l'error gairebé es duplica** (0,445 → 0,709 i 0,374 → 0,649), però quasi tot és **biaix**: el model entrenat amb el 2026 sobreestima els preus del 2025 un ×1,74 (e^0,556), i a l'inrevés els infraestima en la mateixa proporció. El gràfic ho mostra: la distribució dels residus té la mateixa forma que dins de l'any, però desplaçada.
+  * **Si traiem el biaix, l'error torna al nivell de dins de l'any** (0,440 contra 0,445, i 0,347 contra 0,374). Per tant, el model ha après una estructura que es manté d'un any a l'altre: quins pisos són més cars que d'altres per mida, ubicació, amenities i valoracions. El que no es manté és el **nivell** de preus.
+  * **No podem separar d'on ve el ×1,70.** Hi ha tres causes possibles barrejades: la definició del preu canvia (preu anunciat al 2025, preu d'una cotització per a unes dates concretes al 2026, decisió 0.1), l'època de l'any canvia (novembre contra setembre) i el mercat pot haver canviat de veritat. Treure el biaix amb una constant requereix conèixer preus de l'any nou, així que el 0,44/0,35 no és un error que puguem obtenir sense dades noves: és una cota del que es pot aconseguir recalibrant.
+  * **Els pisos nous tenen més error que els repetits** (0,767 contra 0,665), igual que dins de l'any (0,501 contra 0,401). Els pisos repetits són més fàcils perquè el model ha vist el mateix pis amb un altre preu: dins de l'any això no passa perquè validem per host.
+  * **La mitjana Ridge + HistGB no guanya en aquest test.** En RMSE brut, l'HistGB sol és millor en les dues direccions (0,694 contra 0,709 i 0,640 contra 0,649), perquè el Ridge hi afegeix més biaix. Sense biaix, la mitjana guanya en una direcció (0,347 contra 0,357) i perd en l'altra (0,440 contra 0,435). Les diferències són petites comparades amb el biaix.
+  * **L'interval no es pot fer servir d'un any a l'altre:** amb el nivell desplaçat, la majoria dels preus queden fora.
+* **Decisió:** el producte s'entrena amb el snapshot 2026 i només és vàlid per al nivell de preus del 2026. Per fer-lo servir en un altre moment s'ha de **reentrenar o, com a mínim, recalibrar el nivell** amb dades recents d'aquell moment, i tornar a calibrar l'interval. Mantenim la mitjana Ridge + HistGB com a model de referència (decisions 2.2b i 3.1), sabent que fora de l'any d'entrenament no és millor que l'HistGB sol.
+* **Owner:** Joel León
 
 ## Resultats i valoració crítica
 (pendent)

@@ -148,7 +148,13 @@ def carregar_snapshot(path, any_snapshot):
         df["nits_cotitzacio"] = (sortida - entrada).dt.days
     else:
         df["nits_cotitzacio"] = np.nan
+    return afegir_variables(df)
 
+
+def afegir_variables(df):
+    """Variables del model a partir de les columnes originals d'Inside Airbnb. Només fa servir la mateixa fila,
+    per això també serveix per a un pis nou que no és al CSV (l'estimador de la W4)."""
+    df = df.copy()
     # Banys: la columna 'bathrooms' està 100% buida al 2026, per això SEMPRE es treu del text
     df["n_banys"] = df["bathrooms_text"].apply(_banys)
     df["bany_compartit"] = df["bathrooms_text"].str.contains("shared", case=False, na=False).astype(float)
