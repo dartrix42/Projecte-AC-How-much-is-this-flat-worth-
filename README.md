@@ -376,6 +376,7 @@ Codi: `src/run_w3.py` (variables noves a `src/data_utils.py`). Les xifres d'aque
 1. Com generalitza el model de referència (mitjana Ridge + HistGB, conjunt D) al snapshot 2025, amb un criteri de mercat comú (`minimum_nights`)?
 2. Es confirma el model híbrid amb el snapshot 2025, que no s'ha fet servir per triar-lo?
 3. Es pot predir millor el preu de pisos grans d'hosts que el model no ha vist (el cas d'Acomodis, que continua amb un RMSE_log de 0,82)?
+   *Resposta:* no ho hem resolt. Amb les variables actuals, cap model prediu bé els pisos grans d'un host que no ha vist (Acomodis: 0,82 contra 0,33 de la resta), i l'interval tampoc els cobreix (decisió 3.3). Ho deixem com a limitació i com a línia de treball a "Resultats i valoració crítica".
 4. Com construïm l'interval de predicció del producte final, i com fem que sigui més ample per als pisos sense valoració (RMSE_log de 0,51 contra 0,32)?
 
 ## Setmana 4: generalització, test fora de distribució i producte final
