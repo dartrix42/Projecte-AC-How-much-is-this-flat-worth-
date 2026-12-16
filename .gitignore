@@ -12,3 +12,9 @@ __pycache__/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Entorns virtuals
+.venv/
+
+# Model entrenat (es regenera amb run_w4.py --pas producte)
+models/
