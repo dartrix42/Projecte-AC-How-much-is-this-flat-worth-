@@ -1,0 +1,25 @@
+train,test,nivell,interval,grup,n,cobertura,amplada_mediana_eur
+2026,2025,0.8,una amplada per a tots,tots,7851,0.244,206.746
+2026,2025,0.8,una amplada per a tots,amb valoració,6955,0.252,205.754
+2026,2025,0.8,una amplada per a tots,sense valoració,896,0.183,234.462
+2026,2025,0.8,amplada per grup de valoració,tots,7851,0.244,201.342
+2026,2025,0.8,amplada per grup de valoració,amb valoració,6955,0.236,197.386
+2026,2025,0.8,amplada per grup de valoració,sense valoració,896,0.307,370.201
+2026,2025,0.9,una amplada per a tots,tots,7851,0.386,274.922
+2026,2025,0.9,una amplada per a tots,amb valoració,6955,0.403,273.604
+2026,2025,0.9,una amplada per a tots,sense valoració,896,0.25,311.778
+2026,2025,0.9,amplada per grup de valoració,tots,7851,0.369,260.679
+2026,2025,0.9,amplada per grup de valoració,amb valoració,6955,0.361,255.865
+2026,2025,0.9,amplada per grup de valoració,sense valoració,896,0.433,457.851
+2025,2026,0.8,una amplada per a tots,tots,6527,0.351,127.958
+2025,2026,0.8,una amplada per a tots,amb valoració,5728,0.352,125.905
+2025,2026,0.8,una amplada per a tots,sense valoració,799,0.34,191.021
+2025,2026,0.8,amplada per grup de valoració,tots,6527,0.363,125.678
+2025,2026,0.8,amplada per grup de valoració,amb valoració,5728,0.335,121.977
+2025,2026,0.8,amplada per grup de valoració,sense valoració,799,0.562,289.183
+2025,2026,0.9,una amplada per a tots,tots,6527,0.575,181.704
+2025,2026,0.9,una amplada per a tots,amb valoració,5728,0.583,178.789
+2025,2026,0.9,una amplada per a tots,sense valoració,799,0.518,271.255
+2025,2026,0.9,amplada per grup de valoració,tots,6527,0.566,174.673
+2025,2026,0.9,amplada per grup de valoració,amb valoració,5728,0.547,169.676
+2025,2026,0.9,amplada per grup de valoració,sense valoració,799,0.698,372.817
