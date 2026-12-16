@@ -1,0 +1,13 @@
+nivell,interval,grup,cobertura,cob_min_fold,amplada_mediana_eur
+0.8,amplada per grup de valoració,amb valoració,0.803,0.749,195.721
+0.8,amplada per grup de valoració,sense valoració,0.8,0.418,417.557
+0.8,amplada per grup de valoració,tots,0.79,0.663,201.854
+0.8,una amplada per a tots,amb valoració,0.831,0.76,215.275
+0.8,una amplada per a tots,sense valoració,0.583,0.3,219.688
+0.8,una amplada per a tots,tots,0.798,0.641,217.921
+0.9,amplada per grup de valoració,amb valoració,0.901,0.844,267.358
+0.9,amplada per grup de valoració,sense valoració,0.879,0.64,615.178
+0.9,amplada per grup de valoració,tots,0.892,0.791,275.758
+0.9,una amplada per a tots,amb valoració,0.919,0.861,303.542
+0.9,una amplada per a tots,sense valoració,0.715,0.362,308.355
+0.9,una amplada per a tots,tots,0.888,0.732,307.118

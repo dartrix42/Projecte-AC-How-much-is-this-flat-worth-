@@ -1,0 +1,61 @@
+fold,nivell,interval,grup,n,cobertura,amplada_mediana_eur
+0,0.8,una amplada per a tots,tots,1600,0.641,198.895
+0,0.8,una amplada per a tots,amb valoració,1186,0.76,182.224
+0,0.8,una amplada per a tots,sense valoració,414,0.3,286.725
+0,0.8,amplada per grup de valoració,tots,1600,0.663,198.552
+0,0.8,amplada per grup de valoració,amb valoració,1186,0.749,177.767
+0,0.8,amplada per grup de valoració,sense valoració,414,0.418,480.737
+0,0.9,una amplada per a tots,tots,1600,0.732,272.996
+0,0.9,una amplada per a tots,amb valoració,1186,0.861,250.114
+0,0.9,una amplada per a tots,sense valoració,414,0.362,393.549
+0,0.9,amplada per grup de valoració,tots,1600,0.791,268.517
+0,0.9,amplada per grup de valoració,amb valoració,1186,0.844,240.054
+0,0.9,amplada per grup de valoració,sense valoració,414,0.64,692.423
+1,0.8,una amplada per a tots,tots,1600,0.896,288.433
+1,0.8,una amplada per a tots,amb valoració,1504,0.913,290.168
+1,0.8,una amplada per a tots,sense valoració,96,0.635,265.655
+1,0.8,amplada per grup de valoració,tots,1600,0.822,219.08
+1,0.8,amplada per grup de valoració,amb valoració,1504,0.815,215.928
+1,0.8,amplada per grup de valoració,sense valoració,96,0.938,555.304
+1,0.9,una amplada per a tots,tots,1600,0.971,439.391
+1,0.9,una amplada per a tots,amb valoració,1504,0.978,442.034
+1,0.9,una amplada per a tots,sense valoració,96,0.854,404.69
+1,0.9,amplada per grup de valoració,tots,1600,0.929,307.708
+1,0.9,amplada per grup de valoració,amb valoració,1504,0.928,303.788
+1,0.9,amplada per grup de valoració,sense valoració,96,0.948,673.95
+2,0.8,una amplada per a tots,tots,1600,0.85,214.692
+2,0.8,una amplada per a tots,amb valoració,1495,0.859,215.682
+2,0.8,una amplada per a tots,sense valoració,105,0.724,163.741
+2,0.8,amplada per grup de valoració,tots,1600,0.847,209.275
+2,0.8,amplada per grup de valoració,amb valoració,1495,0.837,205.011
+2,0.8,amplada per grup de valoració,sense valoració,105,0.99,430.488
+2,0.9,una amplada per a tots,tots,1600,0.951,309.304
+2,0.9,una amplada per a tots,amb valoració,1495,0.956,310.731
+2,0.9,una amplada per a tots,sense valoració,105,0.886,235.901
+2,0.9,amplada per grup de valoració,tots,1600,0.952,299.419
+2,0.9,amplada per grup de valoració,amb valoració,1495,0.949,293.318
+2,0.9,amplada per grup de valoració,sense valoració,105,0.99,846.478
+3,0.8,una amplada per a tots,tots,1600,0.799,195.254
+3,0.8,una amplada per a tots,amb valoració,1522,0.809,195.127
+3,0.8,una amplada per a tots,sense valoració,78,0.615,208.721
+3,0.8,amplada per grup de valoració,tots,1600,0.802,189.528
+3,0.8,amplada per grup de valoració,amb valoració,1522,0.8,187.96
+3,0.8,amplada per grup de valoració,sense valoració,78,0.846,368.445
+3,0.9,una amplada per a tots,tots,1600,0.9,263.197
+3,0.9,una amplada per a tots,amb valoració,1522,0.909,263.026
+3,0.9,una amplada per a tots,sense valoració,78,0.731,281.35
+3,0.9,amplada per grup de valoració,tots,1600,0.893,251.321
+3,0.9,amplada per grup de valoració,amb valoració,1522,0.894,249.24
+3,0.9,amplada per grup de valoració,sense valoració,78,0.885,490.773
+4,0.8,una amplada per a tots,tots,1599,0.805,192.332
+4,0.8,una amplada per a tots,amb valoració,1499,0.816,193.175
+4,0.8,una amplada per a tots,sense valoració,100,0.64,173.599
+4,0.8,amplada per grup de valoració,tots,1599,0.814,192.835
+4,0.8,amplada per grup de valoració,amb valoració,1499,0.815,191.94
+4,0.8,amplada per grup de valoració,sense valoració,100,0.81,252.813
+4,0.9,una amplada per a tots,tots,1599,0.884,250.705
+4,0.9,una amplada per a tots,amb valoració,1499,0.894,251.804
+4,0.9,una amplada per a tots,sense valoració,100,0.74,226.286
+4,0.9,amplada per grup de valoració,tots,1599,0.894,251.828
+4,0.9,amplada per grup de valoració,amb valoració,1499,0.892,250.389
+4,0.9,amplada per grup de valoració,sense valoració,100,0.93,372.267
